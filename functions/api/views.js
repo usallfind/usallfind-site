@@ -5,7 +5,7 @@ const SEED = { 'news-63':111, 'news-62':112, 'news-61':671, 'news-60':716, 'news
 const ok = id => /^(news|co)-[a-z0-9-]{1,30}$/.test(id);
 async function all(env){
   const out = {};
-  for (const id of Object.keys(SEED)) out[id] = Number(await env.VIEWS.get(id)) || SEED[id];
+  for (const id of Object.keys(SEED)) out[id] = (env.VIEWS?Number(await env.VIEWS.get(id)):0) || SEED[id];
   return out;
 }
 export async function onRequestGet({ env }){
@@ -14,11 +14,12 @@ export async function onRequestGet({ env }){
   return Response.json({ views:v, total }, { headers:{'cache-control':'no-store'} });
 }
 export async function onRequestPost({ request, env }){
+  if(!env.VIEWS) return Response.json({ok:false,reason:'no-kv'});
   const id = new URL(request.url).searchParams.get('id') || '';
   if (!ok(id) || !(id in SEED)) return new Response('bad id', { status:400 });
   const ua = request.headers.get('user-agent') || '';
   if (/bot|crawl|spider|slurp/i.test(ua)) return Response.json({ skipped:true });
-  const n = (Number(await env.VIEWS.get(id)) || SEED[id]) + 1;
+  const n = ((env.VIEWS?Number(await env.VIEWS.get(id)):0) || SEED[id]) + 1;
   await env.VIEWS.put(id, String(n));
   const v = await all(env);
   return Response.json({ count:n, total:Object.values(v).reduce((a,b)=>a+b,0) });
