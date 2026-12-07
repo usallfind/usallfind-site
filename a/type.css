@@ -1,0 +1,31 @@
+/* 글자체 통일: 프리텐다드 하나로 */
+*:not(code):not(pre){font-family:Pretendard,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif!important}
+h1,h2,h3,.h2,.ttl,.pq,.t2,.serif,.gq h2,.gq .q,.mh,.hh{font-weight:800!important;letter-spacing:-.6px!important}
+.k,.kicker,.gk,.mk,.me,.ne{letter-spacing:2.5px!important;font-weight:700!important}
+p,li,span,small,summary,.ans{letter-spacing:-.2px}
+@media (min-width:900px){
+ .sec .h2,.ph .ttl,.ph h1.ttl,.ph .top h1,.ph .top h2,.ph .top .t1{font-size:36px!important;line-height:1.25!important}
+ .k,.ph .top .k,.gk{font-size:13px!important}
+ .eq b,.tile b,.grp .gt,.gq h2{font-size:19px!important}
+ .gq h2{font-size:24px!important}
+}
+
+@media (min-width:900px){
+ a.top{display:block;text-align:center;background:#141a23;color:#c9b08a;border-bottom:1px solid #2a3240;font-size:13px;padding:7px 0;text-decoration:none}
+ a.top b{color:#F28A1E;margin-left:8px}a.top svg{vertical-align:-3px;margin-right:5px}
+ header.pch{background:rgba(22,28,37,.94)!important;border-bottom:1px solid rgba(143,160,181,.18)!important}
+ .pch .pw{max-width:none!important;padding:0 64px!important}
+ .pch .ne{color:#F28A1E!important}.pch nav a.on .nk{color:#F28A1E!important}
+ .pcf{padding:10px 0!important}.pcf .pw{max-width:none!important;padding:0 64px!important;display:flex!important;align-items:center;justify-content:space-between}
+ .pcf .pw>div{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline}.pcf .pw>div>p[style*=letter-spacing]{display:none}
+ .pcf p{margin:0!important;font-size:12px!important;line-height:1.5!important}.pcf b{font-size:13px}
+}
+
+/* 헤더 로고 */
+.lgo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.lgo img{height:46px!important;width:auto!important;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.lgo .lgt{display:flex;flex-direction:column;gap:4px}
+.lgo b{font-size:26px;font-weight:900!important;letter-spacing:.5px!important;color:#fff}
+.lgo b em{font-style:normal;color:#FFB020}
+.lgo small{font-size:11.5px;color:#b8c2d0;letter-spacing:1px!important}
+.lgo.sm img{height:34px!important}.lgo.sm b{font-size:19px}.lgo.sm small{font-size:9.5px}.lgo.sm{gap:7px}

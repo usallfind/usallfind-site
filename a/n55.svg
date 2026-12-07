@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320"><defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#22170a"/><stop offset="1" stop-color="#0b0f16"/></radialGradient>
+<pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#EF9F27" stroke-opacity=".06"/></pattern></defs>
+<rect width="640" height="320" fill="url(#bg)"/><rect width="640" height="320" fill="url(#gr)"/>
+<g fill="none" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 280h520"/><path d="M90 170h230v10H90z"/><path d="M110 180v100M300 180v100"/>
+<rect x="160" y="110" width="90" height="58" rx="4"/><path d="M205 168v2"/>
+<path d="M140 280v-50h40v50" stroke="#5a4a2a"/>
+<path d="M380 60h170v220H380z" stroke="#5a4a2a"/><path d="M465 60v220" stroke="#5a4a2a"/><text x="478" y="300" font-size="12" fill="#9aa3b2" stroke="none" font-family="sans-serif">여자화장실</text>
+<path d="M410 200c0-30 40-30 40 0v30h-40z" stroke="#5a4a2a"/>
+<rect x="540" y="120" width="26" height="40" rx="5"/>
+</g>
+<rect x="196" y="236" width="18" height="12" rx="2" fill="#ff6b6b"/><path d="M214 242c40 0 60-10 90-40s60-50 236-62" fill="none" stroke="#ff6b6b" stroke-dasharray="5 5" stroke-width="1.8"/>
+<circle cx="430" cy="96" r="6" fill="#ff6b6b"/><circle cx="430" cy="96" r="14" fill="none" stroke="#ff6b6b" stroke-opacity=".6"/><circle cx="430" cy="96" r="24" fill="none" stroke="#ff6b6b" stroke-opacity=".3"/><path d="M444 96c30 0 60 10 96 34" fill="none" stroke="#ff6b6b" stroke-dasharray="5 5" stroke-width="1.8"/>
+<g><rect x="150" y="290" width="193" height="26" rx="13" fill="#ff6b6b" fill-opacity=".15" stroke="#ff6b6b"/><text x="246.5" y="308" text-anchor="middle" font-size="13" fill="#ff6b6b" font-family="sans-serif" font-weight="700">책상 밑 카메라 · 유선</text></g><g><rect x="368" y="24" width="206" height="26" rx="13" fill="#ff6b6b" fill-opacity=".15" stroke="#ff6b6b"/><text x="471.0" y="42" text-anchor="middle" font-size="13" fill="#ff6b6b" font-family="sans-serif" font-weight="700">화장실 카메라 · 무선 전송</text></g>
+<text x="530" y="182" font-size="12" fill="#FAC775" font-family="sans-serif">범인 휴대폰</text>
+</svg>
