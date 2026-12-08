@@ -1,7 +1,7 @@
 /* 글자체 통일: KBIZ한마음고딕 (중소기업중앙회 무료 서체, 원본 TTF 그대로 사용) */
 @font-face{font-family:KBIZ;src:url(/a/f/kbiz-r.ttf) format("truetype");font-weight:100 500;font-display:swap}
-@font-face{font-family:KBIZ;src:url(/a/f/kbiz-b.ttf) format("truetype");font-weight:600 750;font-display:swap}
-@font-face{font-family:KBIZ;src:url(/a/f/kbiz-h.ttf) format("truetype");font-weight:751 950;font-display:swap}
+@font-face{font-family:KBIZ;src:url(/a/f/kbiz-b.ttf) format("truetype");font-weight:600 950;font-display:swap}
+/* 아주 굵게(kbiz-h.ttf)는 2026-12-08 사용 중지 — 파일은 남겨 둠. 되돌리려면 위 줄을 600 750으로 바꾸고 이 줄을 원래대로: @font-face{font-family:KBIZ;src:url(/a/f/kbiz-h.ttf) format("truetype");font-weight:751 950;font-display:swap} */
 *:not(code):not(pre){font-family:KBIZ,Pretendard,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif!important}
 h1,h2,h3,.h2,.ttl,.pq,.t2,.serif,.gq h2,.gq .q,.mh,.hh{font-weight:800!important;letter-spacing:-.6px!important}
 .k,.kicker,.gk,.mk,.me,.ne{letter-spacing:2.5px!important;font-weight:700!important}
