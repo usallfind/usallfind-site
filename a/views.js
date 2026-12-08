@@ -1,6 +1,14 @@
 // 글 페이지: 같은 사람이 하루에 여러 번 열어도 1번만 셈. 목록: 숫자와 합계 채움.
 (function(){
   var fmt=function(n){return Number(n).toLocaleString('ko-KR')};
+  // 실제 조회가 30 미만인 글은 '조회 0'처럼 작은 숫자를 보이지 않고 숨김 (숫자를 꾸미지 않음)
+  var MIN=30;
+  function put(el,v){
+    var p=el.previousSibling, show=Number(v)>=MIN;
+    if(p&&p.nodeType===3){ if(p._o==null)p._o=p.nodeValue; p.nodeValue=show?p._o:p._o.replace(/\s*·?\s*조회\s*$/,''); }
+    el.style.display=show?'':'none'; if(show) el.textContent=fmt(v);
+  }
+  document.querySelectorAll('[data-cnt-id],[data-cnt]').forEach(function(el){put(el,String(el.textContent).replace(/[^0-9]/g,'')||0)});
   var id=document.body.getAttribute('data-news');
   if(id){
     var key='v_'+id, today=new Date().toISOString().slice(0,10), seen=null;
@@ -9,12 +17,12 @@
     try{localStorage.setItem(key,today)}catch(e){}
     req.then(function(r){return r.json()}).then(function(d){
       var n=d.count!=null?d.count:(d.views&&d.views[id]);
-      var el=document.querySelector('[data-cnt]'); if(el&&n!=null) el.textContent=fmt(n);
+      var el=document.querySelector('[data-cnt]'); if(el&&n!=null) put(el,n);
     }).catch(function(){});
   }else{
     fetch('/api/views').then(function(r){return r.json()}).then(function(d){
-      document.querySelectorAll('[data-cnt-id]').forEach(function(el){var v=d.views[el.getAttribute('data-cnt-id')]; if(v!=null) el.textContent=fmt(v)});
-      var t=document.querySelector('[data-total]'); if(t) t.textContent=fmt(d.total);
+      document.querySelectorAll('[data-cnt-id]').forEach(function(el){var v=d.views[el.getAttribute('data-cnt-id')]; if(v!=null) put(el,v)});
+      var t=document.querySelector('[data-total]'); if(t){var sum=0;for(var k in d.views){if(k.indexOf('co-')!==0)sum+=Number(d.views[k])||0}t.textContent=fmt(sum)}
     }).catch(function(){});
   }
 })();
