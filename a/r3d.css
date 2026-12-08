@@ -56,3 +56,5 @@ a.b.b1,a.b.b2,a.m1,a.m2{border-radius:10px!important}
 .live i.rdr,.lv i.rdr{width:20px!important;height:20px!important;animation:none!important;
  background:radial-gradient(circle,transparent 0 38%,rgba(226,75,74,.35) 39% 41%,transparent 42% 70%,rgba(226,75,74,.45) 71% 74%,transparent 75%),#120708!important}
 .lv{display:inline-flex;align-items:center}
+/* EP 번호 딱지도 모서리 살짝 둥글게 */
+.ep b,.hvc b{border-radius:5px!important}
