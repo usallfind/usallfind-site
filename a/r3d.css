@@ -38,3 +38,5 @@ body:has(.fx4){padding-bottom:96px!important}
 .cfl{flex:0 0 56px!important;height:56px!important;background:none!important;box-shadow:none!important;border-radius:50%}
 .cfl .cfseal{width:56px;height:56px;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
 .secret .cfseal{width:58px;height:58px;flex:none;margin:-6px 0;filter:drop-shadow(0 3px 6px rgba(90,40,0,.45))}
+/* 첫 화면 큰 상담 버튼도 모서리만 살짝 둥글게 (통일) */
+a.b.b1,a.b.b2,a.m1,a.m2{border-radius:10px!important}
