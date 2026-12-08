@@ -6,3 +6,13 @@ document.addEventListener('click',function(e){
   if(!first&&!arrow)return;
   try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(_){}
 },true);
+/* '펼쳐 보기'로 연 칸 맨 아래에 '접기' 버튼 */
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelectorAll('.when .wbody').forEach(function(b){
+    if(b.querySelector('.wfold'))return;
+    var w=b.closest('.when'),k=document.createElement('button');k.type='button';k.className='wfold';k.textContent='▲ 접기';
+    k.style.cssText='display:block;width:100%;margin-top:10px;padding:9px;border-radius:10px;border:1px solid #633806;background:#121821;color:#FAC775;font:inherit;font-size:13px;font-weight:700;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)';
+    k.onclick=function(){w.classList.remove('open');w.scrollIntoView({behavior:'smooth',block:'start'})};
+    b.appendChild(k);
+  });
+});
