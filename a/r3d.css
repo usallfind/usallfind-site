@@ -1,33 +1,33 @@
-/* 둥근 입체 박스 (2026-12-08, 삼성 전화 앱 아래 칸 느낌) — PC·폰 공통 */
+/* 둥근 박스: 면은 평평, 둥근 끝에만 은은한 입체 (2026-12-08 확정) — PC·폰 공통 */
 /* 폰: 신뢰 3칸 */
 .trust{gap:8px;padding:14px 12px;background:transparent!important;border-bottom:0!important}
 .trust div{border:1px solid rgba(250,199,117,.16)!important;border-radius:20px;padding:14px 4px 12px!important;
- background:linear-gradient(180deg,#16233a 0%,#0c1628 55%,#0a1222 100%);
- box-shadow:0 8px 18px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -2px 0 rgba(0,0,0,.35)}
+ background:#0f1a2d;
+ box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
 /* 폰: 위협 종류 버튼 */
 .tbar{gap:8px;padding:2px 2px 8px}
 .tbar button{border-radius:999px!important;border:1px solid rgba(255,255,255,.07)!important;padding:8px 16px!important;
- background:linear-gradient(180deg,#1b2433,#10161f)!important;color:#b9c0cc!important;
- box-shadow:0 5px 12px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.09)}
-.tbar button.on{background:linear-gradient(180deg,#FFC24D,#E8901A)!important;color:#1a1206!important;font-weight:700;border-color:rgba(255,230,170,.6)!important;
- box-shadow:0 6px 14px rgba(232,144,26,.35),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 0 rgba(120,60,0,.35)}
+ background:#151c27!important;color:#b9c0cc!important;
+ box-shadow:0 2px 5px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.tbar button.on{background:#F2A21E!important;color:#1a1206!important;font-weight:700;border-color:rgba(255,230,170,.6)!important;
+ box-shadow:0 3px 8px rgba(232,144,26,.22),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
 /* 폰: 맨 아래 떠 있는 막대 */
 .fx4{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;border-radius:999px!important;
  padding:6px!important;gap:4px;border:1px solid rgba(255,255,255,.08)!important;
- background:linear-gradient(180deg,#1c2431,#0d1219)!important;
- box-shadow:0 12px 30px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.10)}
+ background:#121821!important;
+ box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
 .fx4 a{height:54px!important;border-radius:999px!important}
-.fx4 a.ft{background:linear-gradient(180deg,#2a3546,#1a2230)!important;
- box-shadow:0 4px 10px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14),inset 0 -2px 0 rgba(0,0,0,.3)}
-.fx4 a.fk{background:linear-gradient(180deg,#FFC24D,#E8901A)!important;
- box-shadow:0 6px 14px rgba(232,144,26,.4),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(120,60,0,.35)}
+.fx4 a.ft{background:#222c3a!important;
+ box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fx4 a.fk{background:#F2A21E!important;
+ box-shadow:0 3px 8px rgba(232,144,26,.25),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
 body:has(.fx4){padding-bottom:96px!important}
 /* 폰 다른 페이지: 아래 전화·카톡 줄 */
 .fix:not(.fx4){margin:10px 12px calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(255,255,255,.08)!important;border-radius:999px;padding:6px;gap:6px;
- background:linear-gradient(180deg,#1c2431,#0d1219);box-shadow:0 12px 30px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.10)}
+ background:#121821;box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
 .fix:not(.fx4) a{border:0!important;border-radius:999px;padding:12px!important}
-.fix:not(.fx4) a:first-child{background:linear-gradient(180deg,#2a3546,#1a2230)!important;box-shadow:0 4px 10px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14)}
-.fix:not(.fx4) a:last-child{background:linear-gradient(180deg,#FFC24D,#E8901A)!important;color:#1a1206!important;font-weight:700;
- box-shadow:0 6px 14px rgba(232,144,26,.4),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(120,60,0,.35)}
+.fix:not(.fx4) a:first-child{background:#222c3a!important;box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fix:not(.fx4) a:last-child{background:#F2A21E!important;color:#1a1206!important;font-weight:700;
+ box-shadow:0 3px 8px rgba(232,144,26,.25),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
 /* PC: 카드 박스에 같은 입체감 */
 .tile,.eq{box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.09),inset 0 -2px 0 rgba(0,0,0,.35)!important}
