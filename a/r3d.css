@@ -34,3 +34,7 @@ body:has(.fx4){padding-bottom:96px!important}
 /* ── 2단계 (2026-12-08): 버튼만 모서리를 살짝 둥글게(10px). 박스·띠·사진 칸은 그대로 ── */
 .ft,.wopen,.more,button.nav,a.btn,.btn.sbtn,.ecall,.yt,.pyt,.mcall,.mkt,.cta a,.wk{border-radius:10px!important}
 .ft,.wopen,.more,button.nav,.yt,.pyt,.ecall,.mcall,.mkt,.cta a,.wk,a.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+/* 비밀 보장 마크 (금색 인장 · 가운데 회사 방패) */
+.cfl{flex:0 0 56px!important;height:56px!important;background:none!important;box-shadow:none!important;border-radius:50%}
+.cfl .cfseal{width:56px;height:56px;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
+.secret .cfseal{width:58px;height:58px;flex:none;margin:-6px 0;filter:drop-shadow(0 3px 6px rgba(90,40,0,.45))}
