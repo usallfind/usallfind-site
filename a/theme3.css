@@ -28,7 +28,7 @@ html body .etag em,html body .ph em{-webkit-text-fill-color:currentColor}
 
 /* 로고색 3안: 영상 바깥 틀까지 남색, 카톡 노랑, 주황은 전화만 */
 html body .ph{background:transparent!important}
-html body .hero{background:linear-gradient(180deg,#15325A 0%,#0E2647 60%,#081A33 100%)!important;padding:12px 12px 0!important;box-sizing:border-box}
+html body .hero{background:linear-gradient(135deg,#15325A 0%,#0E2647 60%,#081A33 100%)!important;padding:12px 12px 0!important;box-sizing:border-box}
 html body .hero video{border-radius:12px 12px 0 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
 html body .shade{background:linear-gradient(to bottom,rgba(8,26,51,0),#081A33)!important;height:16%!important}
 html body .brk{border-color:#7CC4F2!important}
@@ -37,7 +37,7 @@ html body .epb{background:#0E2647!important;border-color:#15325A!important}
 html body .ep b,html body .epb b{background:#7CC4F2!important;color:#081A33!important}
 html body .hlive{background:rgba(8,26,51,.75)!important;color:#7CC4F2!important}
 html body .men,html body p.men{color:#8FB3D6!important}
-html body .eq3{background:linear-gradient(170deg,#15325A 0%,#0E2647 55%,#081A33 100%)!important}
+html body .eq3{background:linear-gradient(135deg,#15325A 0%,#0E2647 55%,#081A33 100%)!important}
 html body .ctel{background:linear-gradient(90deg,#15325A,#0E2647)!important}
 html body .tc,html body .tph{background:#0E2647!important}
 html body .tbar button{background:#0E2647!important;border-color:#15325A!important;color:#A9BED6!important}
@@ -50,14 +50,14 @@ html body .fix.fx4 a.fk.fk,html body .fix:not(.fx4) a[href*="kakao"]:last-child{
 html body .fix.fx4 a.fk.fk b{color:#191600!important}
 
 /* ── 장비 사진 칸 통일 (원본 사진은 그대로, 칸만 같은 규칙) ── */
-html body .eq3,html body .eq3.pro{background:linear-gradient(180deg,#15325A 0%,#0E2647 58%,#0B2140 100%)!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eq3,html body .eq3.pro{background:linear-gradient(135deg,#15325A 0%,#0E2647 58%,#0B2140 100%)!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
 html body .eq3:before,html body .eq3.pro:before{background:linear-gradient(90deg,transparent,rgba(124,196,242,.55),transparent)!important}
 html body .eph{height:152px!important;align-items:flex-end!important;padding-bottom:12px;box-sizing:border-box}
 html body .eph:before,html body .eq3.pro .eph:before{width:84%!important;height:84%!important;top:6%;background:radial-gradient(circle,rgba(124,196,242,.18),transparent 66%)!important}
 html body .eph:after{bottom:8px!important;width:56%!important;height:12px!important;background:radial-gradient(ellipse,rgba(2,8,20,.75),transparent 70%)!important}
 html body .eph img{max-height:124px!important;max-width:86%!important;filter:drop-shadow(0 8px 10px rgba(2,8,20,.55))!important}
 html body .ebr,html body .eq3.pro .ebr{border-color:#7CC4F2!important;opacity:.55!important}
-html body .eqc,html body .eqc2,html body .eqc2.pro{background:linear-gradient(180deg,#15325A,#0E2647)!important;border-color:transparent!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eqc,html body .eqc2,html body .eqc2.pro{background:linear-gradient(135deg,#15325A,#0E2647)!important;border-color:transparent!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
 html body .eqi{background:#0E2647!important;border-color:#2A5A8E!important;color:#7CC4F2!important}
 html body .eqc em{color:#7CC4F2!important}
 
@@ -109,3 +109,20 @@ html body .appshot{box-shadow:0 0 0 2px rgba(1,6,16,.7),0 0 0 9px #061428,0 0 0 
 /* 음각: 구분선 2겹 (위 짙게, 아래 옅은 빛) */
 html body hr,html body .line{border:0!important;height:2px!important;background:linear-gradient(180deg,rgba(1,6,16,.6) 50%,rgba(124,196,242,.14) 50%)!important}
 html body .hit i.p{background:#1C406F!important;color:#E3EEF9!important;border:1px solid rgba(124,196,242,.45)!important}
+
+/* ── 20:27 색감 보강 ── */
+/* 색 단계표: 남 #06142B #081A33 #0E2647 #15325A #1C406F / 하늘 #2A5A8E #7CC4F2 #CDE6F8 / 주황 #F08A24 / 흰 #F4F8FC #D6E4F3 / 경보 #EA4646 의심 #F9C12E 안정 #5AAFFD */
+html body{background:linear-gradient(135deg,#0E2647 0%,#081A33 45%,#06142B 100%) fixed!important}
+html body:before{content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* 흰 글씨 2단계 */
+html body p,html body li,html body .eds,html body .ms,html body .hit{color:#D6E4F3}
+html body h1,html body h2,html body h3,html body .serif,html body b,html body strong{color:#F4F8FC}
+html body small,html body .cfs,html body .etag{color:#D6E4F3}
+/* 첫 화면 영상 덮개: 어떤 영상이 와도 3안 색 */
+html body .hero{background:#06142B!important}
+html body .hero video{filter:saturate(.88) contrast(1.03)}
+html body .hero:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(135deg,rgba(124,196,242,.10),rgba(8,26,51,.22));mix-blend-mode:multiply}
+html body .hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(28,64,111,.16);mix-blend-mode:color}
+html body .hero>*:not(video){z-index:2}
+/* 경고 색 (앱과 같게) */
+html body .lv-a,html body .alarm{color:#EA4646!important}html body .lv-s,html body .suspect{color:#F9C12E!important}html body .lv-o,html body .safe{color:#5AAFFD!important}
