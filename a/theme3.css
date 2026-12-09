@@ -235,3 +235,83 @@ html body .hv1>.lv,html body .hv1>.snd{position:absolute}
  html{scroll-snap-type:y var(--snap3);scroll-padding-top:64px;scroll-padding-bottom:96px;scroll-behavior:smooth}
  html body .hero,html body .sec{scroll-snap-align:start}
 }
+
+/* ── 20:48·20:49 움직임: 시간·곡선은 여기 한 곳 (어떤 움직임도 0.5초 넘지 않음) ── */
+:root{
+ --t-move:.4s;     /* 페이지 안 다른 칸으로 이동 */
+ --t-page:.2s;     /* 다른 페이지로 넘어갈 때 겹치며 바뀜 */
+ --t-reveal:.3s;   /* 새 칸 나타나기 */
+ --rise:10px;      /* 새 칸이 올라오는 거리 */
+ --t-card:.3s;     /* 카드 한 칸 넘김 (PC 화살표·폰 손가락) */
+ --ease:cubic-bezier(.2,.8,.2,1);  /* 빨리 출발, 도착할 때만 감속 */
+}
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:var(--t-page);animation-timing-function:var(--ease)}
+html{background:#081A33}
+html body .rv{opacity:0;transform:translateY(var(--rise));transition:opacity var(--t-reveal) var(--ease),transform var(--t-reveal) var(--ease)!important}
+html body .rv.on{opacity:1;transform:none}
+html body .hrail,html body .eqr3,html body .eqr{scroll-behavior:smooth}
+html body .hdots u,html body .edots i{transition:all var(--t-card) var(--ease)!important}
+@media(prefers-reduced-motion:reduce){
+ html body .rv{opacity:1!important;transform:none!important;transition:none!important}
+ ::view-transition-old(root),::view-transition-new(root){animation:none}
+ html,html body .hrail,html body .eqr3,html body .eqr{scroll-behavior:auto!important}
+ html body *{transition-duration:0s!important}
+}
+
+/* ── 20:52 원근감 (마지막 효과) ── */
+/* 1. 층 3단계: 바탕(그림자 없음) → 카드(작고 짙게) → 떠 있는 것(넓고 옅게) */
+:root{--sh2:inset 0 1px 0 rgba(160,215,250,.22),0 4px 10px -4px rgba(1,6,16,.7);--sh3:inset 0 1px 0 rgba(160,215,250,.3),0 14px 28px -10px rgba(1,6,16,.5)}
+html body .eq3,html body .eq,html body .grp,html body .gq,html body .lg.lg,html body .hbox,html body a.wk,html body .fc details{box-shadow:var(--sh2)!important}
+html body .fc details[open],html body .fix,html body .hkt,html body .hd a.tel,html body .pch a.ptel,html body .cta a[href*="kakao"],html body a.kbtn.kbtn,html body a.m1,html body a.b{box-shadow:var(--sh3)!important}
+/* 2. 공기 원근: 뒤일수록 흐리고 옅게 */
+html body .enum{opacity:.7;filter:blur(.4px)}
+html body .wm,html body .grid,html body .scan,html body .hero svg,html body .hbg{opacity:.55;filter:blur(.6px)}
+@media(max-width:899px){
+ html body .eqr3>*,html body .eqr>*,html body .hrail>*{transition:opacity var(--t-card) var(--ease),filter var(--t-card) var(--ease)}
+ html body .eqr3>*:not(.act),html body .eqr>*:not(.act),html body .hrail>*:not(.act){opacity:.6;filter:saturate(.8)}
+}
+/* 3. 무대 조명: 장비 사진 뒤 둥근 하늘빛 + 맨 위 왼쪽 빛 번짐 (빛은 왼쪽 위) */
+html body .eph,html body .eq .im{background:radial-gradient(60% 55% at 45% 42%,rgba(124,196,242,.16),rgba(124,196,242,0) 70%)!important}
+html body{background:radial-gradient(900px 520px at 0 0,rgba(124,196,242,.10),rgba(124,196,242,0) 70%),linear-gradient(135deg,#0E2647 0%,#081A33 45%,#06142B 100%) fixed!important}
+/* 4. 유리 질감: 위 메뉴줄·아래 바 반투명 남색 + 뒤 흐림 */
+html body .hd,html body .pch,html body .mtop,html body .fix{background:rgba(8,26,51,.74)!important;-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2)}
+@media(max-width:899px){html body .mtop,html body .fix{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}}
+
+/* ── 20:55 PC 배치·글자 (가로 900px 이상만) ── */
+@media(min-width:900px){
+ html body .ph{max-width:1200px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box}
+ html body .wrap{max-width:1200px!important}
+ /* 글자 크기 */
+ html body .ph p:not(.t):not(.k):not(.s),html body .ph li,html body .ans p,html body .why,html body .gq p{font-size:16.5px!important;line-height:1.75}
+ html body .ph .top .s{font-size:16px!important}
+ html body .hit,html body .hit span{font-size:15.5px!important}
+ html body .k,html body .kicker,html body .ne,html body .etag span,html body .eq p,html body .grp .k2{font-size:12.5px!important}
+ html body .eq span{font-size:15px!important;line-height:1.55}
+ html body summary{font-size:17px!important}
+ /* 맨 아래 회사 정보 줄 */
+ html body footer,html body footer p,html body footer span,html body footer small,html body .pcf,html body .pcf p,html body .ft,html body .ft p{font-size:13.5px!important;color:#D6E4F3!important}
+ html body footer b,html body .pcf b,html body .ft b{color:#F4F8FC!important}
+ /* 회사 소개: 인사말 위 넓게(두 단) + 아래 연혁·로고 뜻 2칸 */
+ html body .ph .gq{grid-column:1/-1!important;column-count:2;column-gap:56px;padding:28px 32px!important}
+ html body .ph .gq>*{break-inside:avoid}
+ html body .ph .sh:has(+.hist){grid-column:1!important;grid-row:3!important}
+ html body .ph .hist{grid-column:1!important;grid-row:4!important}
+ html body .ph .sh:has(+.lg){grid-column:2!important;grid-row:3!important}
+ html body .ph .lg.lg{grid-column:2!important;grid-row:4!important;align-self:start;margin:0!important}
+}
+/* 20:55 PC 하위 쪽: 화면 맞춤(축소) 대신 스크롤 — 우선순위를 fit 규칙보다 높게 */
+@media(min-width:900px){
+ html.fit body .ph.ph{max-width:1200px!important;width:calc(100% - 64px)!important;zoom:1!important}
+ html.fit body .pcf p,html.fit body .pcf.pcf{font-size:13.5px!important;color:#D6E4F3!important}
+ html.fit body.ab .ph>.gq.gq{grid-column:1/-1!important;grid-row:2!important;column-count:2;column-gap:56px;padding:28px 32px!important}
+ html.fit body.ab .gq.gq p{font-size:16.5px!important;line-height:1.8!important}
+ html.fit body.ab .ph>.sh.sh:has(+.hist){grid-column:1!important;grid-row:3!important;margin-top:24px!important}
+ html.fit body.ab .ph>.hist.hist{grid-column:1!important;grid-row:4!important}
+ html.fit body.ab .ph>.sh.sh:has(+.lg){grid-column:2!important;grid-row:3!important;margin-top:24px!important}
+ html.fit body.ab .ph>.lg.lg{grid-column:2!important;grid-row:4!important;align-self:start;margin:0!important;padding:22px 24px!important}
+ html.fit body.ab .ph>.wk.wk{display:flex!important;grid-column:1/-1!important;grid-row:5!important;margin-top:20px!important}
+ html.fit body .fpan{font-size:16.5px!important}
+ html.fit body .fc details summary{font-size:17px!important}
+ html.fit body .grp .hit,html.fit body .grp li,html.fit body .grp p{font-size:16px!important}
+}

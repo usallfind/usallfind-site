@@ -3,8 +3,8 @@
 (function(){
   var NEED=0.25;      // 카드 폭의 몇 배를 끌어야 넘어가나 (0.25 = 1/4)
   var FAST=0.4;       // 이 속도(픽셀/밀리초)보다 빠르게 휙 넘기면 바로 넘어감
-  var BACK=1.25;      // 넘어갈 때 살짝 지나쳤다 돌아오는 세기 (0 = 탄력 없음)
-  var TIME=280;       // 넘어가는 시간 (밀리초)
+  var BACK=0.6;       // 넘어갈 때 살짝 지나쳤다 돌아오는 세기 (0 = 탄력 없음)
+  var TIME=(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-card'))*1000)||300;       // 넘어가는 시간 (밀리초)
   if(!matchMedia('(max-width:899px)').matches) return;
   var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var rails=document.querySelectorAll('.eqr3,.eqr,.rail,.hrail');
