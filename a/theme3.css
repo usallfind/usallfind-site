@@ -126,3 +126,29 @@ html body .hero:after{content:"";position:absolute;inset:0;z-index:1;pointer-eve
 html body .hero>*:not(video){z-index:2}
 /* 경고 색 (앱과 같게) */
 html body .lv-a,html body .alarm{color:#EA4646!important}html body .lv-s,html body .suspect{color:#F9C12E!important}html body .lv-o,html body .safe{color:#5AAFFD!important}
+
+/* ── 20:30·20:33 검수 반영 ── */
+/* 넘김 점·연혁 점: 모든 쪽 하늘색 */
+html body .hdots u.on,html body .edots i.on,html body .dots .on{background:#7CC4F2!important}
+html body .hdot{background:#7CC4F2!important;box-shadow:0 0 0 4px rgba(124,196,242,.2)!important}
+/* 로고에 담은 뜻: 다른 카드와 같은 단계, 강조는 테두리 빛 */
+html body .lg{background:#0E2647!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
+/* 자주 묻는 질문: 닫힌 질문은 짙은 남색, 열린 질문 1개만 밝은 파랑 + 왼쪽 하늘색 세로줄 */
+html body details{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
+html body details[open]{background:#1C406F!important;border-left-color:#7CC4F2!important}
+html body summary em{color:#7CC4F2!important}
+html body summary:after{color:rgba(244,248,252,.6)!important}
+/* 맨 아래 바: 전화 = 짙은 남색 양각 + 주황 글씨, 카톡 = 노랑 그대로, 글씨 진하게 */
+html body .fix:not(.fx4){background:#081A33!important}
+html body .fix.fx4 a.ft.ft,html body .fix:not(.fx4) a[href^="tel:"]:first-child{background:#15325A!important;color:#F08A24!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+html body .fix.fx4 a.ft.ft b,html body .fix.fx4 a.ft.ft svg{color:#F08A24!important;filter:none!important}
+html body .fix.fx4 a.fk.fk,html body .fix:not(.fx4) a[href*="kakao"]:last-child{background:#FEE500!important;color:#06142B!important;font-weight:800!important}
+html body .fix.fx4 a.fk.fk b{color:#06142B!important}
+html body .fix.fx4 a:not(.ft):not(.fk){color:#F4F8FC!important;font-weight:700!important}
+html body .fix.fx4 a:not(.ft):not(.fk) b{color:#F4F8FC!important}
+/* 카드 한 단계로 통일 (인사말·로고 뜻·실적 보기) */
+html body .gq,html body .lg.lg,html body a.wk{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.2),0 6px 14px -6px rgba(1,6,16,.7)!important}
+html body .lg.lg{border-color:rgba(124,196,242,.32)!important}
+/* 자주 묻는 질문 카드: 층 색보다 우선 */
+html body .fc details{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
+html body .fc details[open]{background:#1C406F!important;border-left:3px solid #7CC4F2!important}
