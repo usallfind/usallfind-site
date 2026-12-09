@@ -432,5 +432,16 @@
    "https://www.ytn.co.kr/_ln/0105_202609030041303588"
   ],
   "ttl": "카메라 렌즈는 왜 불빛을 되돌려 보낼까, 렌즈 반사로 찾는 원리와 한계"
+ },
+ {
+  "id": "news-78",
+  "date": "2026-12-10",
+  "kind": "case",
+  "event_key": "2026-11-18 인천 부평 전 연인 차량 위치추적장치 2개 스토킹 체포",
+  "urls": [
+   "https://www.seoul.co.kr/news/society/2026/11/20/20261120500174",
+   "https://www.obsnews.co.kr/news/articleView.html?idxno=1544447"
+  ],
+  "ttl": "헤어진 연인 차에 추적기 2개, \"위치를 알 수 있다\"며 찾아왔다"
  }
 ]
