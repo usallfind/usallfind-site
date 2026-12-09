@@ -170,3 +170,9 @@ html body .fix.fix a[href*="kakao"] b{color:#06142B!important}
 html body .ftabs .ft.on{color:#06142B!important;font-weight:800!important}
 /* 첫 화면 중간 카톡(전화 옆)은 글자 링크로 낮춤 — 끝 안내 칸 1개만 버튼 */
 html body a.m2.m2{background:none!important;border:0!important;box-shadow:none!important;color:#7CC4F2!important;text-decoration:underline!important;text-underline-offset:4px;font-weight:700!important}
+/* 2040: 메인 아래 바도 다른 쪽과 같은 판·버튼 단계 */
+html body .fix.fx4{background:#081A33!important;border:1px solid rgba(124,196,242,.14)!important;box-shadow:0 6px 16px rgba(1,6,16,.55)!important}
+html body .fix.fx4 a:not(.ft):not(.fk){background:#0E2647!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.18),0 3px 8px -4px rgba(1,6,16,.7)!important}
+html body .fix.fx4 a.ft.ft{background:#15325A!important}
+/* 고정 바에 본문 끝이 가려지지 않게: 바 높이 + 16px */
+html body{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
