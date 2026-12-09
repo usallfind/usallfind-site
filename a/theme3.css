@@ -395,3 +395,13 @@ html body .ntab a.on,html body .ntab a[style*="background"]{background:#86C9F4!i
 html body .fc details[open] p,html body .fc details[open] li,html body .fc details[open] .why,html body .fc details[open] span,html body .fc details[open] b{color:#EAF1F8!important}
 html body .fc details[open] .why b{color:#86C9F4!important}
 html body .ntab{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+/* ── 22:31 몰래카메라·추적기 종류 카드: 연한 회청색 (범죄 기기) / 우리 장비는 남색 그대로 ── */
+html body .tc{background:#DCE4EE!important;border:1px solid #C3CFDD!important;border-radius:12px!important;overflow:hidden;box-shadow:var(--sh2)!important}
+html body .tc img{filter:none!important}
+html body .tc .tph{background:#DCE4EE}
+html body .tc .tph:after{display:none!important}
+html body .tc .no{background:rgba(220,228,238,.92);color:#0D1E38!important;padding:3px 8px;border-radius:999px;font-weight:700}
+html body .tc .tx b{color:#0D1E38!important}
+html body .tc .tx span{color:#1E3557!important}
+html body .thr .tc .tph span.no.no,html body .tc .tph .no.no{color:#0D1E38!important;-webkit-text-fill-color:#0D1E38}

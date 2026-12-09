@@ -1,5 +1,6 @@
-G='#EF9F27';G2='#FAC775';L='#5a4a2a';R='#ff6b6b';M='#9aa3b2'
-defs='''<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#22170a"/><stop offset="1" stop-color="#0b0f16"/></radialGradient><pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#EF9F27" stroke-opacity=".06"/></pattern></defs><rect width="640" height="320" fill="url(#bg)"/><rect width="640" height="320" fill="url(#gr)"/>'''
+# 2231: 3안 색 (남색 바탕·하늘색 선·주황 포인트)
+G='#86C9F4';G2='#CCDBEC';L='#3E6E9E';R='#F4983A';M='#CCDBEC'
+defs='''<defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#112B53"/><stop offset="1" stop-color="#081221"/></radialGradient><pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#86C9F4" stroke-opacity=".06"/></pattern></defs><rect width="640" height="320" fill="url(#bg)"/><rect width="640" height="320" fill="url(#gr)"/>'''
 st=f'fill="none" stroke="{G}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"'
 sl=f'fill="none" stroke="{L}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
 def tag(x,y,t,c=R):

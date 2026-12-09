@@ -41,7 +41,10 @@ sec, label, h1, h2 = KINDS[d['kind']]
 E = html.escape
 
 # 그림
-open(f'a/{k}.svg', 'w', encoding='utf-8').write(d['svg'])
+_svg = d['svg']
+for _a, _b in {'#22170a':'#112B53','#0b0f16':'#081221','#EF9F27':'#86C9F4','#5a4a2a':'#3E6E9E','#FAC775':'#CCDBEC','#9aa3b2':'#CCDBEC','#ff6b6b':'#F4983A'}.items():
+    _svg = re.sub(_a, _b, _svg, flags=re.I)   # 2231: 썸네일은 항상 3안 색
+open(f'a/{k}.svg', 'w', encoding='utf-8').write(_svg)
 
 # 본문
 t = open('news-sample.html', encoding='utf-8').read()

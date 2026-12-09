@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320"><defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#22170a"/><stop offset="1" stop-color="#0b0f16"/></radialGradient>
-<pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#EF9F27" stroke-opacity=".06"/></pattern></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320"><defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#112B53"/><stop offset="1" stop-color="#081221"/></radialGradient>
+<pattern id="gr" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#86C9F4" stroke-opacity=".06"/></pattern></defs>
 <rect width="640" height="320" fill="url(#bg)"/><rect width="640" height="320" fill="url(#gr)"/>
-<g fill="none" stroke="#EF9F27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M120 40v240M120 280h400"/><rect x="150" y="70" width="60" height="70" rx="4" stroke="#5a4a2a"/>
+<g fill="none" stroke="#86C9F4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 40v240M120 280h400"/><rect x="150" y="70" width="60" height="70" rx="4" stroke="#3E6E9E"/>
 <rect x="300" y="120" width="120" height="60" rx="8"/><path d="M310 180c0 50 20 70 50 70s50-20 50-70"/><path d="M330 250l-6 30h72l-6-30"/>
-<ellipse cx="360" cy="185" rx="42" ry="12" stroke="#5a4a2a"/>
-<rect x="455" y="150" width="34" height="28" rx="4" stroke="#5a4a2a"/><path d="M472 178v14" stroke="#5a4a2a"/>
-<path d="M460 230h36l-4 50h-28z" stroke="#5a4a2a"/>
+<ellipse cx="360" cy="185" rx="42" ry="12" stroke="#3E6E9E"/>
+<rect x="455" y="150" width="34" height="28" rx="4" stroke="#3E6E9E"/><path d="M472 178v14" stroke="#3E6E9E"/>
+<path d="M460 230h36l-4 50h-28z" stroke="#3E6E9E"/>
 </g>
-<circle cx="398" cy="212" r="6" fill="#ff6b6b"/><circle cx="398" cy="212" r="14" fill="none" stroke="#ff6b6b" stroke-opacity=".6"/><circle cx="398" cy="212" r="24" fill="none" stroke="#ff6b6b" stroke-opacity=".3"/><circle cx="472" cy="240" r="6" fill="#EF9F27"/><circle cx="472" cy="240" r="14" fill="none" stroke="#EF9F27" stroke-opacity=".6"/><circle cx="472" cy="240" r="24" fill="none" stroke="#EF9F27" stroke-opacity=".3"/><circle cx="472" cy="164" r="6" fill="#EF9F27"/><circle cx="472" cy="164" r="14" fill="none" stroke="#EF9F27" stroke-opacity=".6"/><circle cx="472" cy="164" r="24" fill="none" stroke="#EF9F27" stroke-opacity=".3"/>
-<g><rect x="392" y="82" width="180" height="26" rx="13" fill="#ff6b6b" fill-opacity=".15" stroke="#ff6b6b"/><text x="482.0" y="100" text-anchor="middle" font-size="13" fill="#ff6b6b" font-family="sans-serif" font-weight="700">변기 주변 소형 카메라</text></g>
-<text x="150" y="160" font-size="13" fill="#9aa3b2" font-family="sans-serif">점검 순서</text>
-<g font-family="sans-serif" font-size="13" fill="#FAC775"><text x="150" y="184">① 변기 뒤·물탱크</text><text x="150" y="206">② 휴지걸이</text><text x="150" y="228">③ 휴지통·바닥</text></g>
+<circle cx="398" cy="212" r="6" fill="#F4983A"/><circle cx="398" cy="212" r="14" fill="none" stroke="#F4983A" stroke-opacity=".6"/><circle cx="398" cy="212" r="24" fill="none" stroke="#F4983A" stroke-opacity=".3"/><circle cx="472" cy="240" r="6" fill="#86C9F4"/><circle cx="472" cy="240" r="14" fill="none" stroke="#86C9F4" stroke-opacity=".6"/><circle cx="472" cy="240" r="24" fill="none" stroke="#86C9F4" stroke-opacity=".3"/><circle cx="472" cy="164" r="6" fill="#86C9F4"/><circle cx="472" cy="164" r="14" fill="none" stroke="#86C9F4" stroke-opacity=".6"/><circle cx="472" cy="164" r="24" fill="none" stroke="#86C9F4" stroke-opacity=".3"/>
+<g><rect x="392" y="82" width="180" height="26" rx="13" fill="#F4983A" fill-opacity=".15" stroke="#F4983A"/><text x="482.0" y="100" text-anchor="middle" font-size="13" fill="#F4983A" font-family="sans-serif" font-weight="700">변기 주변 소형 카메라</text></g>
+<text x="150" y="160" font-size="13" fill="#CCDBEC" font-family="sans-serif">점검 순서</text>
+<g font-family="sans-serif" font-size="13" fill="#CCDBEC"><text x="150" y="184">① 변기 뒤·물탱크</text><text x="150" y="206">② 휴지걸이</text><text x="150" y="228">③ 휴지통·바닥</text></g>
 </svg>
