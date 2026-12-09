@@ -413,3 +413,51 @@ html body .rail::-webkit-scrollbar,html body .eqr3::-webkit-scrollbar,html body 
 /* 2. 맨 위로 버튼은 고정 바 바로 위로, 안내 글은 왼쪽으로 */
 html body #totop{bottom:calc(86px + env(safe-area-inset-bottom))!important;width:40px!important;height:40px!important}
 html body .hint{text-align:left!important}
+
+/* ── 23:12 확정: 우리 장비 = 아주 옅은 흰색 + 하늘 줄 / 위험 기기 = 회청색 + 빨간 줄·위험 표시 ── */
+/* 우리 장비 카드 (폰 .eq3 · PC .eq) */
+html body div.eq3.eq3.eq3,html body .eq.eq{background-color:#F5F7FA!important;background-image:none!important;border:1px solid #D3DCE7!important;border-top:4px solid #86C9F4!important;border-radius:12px!important;box-shadow:0 4px 10px -4px rgba(1,6,16,.5)!important}
+html body div.eq3.eq3 .eph,html body .eq.eq .im{background:radial-gradient(60% 50% at 50% 45%,#FFFFFF,rgba(255,255,255,0) 70%)!important}
+html body div.eq3.eq3 .eph:before{display:none!important}
+html body div.eq3.eq3 .eph:after{background:radial-gradient(ellipse,rgba(13,30,56,.28),transparent 70%)!important}
+html body div.eq3.eq3 .eph img,html body .eq.eq .im img{filter:drop-shadow(0 8px 8px rgba(13,30,56,.25))!important}
+html body div.eq3.eq3 .etag span,html body .eq.eq>p{color:#1560A8!important}
+html body div.eq3.eq3 .etag,html body div.eq3.eq3 .ecat,html body div.eq3.eq3 .enm,html body .eq.eq b{color:#0D1E38!important}
+html body div.eq3.eq3 .eds,html body .eq.eq span{color:#1E3557!important}
+html body div.eq3.eq3 .enm em{color:#3A5274!important}
+html body div.eq3.eq3 .enum{color:rgba(13,30,56,.10)!important;text-shadow:none!important;filter:none!important;opacity:1!important}
+html body div.eq3.eq3 .ebr{border-color:#9FB2C8!important}
+html body div.eq3.eq3 .eln{background:#F4983A!important}
+html body div.eqr3.marked>*:not(.act){opacity:.75;filter:none}
+/* 장비 크기 맞춤 (눈으로 비슷한 크기, 사진은 그대로) */
+html body div.eq3 .eph{height:186px!important}
+html body div.eq3 .eph img[src*="eq3/16."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/17."]{max-height:124px!important;height:124px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/18."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/19."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/20."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/21."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/22."]{max-height:168px!important;height:168px!important;width:auto!important}
+html body div.eq3 .eph img[src*="eq3/23."]{max-height:168px!important;height:168px!important;width:auto!important}
+@media(min-width:900px){
+ html body .eq .im img[src*="eq3/16."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/17."]{height:67%!important;max-height:67%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/18."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/19."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/20."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/21."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/22."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+ html body .eq .im img[src*="eq3/23."]{height:90%!important;max-height:90%!important;width:auto!important;max-width:92%!important;object-fit:contain}
+}
+/* 위험 기기 카드 (폰 .tc · PC .tile): 빨간 줄 + 위험 표시 */
+html body .tc.tc{border-top:4px solid #EA4646!important;position:relative}
+html body .tc .tph{position:relative}
+html body .tc .tph:before{content:"위험";position:absolute;left:10px;top:10px;z-index:2;background:#B3362F;color:#EAF1F8;font-size:12px;font-weight:800;letter-spacing:.05em;padding:3px 9px;border-radius:999px}
+html body a.tile{border-top:4px solid #EA4646!important;position:relative}
+html body a.tile:before{content:"위험";position:absolute;left:12px;top:12px;z-index:2;background:#B3362F;color:#EAF1F8;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px}
+/* 위험 표시 고침: 기존 사진 칸 효과와 겹치지 않게 :after 사용 */
+html body .tc .tph:before{content:none!important;display:none!important}
+html body .tc .tph:after{content:"위험"!important;display:block!important;position:absolute!important;left:10px!important;top:10px!important;right:auto!important;bottom:auto!important;inset:auto!important;width:auto!important;height:auto!important;z-index:2;background:#B3362F!important;color:#EAF1F8!important;font-size:12px;font-weight:800;letter-spacing:.05em;padding:3px 9px;border-radius:999px;pointer-events:none}
+html body .tc .tph:after{left:10px!important;top:10px!important}
+/* PC 장비 쪽: 카드가 바닥 글에 가리지 않게 스크롤 허용 */
+@media(min-width:900px){html:has(.eqg),html:has(.eqg) body{overflow-y:auto!important;height:auto!important}}
