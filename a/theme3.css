@@ -14,13 +14,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;o
 .ms,.hcopy p.ms,p{color:#E3EEF9}
 .lyr1{box-shadow:inset 0 1px 0 rgba(255,255,255,.07)!important;border-color:transparent!important}
 .lyr2{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 2px 6px rgba(0,0,0,.28)!important;border-color:transparent!important}
-html body .tbar button.on,html body .thr .tbar button.on{background:#15325A!important;color:#7CC4F2!important;box-shadow:inset 0 0 0 1px #2A5A8E!important}
-html body .hbar b,html body .eplab,html body .hcap em{background:#15325A!important;color:#7CC4F2!important}
+html body .tbar button.on,html body .thr .tbar button.on{background:#183966!important;color:#7CC4F2!important;box-shadow:inset 0 0 0 1px #2A5A8E!important}
+html body .hbar b,html body .eplab,html body .hcap em{background:#183966!important;color:#7CC4F2!important}
 html body .rail img,html body .eqs img,html body .sec img:not([src*="logo"]):not([src*="seal"]):not([src*="shield"]){filter:saturate(.88) brightness(.97) contrast(1.02)}
 html body .bc{color:#7CC4F2!important}
 html body .mnav .me,html body .mnav a.mi em{color:#7CC4F2!important}html body .mnav .mreg{color:#A9BED6!important}
 html body a.ecall,html body .ecall{background:#C93A39!important}
-html body .etag span{background:#15325A!important;color:#7CC4F2!important}
+html body .etag span{background:#183966!important;color:#7CC4F2!important}
 html body .tph .no,html body .thr .tph span.no.no{color:#7CC4F2!important;-webkit-text-fill-color:#7CC4F2}
 html body .tph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,51,0) 55%,rgba(8,26,51,.55));pointer-events:none}html body .tph{position:relative}
 html body .etag em,html body .ph em{-webkit-text-fill-color:currentColor}
@@ -28,21 +28,21 @@ html body .etag em,html body .ph em{-webkit-text-fill-color:currentColor}
 
 /* 로고색 3안: 영상 바깥 틀까지 남색, 카톡 노랑, 주황은 전화만 */
 html body .ph{background:transparent!important}
-html body .hero{background:linear-gradient(135deg,#15325A 0%,#0E2647 60%,#081A33 100%)!important;padding:12px 12px 0!important;box-sizing:border-box}
+html body .hero{background:linear-gradient(135deg,#183966 0%,#11294F 60%,#081A33 100%)!important;padding:12px 12px 0!important;box-sizing:border-box}
 html body .hero video{border-radius:12px 12px 0 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
 html body .shade{background:linear-gradient(to bottom,rgba(8,26,51,0),#081A33)!important;height:16%!important}
 html body .brk{border-color:#7CC4F2!important}
-html body .bar{background:#0E2647!important}html body #pb{background:#7CC4F2!important}
-html body .epb{background:#0E2647!important;border-color:#15325A!important}
+html body .bar{background:#11294F!important}html body #pb{background:#7CC4F2!important}
+html body .epb{background:#11294F!important;border-color:#183966!important}
 html body .ep b,html body .epb b{background:#7CC4F2!important;color:#081A33!important}
 html body .hlive{background:rgba(8,26,51,.75)!important;color:#7CC4F2!important}
 html body .men,html body p.men{color:#8FB3D6!important}
-html body .eq3{background:linear-gradient(135deg,#15325A 0%,#0E2647 55%,#081A33 100%)!important}
-html body .ctel{background:linear-gradient(90deg,#15325A,#0E2647)!important}
-html body .tc,html body .tph{background:#0E2647!important}
-html body .tbar button{background:#0E2647!important;border-color:#15325A!important;color:#A9BED6!important}
-html body .tbar button.on,html body .thr .tbar button.on{background:#15325A!important;color:#7CC4F2!important}
-html body .tph::before{content:"";position:absolute;inset:0;background:#15325A;mix-blend-mode:soft-light;opacity:.55;pointer-events:none;z-index:1}
+html body .eq3{background:linear-gradient(135deg,#183966 0%,#11294F 55%,#081A33 100%)!important}
+html body .ctel{background:linear-gradient(90deg,#183966,#11294F)!important}
+html body .tc,html body .tph{background:#11294F!important}
+html body .tbar button{background:#11294F!important;border-color:#183966!important;color:#A9BED6!important}
+html body .tbar button.on,html body .thr .tbar button.on{background:#183966!important;color:#7CC4F2!important}
+html body .tph::before{content:"";position:absolute;inset:0;background:#183966;mix-blend-mode:soft-light;opacity:.55;pointer-events:none;z-index:1}
 html body .tph .no{z-index:2;position:absolute}
 /* 카톡은 노랑 */
 html body a.m2,html body .cta a[href*="kakao"],html body a.mkt,html body a.kbtn{background:#FEE500!important;color:#191600!important;border-color:#FEE500!important}
@@ -50,15 +50,15 @@ html body .fix.fx4 a.fk.fk,html body .fix:not(.fx4) a[href*="kakao"]:last-child{
 html body .fix.fx4 a.fk.fk b{color:#191600!important}
 
 /* ── 장비 사진 칸 통일 (원본 사진은 그대로, 칸만 같은 규칙) ── */
-html body .eq3,html body .eq3.pro{background:linear-gradient(135deg,#15325A 0%,#0E2647 58%,#0B2140 100%)!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eq3,html body .eq3.pro{background:linear-gradient(135deg,#183966 0%,#11294F 58%,#0B2140 100%)!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
 html body .eq3:before,html body .eq3.pro:before{background:linear-gradient(90deg,transparent,rgba(124,196,242,.55),transparent)!important}
 html body .eph{height:152px!important;align-items:flex-end!important;padding-bottom:12px;box-sizing:border-box}
 html body .eph:before,html body .eq3.pro .eph:before{width:84%!important;height:84%!important;top:6%;background:radial-gradient(circle,rgba(124,196,242,.18),transparent 66%)!important}
 html body .eph:after{bottom:8px!important;width:56%!important;height:12px!important;background:radial-gradient(ellipse,rgba(2,8,20,.75),transparent 70%)!important}
 html body .eph img{max-height:124px!important;max-width:86%!important;filter:drop-shadow(0 8px 10px rgba(2,8,20,.55))!important}
 html body .ebr,html body .eq3.pro .ebr{border-color:#7CC4F2!important;opacity:.55!important}
-html body .eqc,html body .eqc2,html body .eqc2.pro{background:linear-gradient(135deg,#15325A,#0E2647)!important;border-color:transparent!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
-html body .eqi{background:#0E2647!important;border-color:#2A5A8E!important;color:#7CC4F2!important}
+html body .eqc,html body .eqc2,html body .eqc2.pro{background:linear-gradient(135deg,#183966,#11294F)!important;border-color:transparent!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eqi{background:#11294F!important;border-color:#2A5A8E!important;color:#7CC4F2!important}
 html body .eqc em{color:#7CC4F2!important}
 
 /* ── 90점 다듬기: 아이콘 한 벌·8px 간격·버튼 반응 규칙 ── */
@@ -77,7 +77,7 @@ html body .hyrs button.on,html body .hyrs .on{background:#7CC4F2!important;color
 /* 1. 바탕은 더 짙게, 카드는 한 단계 밝게 + 옅은 하늘 테두리 */
 html,body{background:#06142B!important}
 body{background:linear-gradient(180deg,#0A1E3B 0%,#06142B 40%,#051226 100%)!important;background-attachment:fixed!important}
-html body .eq3,html body .eq3.pro{background:linear-gradient(180deg,#1C406F 0%,#15345F 60%,#123059 100%)!important;border:1px solid rgba(124,196,242,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 6px 16px rgba(2,8,20,.35)!important}
+html body .eq3,html body .eq3.pro{background:linear-gradient(180deg,#21497F 0%,#15345F 60%,#123059 100%)!important;border:1px solid rgba(124,196,242,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 6px 16px rgba(2,8,20,.35)!important}
 html body .lyr1,html body .lyr2{border:1px solid rgba(124,196,242,.16)!important}
 /* 2. 주황 포인트 한 곳: 제목 밑 짧은 줄 (+ '8종' 숫자는 HTML에서) */
 html body .eln{background:#F08A24!important;height:2px!important}
@@ -93,7 +93,7 @@ html body .lyr1,html body .lyr2{background-image:linear-gradient(180deg,rgba(255
 html body p,html body li,html body .eds,html body .ms{color:#E3EEF9}
 html body small,html body .cfs,html body .etag{color:#B4C8DE}
 html body .lyr1{background-color:#143461!important}
-html body .lyr2{background-color:#1C406F!important}
+html body .lyr2{background-color:#21497F!important}
 
 /* ── 20:25 음각·양각 (빛은 왼쪽 위, 은은하게 2단계) ── */
 /* 양각: 장비 카드·주요 버튼·자체 개발 앱 표시 */
@@ -108,11 +108,11 @@ html body input,html body textarea,html body select{box-shadow:inset 1px 2px 4px
 html body .appshot{box-shadow:0 0 0 2px rgba(1,6,16,.7),0 0 0 9px #061428,0 0 0 10px rgba(124,196,242,.28),0 12px 26px rgba(2,8,20,.5)!important}
 /* 음각: 구분선 2겹 (위 짙게, 아래 옅은 빛) */
 html body hr,html body .line{border:0!important;height:2px!important;background:linear-gradient(180deg,rgba(1,6,16,.6) 50%,rgba(124,196,242,.14) 50%)!important}
-html body .hit i.p{background:#1C406F!important;color:#E3EEF9!important;border:1px solid rgba(124,196,242,.45)!important}
+html body .hit i.p{background:#21497F!important;color:#E3EEF9!important;border:1px solid rgba(124,196,242,.45)!important}
 
 /* ── 20:27 색감 보강 ── */
-/* 색 단계표: 남 #06142B #081A33 #0E2647 #15325A #1C406F / 하늘 #2A5A8E #7CC4F2 #CDE6F8 / 주황 #F08A24 / 흰 #F4F8FC #D6E4F3 / 경보 #EA4646 의심 #F9C12E 안정 #5AAFFD */
-html body{background:linear-gradient(135deg,#0E2647 0%,#081A33 45%,#06142B 100%) fixed!important}
+/* 색 단계표: 남 #06142B #081A33 #11294F #183966 #21497F / 하늘 #2A5A8E #7CC4F2 #CDE6F8 / 주황 #F08A24 / 흰 #F4F8FC #D6E4F3 / 경보 #EA4646 의심 #F9C12E 안정 #5AAFFD */
+html body{background:linear-gradient(135deg,#11294F 0%,#081A33 45%,#06142B 100%) fixed!important}
 html body:before{content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:none;opacity:.01;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 /* 흰 글씨 2단계 */
 html body p,html body li,html body .eds,html body .ms,html body .hit{color:#D6E4F3}
@@ -132,34 +132,34 @@ html body .lv-a,html body .alarm{color:#EA4646!important}html body .lv-s,html bo
 html body .hdots u.on,html body .edots i.on,html body .dots .on{background:#7CC4F2!important}
 html body .hdot{background:#7CC4F2!important;box-shadow:0 0 0 4px rgba(124,196,242,.2)!important}
 /* 로고에 담은 뜻: 다른 카드와 같은 단계, 강조는 테두리 빛 */
-html body .lg{background:#0E2647!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
+html body .lg{background:#11294F!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
 /* 자주 묻는 질문: 닫힌 질문은 짙은 남색, 열린 질문 1개만 밝은 파랑 + 왼쪽 하늘색 세로줄 */
-html body details{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
-html body details[open]{background:#1C406F!important;border-left-color:#7CC4F2!important}
+html body details{background:#11294F!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
+html body details[open]{background:#21497F!important;border-left-color:#7CC4F2!important}
 html body summary em{color:#7CC4F2!important}
 html body summary:after{color:rgba(244,248,252,.6)!important}
 /* 맨 아래 바: 전화 = 짙은 남색 양각 + 주황 글씨, 카톡 = 노랑 그대로, 글씨 진하게 */
 html body .fix:not(.fx4){background:#081A33!important}
-html body .fix.fx4 a.ft.ft,html body .fix:not(.fx4) a[href^="tel:"]:first-child{background:#15325A!important;color:#F08A24!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+html body .fix.fx4 a.ft.ft,html body .fix:not(.fx4) a[href^="tel:"]:first-child{background:#183966!important;color:#F08A24!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
 html body .fix.fx4 a.ft.ft b,html body .fix.fx4 a.ft.ft svg{color:#F08A24!important;filter:none!important}
 html body .fix.fx4 a.fk.fk,html body .fix:not(.fx4) a[href*="kakao"]:last-child{background:#FEE500!important;color:#06142B!important;font-weight:800!important}
 html body .fix.fx4 a.fk.fk b{color:#06142B!important}
 html body .fix.fx4 a:not(.ft):not(.fk){color:#F4F8FC!important;font-weight:700!important}
 html body .fix.fx4 a:not(.ft):not(.fk) b{color:#F4F8FC!important}
 /* 카드 한 단계로 통일 (인사말·로고 뜻·실적 보기) */
-html body .gq,html body .lg.lg,html body a.wk{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.2),0 6px 14px -6px rgba(1,6,16,.7)!important}
+html body .gq,html body .lg.lg,html body a.wk{background:#11294F!important;background-image:none!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.2),0 6px 14px -6px rgba(1,6,16,.7)!important}
 html body .lg.lg{border-color:rgba(124,196,242,.32)!important}
 /* 자주 묻는 질문 카드: 층 색보다 우선 */
-html body .fc details{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
-html body .fc details[open]{background:#1C406F!important;border-left:3px solid #7CC4F2!important}
+html body .fc details{background:#11294F!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
+html body .fc details[open]{background:#21497F!important;border-left:3px solid #7CC4F2!important}
 
 /* 2036: 아래 바 한 규칙 (메인·장비 포함 모든 쪽) — 전화 아이콘·글씨 주황 */
 html body .fix a[href^="tel:"],html body .fix a[href^="tel:"] b,html body .fix a[href^="tel:"] .phi{color:#F08A24!important;filter:none!important}
-html body .fix a[href^="tel:"]{background:#15325A!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+html body .fix a[href^="tel:"]{background:#183966!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
 
 /* ── 20:38 카톡 버튼 줄이기: 노랑은 맨 아래 바 1개만 ── */
 /* 페이지 안 카톡 버튼(맨 끝 안내 칸 1개) = 남색 양각 + 하늘 글씨 */
-html body .cta a[href*="kakao"],html body a.kbtn.kbtn,html body a.mkt.mkt{background:#15325A!important;background-image:none!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+html body .cta a[href*="kakao"],html body a.kbtn.kbtn,html body a.mkt.mkt{background:#183966!important;background-image:none!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
 html body .cta a[href*="kakao"]:active,html body a.kbtn.kbtn:active,html body a.mkt.mkt:active{box-shadow:inset 0 2px 4px rgba(1,6,16,.5),inset 0 -1px 0 rgba(124,196,242,.14)!important;transform:translateY(1px) scale(.98)!important}
 /* 중간 카톡 버튼은 글자 링크로 */
 html body a.btn[href*="kakao"]:not(.kbtn){background:none!important;border:0!important;box-shadow:none!important;color:#7CC4F2!important;text-decoration:underline!important;text-underline-offset:3px;font-weight:700!important}
@@ -172,8 +172,8 @@ html body .ftabs .ft.on{color:#06142B!important;font-weight:800!important}
 html body a.m2.m2{background:none!important;border:0!important;box-shadow:none!important;color:#7CC4F2!important;text-decoration:underline!important;text-underline-offset:4px;font-weight:700!important}
 /* 2040: 메인 아래 바도 다른 쪽과 같은 판·버튼 단계 */
 html body .fix.fx4{background:#081A33!important;border:1px solid rgba(124,196,242,.14)!important;box-shadow:0 6px 16px rgba(1,6,16,.55)!important}
-html body .fix.fx4 a:not(.ft):not(.fk){background:#0E2647!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.18),0 3px 8px -4px rgba(1,6,16,.7)!important}
-html body .fix.fx4 a.ft.ft{background:#15325A!important}
+html body .fix.fx4 a:not(.ft):not(.fk){background:#11294F!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.18),0 3px 8px -4px rgba(1,6,16,.7)!important}
+html body .fix.fx4 a.ft.ft{background:#183966!important}
 /* 고정 바에 본문 끝이 가려지지 않게: 바 높이 + 16px */
 html body{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
 
@@ -182,19 +182,19 @@ html body .hkt{display:none}
 @media(min-width:900px){
  html body{padding-bottom:0!important}
  /* 맨 위 메뉴줄 오른쪽: 전화(남색 양각) + 카톡(노랑) */
- html body .hd a.tel,html body .pch a.ptel{background:#15325A!important;border:1px solid rgba(124,196,242,.28)!important;border-radius:12px;padding:6px 14px!important;color:#F08A24!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important;text-decoration:none}
+ html body .hd a.tel,html body .pch a.ptel{background:#183966!important;border:1px solid rgba(124,196,242,.28)!important;border-radius:12px;padding:6px 14px!important;color:#F08A24!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important;text-decoration:none}
  html body .hd a.tel svg{stroke:#F08A24!important}
  html body .hd a.tel span,html body .pch a.ptel span{color:#F08A24!important}
  html body .hd a.tel small,html body .pch a.ptel small{color:#D6E4F3!important}
  html body .hkt{display:inline-flex!important;align-items:center;gap:6px;margin-left:10px;padding:12px 18px;border-radius:12px;background:#FEE500!important;color:#06142B!important;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px -4px rgba(1,6,16,.75)}
  /* 노랑은 화면에 1개: 본문 카톡은 남색 양각 + 하늘 글씨 */
- html body a.b2[href*="kakao"]{background:#15325A!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+ html body a.b2[href*="kakao"]{background:#183966!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
  /* 글 줄 길이 40~45자 안쪽 */
  html body .ph p,html body .sec p,html body .ans p,html body .why{max-width:44em}
  /* 맨 위 띠 강조 글씨 하늘색 */
  html body a.top b{color:#7CC4F2!important}
  /* 장비 카드 PC 격자: 한 줄 4장 (원래 구조 유지) */
- html body .eq{background:linear-gradient(135deg,#15325A,#0E2647)!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
+ html body .eq{background:linear-gradient(135deg,#183966,#11294F)!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
 }
 /* 마우스 올림: 카드·버튼이 살짝 떠오름 (모든 쪽 같게) */
 @media(hover:hover) and (min-width:900px){
@@ -273,7 +273,7 @@ html body .wm,html body .grid,html body .scan,html body .hero svg,html body .hbg
 }
 /* 3. 무대 조명: 장비 사진 뒤 둥근 하늘빛 + 맨 위 왼쪽 빛 번짐 (빛은 왼쪽 위) */
 html body .eph,html body .eq .im{background:radial-gradient(60% 55% at 45% 42%,rgba(124,196,242,.16),rgba(124,196,242,0) 70%)!important}
-html body{background:radial-gradient(900px 520px at 0 0,rgba(124,196,242,.10),rgba(124,196,242,0) 70%),linear-gradient(135deg,#0E2647 0%,#081A33 45%,#06142B 100%) fixed!important}
+html body{background:radial-gradient(900px 520px at 0 0,rgba(124,196,242,.10),rgba(124,196,242,0) 70%),linear-gradient(135deg,#11294F 0%,#081A33 45%,#06142B 100%) fixed!important}
 /* 4. 유리 질감: 위 메뉴줄·아래 바 반투명 남색 + 뒤 흐림 */
 html body .hd,html body .pch,html body .mtop,html body .fix{background:rgba(8,26,51,.74)!important;-webkit-backdrop-filter:blur(12px) saturate(1.2);backdrop-filter:blur(12px) saturate(1.2)}
 @media(max-width:899px){html body .mtop,html body .fix{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}}
@@ -314,4 +314,25 @@ html body .hd,html body .pch,html body .mtop,html body .fix{background:rgba(8,26
  html.fit body .fpan{font-size:16.5px!important}
  html.fit body .fc details summary{font-size:17px!important}
  html.fit body .grp .hit,html.fit body .grp li,html.fit body .grp p{font-size:16px!important}
+}
+
+/* ── 20:58 PC 메인 + 화면 색 품질 ── */
+@media(min-width:900px){
+ /* 영상 둘레 폰 틀: 남색 양각 + 옅은 하늘 테두리 (영상 속은 그대로) */
+ html body .hv1,html body .rv2{box-shadow:0 0 0 2px rgba(124,196,242,.35),0 0 0 9px #11294F,0 0 0 10px rgba(124,196,242,.22),inset 0 1px 0 rgba(160,215,250,.3),0 24px 48px -16px rgba(1,6,16,.6)!important}
+ /* 주황 전화 버튼 글씨: 짙은 남색 (대비 7 이상) */
+ html body a.b.b1,html body a.m1{color:#06142B!important;font-weight:800!important}
+ html body a.b.b1 b{color:#06142B!important}
+ /* 왼쪽 설명 글·작은 영어 줄 */
+ html body .hcopy>p:not(.en1):not(.en2){font-size:18px!important;line-height:1.75}
+ html body .hcopy .en1,html body .hcopy .en2{font-size:13px!important}
+ html body .hcopy p span,html body .hcopy .reg{font-size:14px!important}
+}
+/* 색 재현: 넓은 색(Display P3) 화면에서만 하늘·주황 포인트를 조금 더 선명하게, 아니면 그대로(sRGB) */
+@supports (color:color(display-p3 1 1 1)){
+ @media(color-gamut:p3){
+  html body a.b.b1,html body a.m1{background:color(display-p3 .93 .55 .2)!important}
+  html body .fix a[href^="tel:"],html body .hd a.tel span,html body .pch a.ptel span{color:color(display-p3 .93 .55 .2)!important}
+  html body .k,html body .kicker,html body .ne,html body summary em{color:color(display-p3 .52 .76 .93)!important}
+ }
 }
