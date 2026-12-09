@@ -176,3 +176,43 @@ html body .fix.fx4 a:not(.ft):not(.fk){background:#0E2647!important;box-shadow:i
 html body .fix.fx4 a.ft.ft{background:#15325A!important}
 /* 고정 바에 본문 끝이 가려지지 않게: 바 높이 + 16px */
 html body{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
+
+/* ── 20:42 PC 화면 (가로 900px 이상만, 폰은 그대로) ── */
+html body .hkt{display:none}
+@media(min-width:900px){
+ html body{padding-bottom:0!important}
+ /* 맨 위 메뉴줄 오른쪽: 전화(남색 양각) + 카톡(노랑) */
+ html body .hd a.tel,html body .pch a.ptel{background:#15325A!important;border:1px solid rgba(124,196,242,.28)!important;border-radius:12px;padding:6px 14px!important;color:#F08A24!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important;text-decoration:none}
+ html body .hd a.tel svg{stroke:#F08A24!important}
+ html body .hd a.tel span,html body .pch a.ptel span{color:#F08A24!important}
+ html body .hd a.tel small,html body .pch a.ptel small{color:#D6E4F3!important}
+ html body .hkt{display:inline-flex!important;align-items:center;gap:6px;margin-left:10px;padding:12px 18px;border-radius:12px;background:#FEE500!important;color:#06142B!important;font-weight:800;font-size:15px;text-decoration:none;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 4px 10px -4px rgba(1,6,16,.75)}
+ /* 노랑은 화면에 1개: 본문 카톡은 남색 양각 + 하늘 글씨 */
+ html body a.b2[href*="kakao"]{background:#15325A!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+ /* 글 줄 길이 40~45자 안쪽 */
+ html body .ph p,html body .sec p,html body .ans p,html body .why{max-width:44em}
+ /* 맨 위 띠 강조 글씨 하늘색 */
+ html body a.top b{color:#7CC4F2!important}
+ /* 장비 카드 PC 격자: 한 줄 4장 (원래 구조 유지) */
+ html body .eq{background:linear-gradient(135deg,#15325A,#0E2647)!important;border:1px solid rgba(124,196,242,.18)!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
+}
+/* 마우스 올림: 카드·버튼이 살짝 떠오름 (모든 쪽 같게) */
+@media(hover:hover) and (min-width:900px){
+ html body .eq,html body .grp,html body .gq,html body .lg.lg,html body .hbox,html body a.wk,html body .fc details,html body .eq3{transition:transform .18s ease,box-shadow .18s ease}
+ html body .eq:hover,html body .grp:hover,html body .gq:hover,html body .lg.lg:hover,html body .hbox:hover,html body a.wk:hover,html body .fc details:hover,html body .eq3:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 rgba(160,215,250,.34),0 12px 22px -10px rgba(1,6,16,.85)!important}
+ html body a.b:hover,html body .hkt:hover,html body .hd a.tel:hover,html body .pch a.ptel:hover,html body .cta a:hover,html body a.kbtn:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 18px -8px rgba(1,6,16,.85)!important}
+}
+/* PC 첫 화면 영상 칸에도 같은 남색 덮개 */
+html body .hv1{position:relative}
+html body .hv1 video{filter:saturate(.88) contrast(1.03)}
+html body .hv1:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(135deg,rgba(124,196,242,.10),rgba(8,26,51,.22));mix-blend-mode:multiply}
+html body .hv1:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:rgba(28,64,111,.16);mix-blend-mode:color}
+html body .hv1>*:not(video){position:relative;z-index:2}
+html body .hv1>.lv,html body .hv1>.snd{position:absolute}
+@media(min-width:900px){
+ html body .hd a.tel,html body .pch a.ptel{padding:4px 12px!important}
+ html body .hd a.tel span,html body .pch a.ptel span{font-size:18px!important;line-height:1.15}
+ html body .hd a.tel small,html body .pch a.ptel small{font-size:11px!important}
+ html body .hd a.tel svg{width:20px;height:20px}
+ html body .hkt{padding:9px 14px;font-size:14px;margin-left:8px}
+}
