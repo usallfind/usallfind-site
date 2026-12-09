@@ -356,3 +356,10 @@ html body footer span,html body .ft span,html body .pcf span{color:#CCDBEC!impor
 html body .fi2,html body .fi2 span{color:#CCDBEC!important}
 html body .hcopy p.men.men,html body p.men.men{color:#CCDBEC!important}
 html body .ans p,html body .qlab,html body .fpan p{color:#CCDBEC!important}
+/* 21시 지시: 줄바꿈 깨짐 방지 (한 글자만 다음 줄로 넘어가지 않게) */
+html body p,html body li,html body span,html body b,html body small,html body h1,html body h2,html body summary{word-break:keep-all}
+html body .lgt,html body .lgt b,html body .lgo b{white-space:nowrap}
+html body footer p,html body .ft p,html body .pcf p{white-space:normal}
+html body footer .cp,html body .ft small,html body footer small{white-space:nowrap}
+
+@media(min-width:900px){html body footer p:last-child,html body .ft p:last-child{white-space:nowrap}}
