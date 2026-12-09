@@ -336,3 +336,10 @@ html body .hd,html body .pch,html body .mtop,html body .fix{background:rgba(8,26
   html body .k,html body .kicker,html body .ne,html body summary em{color:color(display-p3 .52 .76 .93)!important}
  }
 }
+@media(min-width:900px){
+ html body .hcopy{max-width:min(680px,52vw)!important}
+ html body .hcopy>p:not(.en1):not(.en2){font-size:17px!important}
+ html body .hcopy p b{white-space:nowrap}
+}
+html body .hcopy .reg{border-color:rgba(124,196,242,.35)!important;color:#D6E4F3!important}
+html body .hcopy a[href*="experience"]{color:#7CC4F2!important;border-color:rgba(124,196,242,.4)!important}
