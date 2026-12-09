@@ -113,7 +113,7 @@ html body .hit i.p{background:#1C406F!important;color:#E3EEF9!important;border:1
 /* ── 20:27 색감 보강 ── */
 /* 색 단계표: 남 #06142B #081A33 #0E2647 #15325A #1C406F / 하늘 #2A5A8E #7CC4F2 #CDE6F8 / 주황 #F08A24 / 흰 #F4F8FC #D6E4F3 / 경보 #EA4646 의심 #F9C12E 안정 #5AAFFD */
 html body{background:linear-gradient(135deg,#0E2647 0%,#081A33 45%,#06142B 100%) fixed!important}
-html body:before{content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:none;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+html body:before{content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:none;opacity:.01;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 /* 흰 글씨 2단계 */
 html body p,html body li,html body .eds,html body .ms,html body .hit{color:#D6E4F3}
 html body h1,html body h2,html body h3,html body .serif,html body b,html body strong{color:#F4F8FC}
@@ -152,3 +152,7 @@ html body .lg.lg{border-color:rgba(124,196,242,.32)!important}
 /* 자주 묻는 질문 카드: 층 색보다 우선 */
 html body .fc details{background:#0E2647!important;background-image:none!important;border:1px solid rgba(124,196,242,.16)!important;border-left:3px solid transparent!important}
 html body .fc details[open]{background:#1C406F!important;border-left:3px solid #7CC4F2!important}
+
+/* 2036: 아래 바 한 규칙 (메인·장비 포함 모든 쪽) — 전화 아이콘·글씨 주황 */
+html body .fix a[href^="tel:"],html body .fix a[href^="tel:"] b,html body .fix a[href^="tel:"] .phi{color:#F08A24!important;filter:none!important}
+html body .fix a[href^="tel:"]{background:#15325A!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
