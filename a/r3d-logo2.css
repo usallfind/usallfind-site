@@ -1,0 +1,74 @@
+/* 둥근 박스: 면은 평평, 둥근 끝에만 은은한 입체 (2026-12-08 확정) — PC·폰 공통 */
+/* 폰: 신뢰 3칸 */
+.trust{gap:8px;padding:14px 12px;background:transparent!important;border-bottom:0!important}
+.trust div{border:1px solid rgba(124,196,242,.16)!important;border-radius:20px;padding:14px 4px 12px!important;
+ background:#0f1a2d;
+ box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+/* 폰: 위협 종류 버튼 */
+.tbar{gap:8px;padding:2px 2px 8px}
+.tbar button{border-radius:999px!important;border:1px solid rgba(255,255,255,.07)!important;padding:8px 16px!important;
+ background:#151c27!important;color:#b9c0cc!important;
+ box-shadow:0 2px 5px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.tbar button.on{background:#F08A24!important;color:#2a1500!important;font-weight:700;border-color:rgba(255,230,170,.6)!important;
+ box-shadow:0 3px 8px rgba(47,111,168,.22),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
+/* 폰: 맨 아래 떠 있는 막대 */
+.fx4{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;border-radius:999px!important;
+ padding:6px!important;gap:4px;border:1px solid rgba(255,255,255,.08)!important;
+ background:#121821!important;
+ box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fx4 a{height:54px!important;border-radius:999px!important}
+.fx4 a.ft{background:#15325A!important;
+ box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fx4 a.fk{background:#F08A24!important;
+ box-shadow:0 3px 8px rgba(47,111,168,.25),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
+body:has(.fx4){padding-bottom:96px!important}
+/* 폰 다른 페이지: 아래 전화·카톡 줄 */
+.fix:not(.fx4){margin:10px 12px calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(255,255,255,.08)!important;border-radius:999px;padding:6px;gap:6px;
+ background:#121821;box-shadow:0 6px 16px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fix:not(.fx4) a{border:0!important;border-radius:999px;padding:12px!important}
+.fix:not(.fx4) a:first-child{background:#15325A!important;box-shadow:0 2px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+.fix:not(.fx4) a:last-child{background:#F08A24!important;color:#2a1500!important;font-weight:700;
+ box-shadow:0 3px 8px rgba(47,111,168,.25),inset 0 1px 0 rgba(255,255,255,.40),inset 0 -1px 2px rgba(140,60,0,.30)}
+/* PC: 카드 박스에 같은 입체감 */
+.tile,.eq{box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.09),inset 0 -2px 0 rgba(0,0,0,.35)!important}
+/* ── 2단계 (2026-12-08): 버튼만 모서리를 살짝 둥글게(10px). 박스·띠·사진 칸은 그대로 ── */
+.ft,.wopen,.more,button.nav,a.btn,.btn.sbtn,.ecall,.yt,.pyt,.mcall,.mkt,.cta a,.wk{border-radius:10px!important}
+.ft,.wopen,.more,button.nav,.yt,.pyt,.ecall,.mcall,.mkt,.cta a,.wk,a.btn{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),inset 0 -1px 2px rgba(0,0,0,.35)}
+/* 비밀 보장 마크 (금색 인장 · 가운데 회사 방패) */
+.cfl{flex:0 0 56px!important;height:56px!important;background:none!important;box-shadow:none!important;border-radius:50%}
+.cfl .cfseal{width:56px;height:56px;display:block;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
+.secret .cfseal{width:58px;height:58px;flex:none;margin:-6px 0;filter:drop-shadow(0 3px 6px rgba(90,40,0,.45))}
+/* 첫 화면 큰 상담 버튼도 모서리만 살짝 둥글게 (통일) */
+a.b.b1,a.b.b2,a.m1,a.m2{border-radius:10px!important}
+/* 펼쳐 보기 안의 주황 버튼도 모서리 통일 */
+.wopen b{border-radius:8px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 2px rgba(140,60,0,.3)}
+
+/* 작은 레이더 표시 (실제 점검 화면 표시용) */
+.rdr{position:relative;display:inline-block;flex:none;width:20px;height:20px;border-radius:50%;vertical-align:-4px;margin-right:6px;
+ background:radial-gradient(circle,rgba(226,75,74,.0) 0 38%,rgba(226,75,74,.35) 39% 41%,transparent 42% 70%,rgba(226,75,74,.45) 71% 74%,transparent 75%),#120708;
+ box-shadow:0 0 0 1px rgba(226,75,74,.55),0 0 8px rgba(226,75,74,.45);overflow:hidden}
+.rdr:before{content:"";position:absolute;inset:0;border-radius:50%;
+ background:conic-gradient(from 0deg,rgba(255,110,110,1),rgba(255,90,90,.35) 70deg,transparent 90deg);animation:rdrs 2s linear infinite}
+.rdr:after{content:"";position:absolute;left:50%;top:50%;width:4px;height:4px;margin:-2px 0 0 -2px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 4px #ff5a5a}
+@keyframes rdrs{to{transform:rotate(360deg)}}
+/* 강조 글자 딱지(꼭 · 자체 개발 앱)도 모서리 살짝 둥글게 */
+.wh em,.ownb{border-radius:5px;display:inline-block;line-height:1.35}
+.live i.rdr,.lv i.rdr{width:20px!important;height:20px!important;animation:none!important;
+ background:radial-gradient(circle,transparent 0 38%,rgba(226,75,74,.35) 39% 41%,transparent 42% 70%,rgba(226,75,74,.45) 71% 74%,transparent 75%),#120708!important}
+.lv{display:inline-flex;align-items:center}
+/* EP 번호 딱지도 모서리 살짝 둥글게 */
+.ep b,.hvc b{border-radius:5px!important}
+/* 탐지 이야기 글 아래 '영상으로 보기' (같은 사건 쇼츠 링크) */
+.shortbox{display:flex;align-items:center;gap:12px;margin:22px 0 0;padding:12px 14px;border:1px solid #2A5A8E;border-radius:10px;background:#0E2647;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 2px 0 rgba(0,0,0,.35)}
+.shortbox .sbi{flex:none;width:40px;height:40px;border-radius:10px;background:#FF0000;display:flex;align-items:center;justify-content:center}
+.shortbox .sbt{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.shortbox em{font-style:normal;font-size:11.5px;color:#7CC4F2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shortbox b{font-size:15px;color:#fff;font-weight:700;line-height:1.35}
+.shortbox .sbg{flex:none;font-size:12.5px;color:#7CC4F2;border:1px solid #2A5A8E;border-radius:10px;padding:7px 10px;white-space:nowrap}
+.shortbox:hover{border-color:#7CC4F2}
+/* 12/9 색 정리 2단계 (사장님 시안 OK): 모든 쪽 카톡 버튼 테두리형, 폰 하단 바 카톡 어둡게, PC 메인 영어 줄 옅게 */
+html body .cta a[href*="kakao"],html body a.mkt,html body a.kbtn,html body a.b2[href*="kakao"]{background:transparent!important;border:1.5px solid #2A5A8E!important;color:#E3EEF9!important;box-shadow:none!important}
+html body .cta a[href*="kakao"]:hover,html body a.mkt:hover,html body a.kbtn:hover{border-color:#7CC4F2!important}
+html body .fix:not(.fx4) a[href*="kakao"]:last-child{background:#15325A!important;color:#F08A24!important}
+html body p.en1{color:#A9BED6!important;font-size:13px!important;letter-spacing:6px!important;font-weight:700!important}
+html body .hcopy p.en2.en2,html body p.en2.en2{color:#A9BED6!important}
