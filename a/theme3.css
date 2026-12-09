@@ -405,3 +405,11 @@ html body .tc .no{background:rgba(220,228,238,.92);color:#0D1E38!important;paddi
 html body .tc .tx b{color:#0D1E38!important}
 html body .tc .tx span{color:#1E3557!important}
 html body .thr .tc .tph span.no.no,html body .tc .tph .no.no{color:#0D1E38!important;-webkit-text-fill-color:#0D1E38}
+
+/* ── 22:50 작은 수정 ── */
+/* 1. 옆으로 넘기는 칸 아래 회색 스크롤 막대 숨김 */
+html body .rail,html body .eqr3,html body .eqr,html body .hrail,html body .tbar,html body .ftabs{scrollbar-width:none!important;-ms-overflow-style:none}
+html body .rail::-webkit-scrollbar,html body .eqr3::-webkit-scrollbar,html body .eqr::-webkit-scrollbar,html body .hrail::-webkit-scrollbar,html body .tbar::-webkit-scrollbar,html body .ftabs::-webkit-scrollbar{display:none!important;width:0;height:0}
+/* 2. 맨 위로 버튼은 고정 바 바로 위로, 안내 글은 왼쪽으로 */
+html body #totop{bottom:calc(86px + env(safe-area-inset-bottom))!important;width:40px!important;height:40px!important}
+html body .hint{text-align:left!important}
