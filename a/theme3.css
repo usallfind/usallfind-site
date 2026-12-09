@@ -156,3 +156,17 @@ html body .fc details[open]{background:#1C406F!important;border-left:3px solid #
 /* 2036: 아래 바 한 규칙 (메인·장비 포함 모든 쪽) — 전화 아이콘·글씨 주황 */
 html body .fix a[href^="tel:"],html body .fix a[href^="tel:"] b,html body .fix a[href^="tel:"] .phi{color:#F08A24!important;filter:none!important}
 html body .fix a[href^="tel:"]{background:#15325A!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+
+/* ── 20:38 카톡 버튼 줄이기: 노랑은 맨 아래 바 1개만 ── */
+/* 페이지 안 카톡 버튼(맨 끝 안내 칸 1개) = 남색 양각 + 하늘 글씨 */
+html body .cta a[href*="kakao"],html body a.kbtn.kbtn,html body a.mkt.mkt{background:#15325A!important;background-image:none!important;color:#7CC4F2!important;border:1px solid rgba(124,196,242,.32)!important;font-weight:800!important;box-shadow:inset 0 1px 0 rgba(160,215,250,.3),0 4px 10px -4px rgba(1,6,16,.75)!important}
+html body .cta a[href*="kakao"]:active,html body a.kbtn.kbtn:active,html body a.mkt.mkt:active{box-shadow:inset 0 2px 4px rgba(1,6,16,.5),inset 0 -1px 0 rgba(124,196,242,.14)!important;transform:translateY(1px) scale(.98)!important}
+/* 중간 카톡 버튼은 글자 링크로 */
+html body a.btn[href*="kakao"]:not(.kbtn){background:none!important;border:0!important;box-shadow:none!important;color:#7CC4F2!important;text-decoration:underline!important;text-underline-offset:3px;font-weight:700!important}
+/* 맨 아래 바 카톡만 노랑 (위 규칙보다 우선) */
+html body .fix.fix a[href*="kakao"]{background:#FEE500!important;color:#06142B!important;border:0!important;font-weight:800!important}
+html body .fix.fix a[href*="kakao"] b{color:#06142B!important}
+/* 자주 묻는 질문 선택된 칸 글씨 짙은 남색 */
+html body .ftabs .ft.on{color:#06142B!important;font-weight:800!important}
+/* 첫 화면 중간 카톡(전화 옆)은 글자 링크로 낮춤 — 끝 안내 칸 1개만 버튼 */
+html body a.m2.m2{background:none!important;border:0!important;box-shadow:none!important;color:#7CC4F2!important;text-decoration:underline!important;text-underline-offset:4px;font-weight:700!important}
