@@ -216,3 +216,10 @@ html body .hv1>.lv,html body .hv1>.snd{position:absolute}
  html body .hd a.tel svg{width:20px;height:20px}
  html body .hkt{padding:9px 14px;font-size:14px;margin-left:8px}
 }
+@media(min-width:900px){
+ html body .pch .ne,html body .pch nav a .ne{color:#7CC4F2!important}
+ html body .pch nav a.on .nk{color:#F4F8FC!important}
+ html body .pch .pw{gap:10px;padding-right:20px;box-sizing:border-box}
+ html body .pch .hkt{margin-left:0}
+ html body .pch .pyt{font-size:0!important;padding:8px 10px!important;gap:0!important}
+}
