@@ -66,3 +66,9 @@ a.b.b1,a.b.b2,a.m1,a.m2{border-radius:10px!important}
 .shortbox b{font-size:15px;color:#fff;font-weight:700;line-height:1.35}
 .shortbox .sbg{flex:none;font-size:12.5px;color:#FAC775;border:1px solid #8a5d14;border-radius:10px;padding:7px 10px;white-space:nowrap}
 .shortbox:hover{border-color:#EF9F27}
+/* 12/9 색 정리 2단계 (사장님 시안 OK): 모든 쪽 카톡 버튼 테두리형, 폰 하단 바 카톡 어둡게, PC 메인 영어 줄 옅게 */
+html body .cta a[href*="kakao"],html body a.mkt,html body a.kbtn,html body a.b2[href*="kakao"]{background:transparent!important;border:1.5px solid #8a6a2a!important;color:#F4E3B5!important;box-shadow:none!important}
+html body .cta a[href*="kakao"]:hover,html body a.mkt:hover,html body a.kbtn:hover{border-color:#EF9F27!important}
+html body .fix:not(.fx4) a[href*="kakao"]:last-child{background:#1c2430!important;color:#F2A21E!important}
+html body p.en1{color:#56606f!important;font-size:13px!important;letter-spacing:6px!important;font-weight:700!important}
+html body .hcopy p.en2.en2,html body p.en2.en2{color:#56606f!important}
