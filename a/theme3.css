@@ -1,0 +1,74 @@
+/* 로고색판 보정: 주황은 누를 것에만 */
+html body .kicker,html body p.kicker,html body .hcopy p.kicker.kicker{color:#7CC4F2!important}
+html body .fix.fx4 a.fk.fk{color:#7CC4F2!important}
+html body .mh em,html body h1 em{background:none!important;-webkit-text-fill-color:#7CC4F2!important;color:#7CC4F2!important}
+html body .fix.fx4 a.ft.ft{background:#F08A24!important;color:#2a1500!important}
+html body .fix.fx4 a.ft.ft b{filter:none}
+html body .rule{background:#2A5A8E!important}
+
+
+/* 로고색 2안: 남색 3층 + 주황(누를 것) + 하늘(선·작은 제목) */
+html,body{background:#081A33!important}
+body{background:linear-gradient(180deg,#0C2242 0%,#081A33 38%,#071730 100%)!important;background-attachment:fixed!important}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.028;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ms,.hcopy p.ms,p{color:#E3EEF9}
+.lyr1{box-shadow:inset 0 1px 0 rgba(255,255,255,.07)!important;border-color:transparent!important}
+.lyr2{box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 2px 6px rgba(0,0,0,.28)!important;border-color:transparent!important}
+html body .tbar button.on,html body .thr .tbar button.on{background:#15325A!important;color:#7CC4F2!important;box-shadow:inset 0 0 0 1px #2A5A8E!important}
+html body .hbar b,html body .eplab,html body .hcap em{background:#15325A!important;color:#7CC4F2!important}
+html body .rail img,html body .eqs img,html body .sec img:not([src*="logo"]):not([src*="seal"]):not([src*="shield"]){filter:saturate(.88) brightness(.97) contrast(1.02)}
+html body .bc{color:#7CC4F2!important}
+html body .mnav .me,html body .mnav a.mi em{color:#7CC4F2!important}html body .mnav .mreg{color:#A9BED6!important}
+html body a.ecall,html body .ecall{background:#C93A39!important}
+html body .etag span{background:#15325A!important;color:#7CC4F2!important}
+html body .tph .no,html body .thr .tph span.no.no{color:#7CC4F2!important;-webkit-text-fill-color:#7CC4F2}
+html body .tph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,51,0) 55%,rgba(8,26,51,.55));pointer-events:none}html body .tph{position:relative}
+html body .etag em,html body .ph em{-webkit-text-fill-color:currentColor}
+
+
+/* 로고색 3안: 영상 바깥 틀까지 남색, 카톡 노랑, 주황은 전화만 */
+html body .ph{background:transparent!important}
+html body .hero{background:linear-gradient(180deg,#15325A 0%,#0E2647 60%,#081A33 100%)!important;padding:12px 12px 0!important;box-sizing:border-box}
+html body .hero video{border-radius:12px 12px 0 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+html body .shade{background:linear-gradient(to bottom,rgba(8,26,51,0),#081A33)!important;height:16%!important}
+html body .brk{border-color:#7CC4F2!important}
+html body .bar{background:#0E2647!important}html body #pb{background:#7CC4F2!important}
+html body .epb{background:#0E2647!important;border-color:#15325A!important}
+html body .ep b,html body .epb b{background:#7CC4F2!important;color:#081A33!important}
+html body .hlive{background:rgba(8,26,51,.75)!important;color:#7CC4F2!important}
+html body .men,html body p.men{color:#8FB3D6!important}
+html body .eq3{background:linear-gradient(170deg,#15325A 0%,#0E2647 55%,#081A33 100%)!important}
+html body .ctel{background:linear-gradient(90deg,#15325A,#0E2647)!important}
+html body .tc,html body .tph{background:#0E2647!important}
+html body .tbar button{background:#0E2647!important;border-color:#15325A!important;color:#A9BED6!important}
+html body .tbar button.on,html body .thr .tbar button.on{background:#15325A!important;color:#7CC4F2!important}
+html body .tph::before{content:"";position:absolute;inset:0;background:#15325A;mix-blend-mode:soft-light;opacity:.55;pointer-events:none;z-index:1}
+html body .tph .no{z-index:2;position:absolute}
+/* 카톡은 노랑 */
+html body a.m2,html body .cta a[href*="kakao"],html body a.mkt,html body a.kbtn{background:#FEE500!important;color:#191600!important;border-color:#FEE500!important}
+html body .fix.fx4 a.fk.fk,html body .fix:not(.fx4) a[href*="kakao"]:last-child{background:#FEE500!important;color:#191600!important}
+html body .fix.fx4 a.fk.fk b{color:#191600!important}
+
+/* ── 장비 사진 칸 통일 (원본 사진은 그대로, 칸만 같은 규칙) ── */
+html body .eq3,html body .eq3.pro{background:linear-gradient(180deg,#15325A 0%,#0E2647 58%,#0B2140 100%)!important;border:0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eq3:before,html body .eq3.pro:before{background:linear-gradient(90deg,transparent,rgba(124,196,242,.55),transparent)!important}
+html body .eph{height:152px!important;align-items:flex-end!important;padding-bottom:12px;box-sizing:border-box}
+html body .eph:before,html body .eq3.pro .eph:before{width:84%!important;height:84%!important;top:6%;background:radial-gradient(circle,rgba(124,196,242,.18),transparent 66%)!important}
+html body .eph:after{bottom:8px!important;width:56%!important;height:12px!important;background:radial-gradient(ellipse,rgba(2,8,20,.75),transparent 70%)!important}
+html body .eph img{max-height:124px!important;max-width:86%!important;filter:drop-shadow(0 8px 10px rgba(2,8,20,.55))!important}
+html body .ebr,html body .eq3.pro .ebr{border-color:#7CC4F2!important;opacity:.55!important}
+html body .eqc,html body .eqc2,html body .eqc2.pro{background:linear-gradient(180deg,#15325A,#0E2647)!important;border-color:transparent!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html body .eqi{background:#0E2647!important;border-color:#2A5A8E!important;color:#7CC4F2!important}
+html body .eqc em{color:#7CC4F2!important}
+
+/* ── 90점 다듬기: 아이콘 한 벌·8px 간격·버튼 반응 규칙 ── */
+html body svg[stroke]:not([stroke="none"]){stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+html body .sec{padding-top:32px;padding-bottom:32px}
+html body .trust{gap:8px!important}
+html body .mbtn{gap:8px!important}
+html body a.m1,html body a.m2,html body .cta a,html body .fix a,html body button,html body a.btn,html body .ecall,html body .vmore,html body .shortbox{transition:transform .12s ease,filter .12s ease,box-shadow .12s ease}
+html body a.m1:active,html body a.m2:active,html body .cta a:active,html body .fix a:active,html body button:active,html body a.btn:active,html body .ecall:active,html body .shortbox:active{transform:scale(.97);filter:brightness(.92)}
+html body a.m1,html body .fix.fx4 a.ft.ft{box-shadow:0 4px 12px rgba(240,138,36,.28)!important}
+/* 아래 바 전화는 모든 쪽에서 주황, 연도 칩·탭 선택은 하늘색 */
+html body .fix:not(.fx4) a[href^="tel:"]:first-child{background:#F08A24!important;color:#2a1500!important}
+html body .hyrs button.on,html body .hyrs .on{background:#7CC4F2!important;color:#081A33!important;border-color:#7CC4F2!important}
