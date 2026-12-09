@@ -363,3 +363,12 @@ html body footer p,html body .ft p,html body .pcf p{white-space:normal}
 html body footer .cp,html body .ft small,html body footer small{white-space:nowrap}
 
 @media(min-width:900px){html body footer p:last-child,html body .ft p:last-child{white-space:nowrap}}
+/* 2105 적용 전 전체 쪽 대비 보강 */
+html body a.ecall.ecall:not(.emg a),html body .nnew{background:#B3362F!important;color:#EAF1F8!important}
+html body .fi3,html body .fi3 span,html body .hint,html body .muted,html body span.muted{color:#CCDBEC!important}
+html body .sic2 b{color:#081221!important}
+html body p.tag{color:#86C9F4!important}
+html body .sim b,html body .xbrand b{color:#0D5FA8}
+html body .start small,html body button.start{color:#081221!important}
+html body .alg b,html body .applogo b{color:#165A9E!important}
+html body .logo>b{color:#165A9E!important}
