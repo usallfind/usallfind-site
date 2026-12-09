@@ -86,3 +86,26 @@ html body .eds{color:#D6E4F3!important}
 html body .enm em{color:#A9BED6!important}
 /* 4. 앱 화면은 실제 앱 그대로, 둘레에 짙은 남색 폰 테두리 */
 html body .appshot{margin:10px 10px 14px;box-shadow:0 0 0 9px #061428,0 0 0 10px rgba(124,196,242,.28),0 12px 26px rgba(2,8,20,.5)!important}
+
+/* ── 20:23 마무리: 모든 쪽 같은 규칙 ── */
+html body .rule{background:#F08A24!important;height:2px!important;width:28px!important}
+html body .lyr1,html body .lyr2{background-image:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0))!important}
+html body p,html body li,html body .eds,html body .ms{color:#E3EEF9}
+html body small,html body .cfs,html body .etag{color:#B4C8DE}
+html body .lyr1{background-color:#143461!important}
+html body .lyr2{background-color:#1C406F!important}
+
+/* ── 20:25 음각·양각 (빛은 왼쪽 위, 은은하게 2단계) ── */
+/* 양각: 장비 카드·주요 버튼·자체 개발 앱 표시 */
+html body .eq3{box-shadow:inset 0 1px 0 rgba(160,215,250,.28),0 6px 14px -6px rgba(1,6,16,.75)!important}
+html body .btn,html body .fix a,html body .cta a,html body a.kbtn,html body .mcall,html body .m1,html body .m2,html body .ownb{box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 4px 10px -4px rgba(1,6,16,.7)!important;transition:box-shadow .12s,transform .12s,filter .12s}
+html body .btn:active,html body .fix a:active,html body .cta a:active,html body a.kbtn:active,html body .mcall:active,html body .m1:active,html body .m2:active{box-shadow:inset 0 2px 4px rgba(1,6,16,.5),inset 0 -1px 0 rgba(124,196,242,.14)!important;transform:translateY(1px) scale(.98)!important}
+/* 음각: 큰 번호 */
+html body .enum{color:rgba(10,30,58,.35)!important;-webkit-text-stroke:0!important;text-shadow:-1px -1px 0 rgba(0,0,0,.3),1px 1px 0 rgba(124,196,242,.2)!important}
+/* 음각: 입력칸 */
+html body input,html body textarea,html body select{box-shadow:inset 1px 2px 4px rgba(1,6,16,.55),inset 0 -1px 0 rgba(124,196,242,.12)!important}
+/* 음각: 앱 화면 둘레 폰 테두리 안쪽 */
+html body .appshot{box-shadow:0 0 0 2px rgba(1,6,16,.7),0 0 0 9px #061428,0 0 0 10px rgba(124,196,242,.28),0 12px 26px rgba(2,8,20,.5)!important}
+/* 음각: 구분선 2겹 (위 짙게, 아래 옅은 빛) */
+html body hr,html body .line{border:0!important;height:2px!important;background:linear-gradient(180deg,rgba(1,6,16,.6) 50%,rgba(124,196,242,.14) 50%)!important}
+html body .hit i.p{background:#1C406F!important;color:#E3EEF9!important;border:1px solid rgba(124,196,242,.45)!important}
