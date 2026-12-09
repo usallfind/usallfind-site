@@ -372,3 +372,26 @@ html body .sim b,html body .xbrand b{color:#0D5FA8}
 html body .start small,html body button.start{color:#081221!important}
 html body .alg b,html body .applogo b{color:#165A9E!important}
 html body .logo>b{color:#165A9E!important}
+
+/* ── 22:10 실제 홈페이지 폰 확인 결과 고침 ── */
+/* 1. 장비 카드: 옅게·흐림은 옆에 걸친 카드에만 (자바스크립트가 위치를 확인한 뒤에만) */
+@media(max-width:899px){
+ html body .eqr3>*:not(.act),html body .eqr>*:not(.act),html body .hrail>*:not(.act){opacity:1;filter:none}
+ html body .eqr3.marked>*:not(.act),html body .eqr.marked>*:not(.act),html body .hrail.marked>*:not(.act){opacity:.55;filter:saturate(.8)}
+ html body .eq3.act .enum{opacity:.9;filter:none}
+}
+html body .eq3 .eds,html body .eq3 .ecat,html body .eq3 .enm{opacity:1!important;filter:none!important}
+html body .eq3 .eds{color:#EAF1F8!important}
+/* 2. SPECTRUM 등 작은 영어 표시 뒤 짙은 띠 없애기 (글자만) */
+html body .etag span{background:none!important;padding:0!important;box-shadow:none!important}
+/* 3. 맨 위로 버튼 1개: 짙은 남색 원, 아래 바 위 오른쪽 */
+html body #totop{right:14px!important;bottom:calc(98px + env(safe-area-inset-bottom))!important;background:#14376C!important;border:1px solid rgba(134,201,244,.3)!important;color:#EAF1F8!important;box-shadow:var(--sh3)!important}
+html.sbr body #totop{display:none!important}
+/* 4. 탐지 이야기 사건 해설·탐지 노트 버튼: 검은 띠 없애고 남색 양각 */
+html body .ntab{background:rgba(13,30,56,.72)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:8px 0!important;border:0!important;box-shadow:none!important}
+html body .ntab a{background:#112B53!important;border:1px solid rgba(134,201,244,.22)!important;border-radius:10px;color:#86C9F4!important;box-shadow:var(--sh2)!important}
+html body .ntab a.on,html body .ntab a[style*="background"]{background:#86C9F4!important;color:#081221!important}
+/* 22시: 가장 밝은 남색 판(5단계) 위 글씨는 흰 글씨 1 */
+html body .fc details[open] p,html body .fc details[open] li,html body .fc details[open] .why,html body .fc details[open] span,html body .fc details[open] b{color:#EAF1F8!important}
+html body .fc details[open] .why b{color:#86C9F4!important}
+html body .ntab{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

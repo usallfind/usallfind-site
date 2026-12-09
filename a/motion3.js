@@ -19,11 +19,17 @@
     var off=parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop)||70;
     go(el.getBoundingClientRect().top+scrollY-off);
   });
-  /* 폰 옆 넘김: 가운데 카드 표시(뒤 카드는 옅게 — 공기 원근) */
+  /* 폰 옆 넘김: 가운데(지금 보는) 카드만 또렷, 옆에 걸친 카드만 옅게 (2210 보강) */
+  function markAll(){document.querySelectorAll('.eqr3,.eqr,.hrail').forEach(function(r){
+    if(!r.offsetWidth) return; var rr=r.getBoundingClientRect(), c=rr.left+rr.width/2, b=null, bd=1e9;
+    [].forEach.call(r.children,function(k){var kr=k.getBoundingClientRect();if(!kr.width)return;var d=Math.abs(kr.left+kr.width/2-c);if(d<bd){bd=d;b=k}});
+    if(!b) return; [].forEach.call(r.children,function(k){k.classList.toggle('act',k===b)}); r.classList.add('marked');
+  })}
   document.querySelectorAll('.eqr3,.eqr,.hrail').forEach(function(r){
-    function mark(){var c=r.scrollLeft+r.clientWidth/2,b=null,bd=1e9;
-      [].forEach.call(r.children,function(k){var d=Math.abs(k.offsetLeft-r.offsetLeft+k.offsetWidth/2-c);if(d<bd){bd=d;b=k}});
-      [].forEach.call(r.children,function(k){k.classList.toggle('act',k===b)});}
-    r.addEventListener('scroll',function(){clearTimeout(r._m);r._m=setTimeout(mark,40)},{passive:true});mark();
+    r.addEventListener('scroll',function(){clearTimeout(r._m);r._m=setTimeout(markAll,60)},{passive:true});
   });
+  markAll(); addEventListener('load',markAll); addEventListener('resize',markAll); setTimeout(markAll,800);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(markAll);
+  /* 맨 위로 버튼: 삼성 인터넷은 자체 ↑ 버튼이 있어 우리 것은 숨김 (2개 겹침 방지) */
+  if(/SamsungBrowser/i.test(navigator.userAgent)) document.documentElement.classList.add('sbr');
 })();
