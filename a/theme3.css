@@ -223,3 +223,15 @@ html body .hv1>.lv,html body .hv1>.snd{position:absolute}
  html body .pch .hkt{margin-left:0}
  html body .pch .pyt{font-size:0!important;padding:8px 10px!important;gap:0!important}
 }
+
+/* ── 20:44·20:46 폰 넘김 (폰만, PC 그대로) ── */
+/* 세기 조절: --snap3 를 proximity(기본, 가까우면 붙음) / mandatory(강하게) / none(끄기) */
+:root{--snap3:proximity}
+@media(max-width:899px){
+ html body .eqr3>*,html body .eqr>*,html body .rail>*,html body .hrail>*{scroll-snap-stop:always}
+ html body .hdots u,html body .edots i{transition:all .28s ease}
+}
+@media(max-width:899px) and (prefers-reduced-motion:no-preference){
+ html{scroll-snap-type:y var(--snap3);scroll-padding-top:64px;scroll-padding-bottom:96px;scroll-behavior:smooth}
+ html body .hero,html body .sec{scroll-snap-align:start}
+}
