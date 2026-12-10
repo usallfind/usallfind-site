@@ -1,0 +1,18 @@
+/* 12/11 품질 묶음(시안): 색 변수 한곳 · 영상 덮개 · 작은 하늘색 글씨 · 바닥글 */
+:root{--usf-navy:#112B53;--usf-navy-d:#0D1E38;--usf-sky:#86C9F4;--usf-sky-t:#9AD1FF;--usf-orange:#F4983A;--usf-ink:#EAF1F8}
+.q13{color:var(--usf-sky-t)!important;font-size:13px!important;font-weight:600!important}
+/* 폰 첫 화면: 영상 아래 55% 남색 덮개 + 영상 밝기 0.82 */
+.hero #v{filter:brightness(.82)}
+.hero .shade{background:linear-gradient(180deg,rgba(13,30,56,0) 45%,rgba(13,30,56,.55) 70%,rgba(13,30,56,.92) 100%)!important}
+/* PC 첫 화면 영상 */
+.hvid .hv1{position:relative}
+.hvid #hvv{filter:brightness(.82)}
+.hvid .hv1:after{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(180deg,rgba(13,30,56,0),rgba(13,30,56,.92));pointer-events:none}
+.hvid .hv1 .lv,.hvid .hv1 .snd{z-index:3}
+/* 바닥글 */
+.usf-ft{background:var(--usf-navy-d);border-top:1px solid #1E3F6E;padding:28px 20px 120px;color:#CCDBEC;font-size:14px;line-height:1.75}
+.usf-ft b{color:var(--usf-ink);font-size:16px}
+.usf-ft p{margin:4px 0}
+.usf-ft .usf-sns{display:flex;flex-wrap:wrap;gap:10px 18px;margin:14px 0 4px}
+.usf-ft .usf-sns a{color:var(--usf-sky-t);font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid #2A5A8E}
+.usf-ft .usf-cp{color:#A9BED6;font-size:13px;margin-top:12px}

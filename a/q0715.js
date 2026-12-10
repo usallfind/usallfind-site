@@ -1,0 +1,2 @@
+(function(){function run(){var all=document.querySelectorAll('body *');for(var i=0;i<all.length;i++){var e=all[i];if(e.closest('svg,script,style'))continue;var has=false;for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType==3&&n.textContent.trim()){has=true;break}}if(!has)continue;var cs=getComputedStyle(e);if(cs.color==='rgb(134, 201, 244)'&&parseFloat(cs.fontSize)<13)e.classList.add('q13')}}
+if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);window.addEventListener('load',function(){setTimeout(run,600)})})();
