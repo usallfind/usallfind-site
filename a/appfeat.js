@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.af-tg');if(!b)return;var p=document.getElementById(b.getAttribute('data-for'));if(!p)return;var on=p.classList.toggle('on');b.textContent=on?'앱 핵심 기능 닫기 ▴':'앱 핵심 기능 보기 ▾';b.setAttribute('aria-expanded',on);if(on)p.scrollIntoView({behavior:'smooth',block:'nearest'})});

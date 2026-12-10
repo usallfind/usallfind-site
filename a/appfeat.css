@@ -1,0 +1,20 @@
+.af-tg{display:block;width:calc(100% - 32px);margin:10px 16px 0;border:1px solid #2A5A8E;background:transparent;color:#9AD1FF;font:inherit;font-weight:700;font-size:16px;border-radius:10px;padding:10px 16px;text-align:center;cursor:pointer}
+.af-pn{display:none;margin:12px 16px;border:1px solid #1E4478;background:#0F2547;border-radius:14px;padding:16px;color:#EAF1F8;font-size:16px;line-height:1.55}
+.af-pn.on{display:block}
+.af-pn .afb{display:inline-block;border:1px solid #F4983A;color:#F4983A;border-radius:999px;padding:4px 12px;font-weight:700;font-size:15px}
+.af-pn .afr{color:#CCDBEC;font-size:16px;margin:4px 0}
+.af-pn h3.afh{font-size:22px;line-height:1.35;margin:8px 0 6px;color:#EAF1F8}
+.af-pn .afp{color:#9AD1FF;font-weight:600;margin:0 0 10px}
+.af-pn .afg{display:grid;gap:10px;margin:12px 0;grid-template-columns:1fr}
+.af-pn .afi{background:#112B53;border:1px solid #1E4478;border-radius:12px;padding:12px}
+.af-pn .afi i{font-style:normal;font-size:22px;display:block}
+.af-pn .afi b{display:block;font-size:17px}.af-pn .afi span{font-size:16px;color:#CCDBEC}
+.af-pn .afe{background:#112B53;border:1px solid #F4983A;border-radius:12px;padding:12px;text-align:center;margin:12px 0}
+.af-pn .afe b{display:block;font-size:19px;color:#F4983A}.af-pn .afe span{font-size:16px;color:#CCDBEC}
+.af-pn h4{font-size:18px;color:#9AD1FF;margin:16px 0 6px}
+.af-pn .afs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.af-pn .afs div{background:#112B53;border-radius:10px;padding:10px}
+.af-pn .afn{margin:4px 0;color:#CCDBEC}
+.af-pn .afbtn{display:block;text-align:center;border-radius:12px;padding:13px;font-weight:800;font-size:17px;margin-top:10px;text-decoration:none}
+.af-pn .afb1{background:#86C9F4;color:#0D1E38}.af-pn .afb2{border:1px solid #F4983A;color:#F4983A}
+.af-pn .afx{color:#CCDBEC;text-align:center;margin-top:10px}
+@media(min-width:900px){.af-tg{width:auto;margin:10px 0 0;padding:10px 22px}.af-pn{margin:0 auto 24px;max-width:1100px}.af-pn .afg{grid-template-columns:repeat(3,1fr)}.af-pn .afs{grid-template-columns:repeat(4,1fr)}}
