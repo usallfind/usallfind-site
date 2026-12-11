@@ -1,6 +1,6 @@
 // 새 글 반짝 표시: 올린 지 14일 이내면 NEW
 (function(){
-  var LATEST='2026-12-11', DAYS=14, now=Date.now();
+  var LATEST='2026-12-12', DAYS=14, now=Date.now();
   var isNew=function(d){return d && (now-new Date(d+'T00:00:00+09:00'))/864e5<=DAYS};
   document.querySelectorAll('[data-d]').forEach(function(el){
     if(isNew(el.getAttribute('data-d'))){var b=document.createElement('em');b.className='nnew';b.textContent='NEW';(el.querySelector('b')||el).appendChild(b)}
