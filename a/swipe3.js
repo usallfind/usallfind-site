@@ -1,9 +1,9 @@
 /* 3안 폰 넘김 "살짝 걸림" (2044) — 폰에서만, 무료 순수 자바스크립트
    세기 조절은 아래 숫자만 바꾸면 됨 */
 (function(){
-  var NEED=0.25;      // 카드 폭의 몇 배를 끌어야 넘어가나 (0.25 = 1/4)
-  var FAST=0.4;       // 이 속도(픽셀/밀리초)보다 빠르게 휙 넘기면 바로 넘어감
-  var BACK=0.6;       // 넘어갈 때 살짝 지나쳤다 돌아오는 세기 (0 = 탄력 없음)
+  var NEED=0.10;      // 카드 폭의 몇 배를 끌어야 넘어가나 (0.25 = 1/4)
+  var FAST=0.18;      // 이 속도(픽셀/밀리초)보다 빠르게 휙 넘기면 바로 넘어감
+  var BACK=0.35;      // 넘어갈 때 살짝 지나쳤다 돌아오는 세기 (0 = 탄력 없음)
   var TIME=(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-card'))*1000)||300;       // 넘어가는 시간 (밀리초)
   if(!matchMedia('(max-width:899px)').matches) return;
   var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
