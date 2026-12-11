@@ -461,3 +461,8 @@ html body .tc .tph:after{content:"위험"!important;display:block!important;posi
 html body .tc .tph:after{left:10px!important;top:10px!important}
 /* PC 장비 쪽: 카드가 바닥 글에 가리지 않게 스크롤 허용 */
 @media(min-width:900px){html:has(.eqg),html:has(.eqg) body{overflow-y:auto!important;height:auto!important}}
+
+/* 12/12 0824 폰 장비 넘김 가볍게: 카드마다 멈추는 강제 정지 해제, 넘길 때 다시 그리는 효과 제거 */
+html body .eqr3>*,html body .eqr>*,html body .rail>*,html body .hrail>*{scroll-snap-stop:normal!important;transition:none!important;filter:none!important}
+html body .eqr3,html body .eqr{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+html body .eqr3>*{will-change:transform}

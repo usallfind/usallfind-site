@@ -7,7 +7,7 @@
   var TIME=(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--t-card'))*1000)||300;       // 넘어가는 시간 (밀리초)
   if(!matchMedia('(max-width:899px)').matches) return;
   var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var rails=document.querySelectorAll('.eqr3,.eqr,.rail,.hrail');
+  var rails=document.querySelectorAll('.rail,.hrail');
   rails.forEach(function(r){
     var kids=function(){return [].filter.call(r.children,function(c){return c.offsetWidth>0})};
     var x0=0,y0=0,s0=0,t0=0,dir=0,busy=false;
