@@ -208,7 +208,7 @@
 .af-pn.a4 .af-cl{background:#fff;border-color:#C9D3E1;color:#2F6FEB}
 
 /* 사장님 시안 2 (폰 모드만, #afm): 숫자 크게·색, 상태 표시 진한 바탕 흰 글씨, 색상 안내 3칸 */
-#afm.af-pn.a4 .a4-st b{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+#afm.af-pn.a4 .a4-st b{font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.15;white-space:nowrap}
 #afm.af-pn.a4 .a4-st div:nth-child(1) b{color:#2F6FEB}
 #afm.af-pn.a4 .a4-st div:nth-child(2) b{color:#178A50}
 #afm.af-pn.a4 .a4-st div:nth-child(3) b{color:#D97706}
