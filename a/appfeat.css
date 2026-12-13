@@ -244,3 +244,25 @@
 #afm.af-pn.a4 .a4-sg .g{background:#F6F8FB;border-left-color:#33895F}#afm.af-pn.a4 .a4-sg .g i{background:#33895F;box-shadow:0 0 0 5px #F6F8FB,0 0 0 6px #33895F}#afm.af-pn.a4 .a4-sg .g h5{color:#2A7A53}
 #afm.af-pn.a4 .a4-cl{background:#F6F8FB;border-top:0;border-radius:16px;padding:20px 18px;margin-top:18px}
 #afm.af-pn.a4 .af-cl{background:transparent;border-color:#3A6496;color:#CFE6FF}
+/* 비교 시안 2(올리지 않음): 남색 섞기 + 글씨를 기존 홈페이지만큼 선명하게, 폰(#afm)만 */
+#afm.af-pn.a4{-webkit-font-smoothing:antialiased}
+#afm.af-pn.a4 .a4-hd h3,#afm.af-pn.a4 .a4-sh h4{color:#FFFFFF;font-weight:800;letter-spacing:-.5px}
+#afm.af-pn.a4 .a4-hd p,#afm.af-pn.a4 .a4-sh p,#afm.af-pn.a4 .a4-sn{color:#EAF1F8;font-weight:500}
+#afm.af-pn.a4 .a4-bd{color:#EAF1F8;font-weight:700}
+#afm.af-pn.a4 .a4-st span{color:#D5E2F0;font-weight:500}
+#afm.af-pn.a4 .a4-st div:nth-child(1) b{color:#9CCBFF}
+#afm.af-pn.a4 .a4-st div:nth-child(2) b{color:#8EDDB4}
+#afm.af-pn.a4 .a4-st div:nth-child(3) b{color:#FFC676}
+#afm.af-pn.a4 .a4-core h4,#afm.af-pn.a4 .a4-cv h4,#afm.af-pn.a4 .a4-cl h4,#afm.af-pn.a4 .a4-core li b,#afm.af-pn.a4 .a4-pg b,#afm.af-pn.a4 .a4-sp b{color:#0B1626;font-weight:800}
+#afm.af-pn.a4 .a4-cd,#afm.af-pn.a4 .a4-core li p,#afm.af-pn.a4 .a4-pg p,#afm.af-pn.a4 .a4-sp p,#afm.af-pn.a4 .a4-sg p,#afm.af-pn.a4 .a4-cl>p{color:#26344A;font-weight:500}
+#afm.af-pn.a4 .a4-cn,#afm.af-pn.a4 .a4-core h4 span,#afm.af-pn.a4 .a4-cv h4 span{color:#4A5A72;font-weight:700}
+#afm.af-pn.a4 .a4-no{color:#3C4C64;border-color:#B9C4D4;font-weight:800}
+#afm.af-pn.a4 .a4-chips span{color:#14223A;font-weight:700;border-color:#CED7E3}
+#afm.af-pn.a4 .a4-core li em{color:#1D5FD6;font-weight:700}
+#afm.af-pn.a4 .a4-cau{color:#4A3A1C;font-weight:500}
+#afm.af-pn.a4 .a4-cau b{color:#2A1F08}
+#afm.af-pn.a4 .a4-cl>p.a4-buy{color:#0B1626;font-weight:800}
+#afm.af-pn.a4 .a4-fine{color:#3F4F67;font-weight:500}
+#afm.af-pn.a4 .a4-sn b{color:#FFFFFF;font-weight:800}
+#afm.af-pn.a4 .a4-lv{color:#FFFFFF}
+#afm.af-pn.a4 .af-cl{color:#EAF1F8;border-color:#4A78AC;font-weight:700}
