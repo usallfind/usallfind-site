@@ -169,3 +169,7 @@
 .af-pn.a4 .a4-fine,.af-pn.a4 .a4-app{grid-column:1/-1}
 }
 .af-pn .af-cl{display:block;width:100%;margin-top:18px;border:1px solid #2A5A8E;background:#0A1B36;color:#9AD1FF;font:inherit;font-weight:700;font-size:16px;border-radius:12px;padding:12px 16px;cursor:pointer}
+.af-pn.a4 .a4-cl>p.a4-buy{margin-top:12px;color:#E8EEF8;font-size:16px;font-weight:700;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.af-pn.a4 .a4-buy b{background:#F4983A;color:#0D1E38;font-size:13px;font-weight:800;border-radius:999px;padding:3px 11px}
+.af-pn.a4 .a4-cl>p.a4-buy+p{margin-top:6px}
+@media (min-width:900px){.af-pn.a4 .a4-call{grid-row:1/span 3}}
