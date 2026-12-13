@@ -222,3 +222,25 @@
 #afm.af-pn.a4 .a4-sg .r{background:#FDECEC;border-color:#F6CDCE}#afm.af-pn.a4 .a4-sg .r i{background:#E5484D;box-shadow:0 0 0 5px #FDECEC,0 0 0 6px #E5484D}#afm.af-pn.a4 .a4-sg .r h5{color:#E5484D}
 #afm.af-pn.a4 .a4-sg .a{background:#FDF0DD;border-color:#F3D7AE}#afm.af-pn.a4 .a4-sg .a i{background:#D97706;box-shadow:0 0 0 5px #FDF0DD,0 0 0 6px #D97706}#afm.af-pn.a4 .a4-sg .a h5{color:#D97706}
 #afm.af-pn.a4 .a4-sg .g{background:#E2F4EA;border-color:#BFE3CE}#afm.af-pn.a4 .a4-sg .g i{background:#178A50;box-shadow:0 0 0 5px #E2F4EA,0 0 0 6px #178A50}#afm.af-pn.a4 .a4-sg .g h5{color:#178A50}
+
+/* 비교 시안(올리지 않음): 남색 바탕 + 은은한 흰 카드 섞기, 폰(#afm)만 */
+#afm.af-pn.a4{background:#10284A;border-color:#1E4478;color:#D6E3F1}
+#afm.af-pn.a4 .a4-hd h3,#afm.af-pn.a4 .a4-sh h4{color:#FFFFFF}
+#afm.af-pn.a4 .a4-hd p,#afm.af-pn.a4 .a4-sh p,#afm.af-pn.a4 .a4-sn{color:#AFC3DA}
+#afm.af-pn.a4 .a4-sn b{color:#FFFFFF}
+#afm.af-pn.a4 .a4-bd{background:rgba(255,255,255,.07);border-color:#2A4F80;color:#CFE0F2}
+#afm.af-pn.a4 .a4-st{border-top-color:#24497A}
+#afm.af-pn.a4 .a4-st div+div{border-left-color:#24497A}
+#afm.af-pn.a4 .a4-st span{color:#9FB5CE}
+#afm.af-pn.a4 .a4-st div:nth-child(1) b{color:#8EC2FF}
+#afm.af-pn.a4 .a4-st div:nth-child(2) b{color:#86D3AB}
+#afm.af-pn.a4 .a4-st div:nth-child(3) b{color:#F2BC6B}
+#afm.af-pn.a4 .a4-core,#afm.af-pn.a4 .a4-cv,#afm.af-pn.a4 .a4-pg article,#afm.af-pn.a4 .a4-sp li{background:#F6F8FB;border-color:#F6F8FB;box-shadow:none}
+#afm.af-pn.a4 .a4-lv.r{background:#D45A5E}#afm.af-pn.a4 .a4-lv.a{background:#C98633}#afm.af-pn.a4 .a4-lv.g{background:#33895F}
+#afm.af-pn.a4 .a4-sg article{background:#F6F8FB;border:0;border-left:5px solid #C9D3E1}
+#afm.af-pn.a4 .a4-sg p{color:#4A5568}
+#afm.af-pn.a4 .a4-sg .r{background:#F6F8FB;border-left-color:#D45A5E}#afm.af-pn.a4 .a4-sg .r i{background:#D45A5E;box-shadow:0 0 0 5px #F6F8FB,0 0 0 6px #D45A5E}#afm.af-pn.a4 .a4-sg .r h5{color:#C2474B}
+#afm.af-pn.a4 .a4-sg .a{background:#F6F8FB;border-left-color:#C98633}#afm.af-pn.a4 .a4-sg .a i{background:#C98633;box-shadow:0 0 0 5px #F6F8FB,0 0 0 6px #C98633}#afm.af-pn.a4 .a4-sg .a h5{color:#B06F1E}
+#afm.af-pn.a4 .a4-sg .g{background:#F6F8FB;border-left-color:#33895F}#afm.af-pn.a4 .a4-sg .g i{background:#33895F;box-shadow:0 0 0 5px #F6F8FB,0 0 0 6px #33895F}#afm.af-pn.a4 .a4-sg .g h5{color:#2A7A53}
+#afm.af-pn.a4 .a4-cl{background:#F6F8FB;border-top:0;border-radius:16px;padding:20px 18px;margin-top:18px}
+#afm.af-pn.a4 .af-cl{background:transparent;border-color:#3A6496;color:#CFE6FF}
