@@ -207,19 +207,18 @@
 .af-pn.a4 .a4-fine{color:#8A96A8}
 .af-pn.a4 .af-cl{background:#fff;border-color:#C9D3E1;color:#2F6FEB}
 
-/* 사장님 시안 2: 숫자 크게·색, 상태 표시 진한 바탕 흰 글씨, 색상 안내 3칸 */
-.af-pn.a4 .a4-st b{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
-.af-pn.a4 .a4-st div:nth-child(1) b{color:#2F6FEB}
-.af-pn.a4 .a4-st div:nth-child(2) b{color:#178A50}
-.af-pn.a4 .a4-st div:nth-child(3) b{color:#D97706}
-.af-pn.a4 .a4-lv{color:#fff;padding:1px 10px}
-.af-pn.a4 .a4-lv.r{background:#E5484D;color:#fff}.af-pn.a4 .a4-lv.a{background:#D97706;color:#fff}.af-pn.a4 .a4-lv.g{background:#178A50;color:#fff}
-.af-pn.a4 .a4-sg{display:grid;grid-template-columns:1fr;gap:12px}
-.af-pn.a4 .a4-sg article{border-radius:16px;padding:18px 20px;border:1px solid #DDE3EC}
-.af-pn.a4 .a4-sg i{display:block;width:16px;height:16px;border-radius:50%;margin:3px 0 12px 3px}
-.af-pn.a4 .a4-sg h5{margin:0 0 4px;font-size:21px;font-weight:800;letter-spacing:-.01em}
-.af-pn.a4 .a4-sg p{margin:0;font-size:14px;color:#4A5568;line-height:1.55}
-.af-pn.a4 .a4-sg .r{background:#FDECEC;border-color:#F6CDCE}.af-pn.a4 .a4-sg .r i{background:#E5484D;box-shadow:0 0 0 5px #FDECEC,0 0 0 6px #E5484D}.af-pn.a4 .a4-sg .r h5{color:#E5484D}
-.af-pn.a4 .a4-sg .a{background:#FDF0DD;border-color:#F3D7AE}.af-pn.a4 .a4-sg .a i{background:#D97706;box-shadow:0 0 0 5px #FDF0DD,0 0 0 6px #D97706}.af-pn.a4 .a4-sg .a h5{color:#D97706}
-.af-pn.a4 .a4-sg .g{background:#E2F4EA;border-color:#BFE3CE}.af-pn.a4 .a4-sg .g i{background:#178A50;box-shadow:0 0 0 5px #E2F4EA,0 0 0 6px #178A50}.af-pn.a4 .a4-sg .g h5{color:#178A50}
-@media(min-width:900px){.af-pn.a4 .a4-st b{font-size:40px}.af-pn.a4 .a4-sg{grid-template-columns:repeat(3,1fr);gap:18px}.af-pn.a4 .a4-sg article{padding:24px 26px}.af-pn.a4 .a4-sg h5{font-size:24px}.af-pn.a4 .a4-sg p{font-size:14.5px}}
+/* 사장님 시안 2 (폰 모드만, #afm): 숫자 크게·색, 상태 표시 진한 바탕 흰 글씨, 색상 안내 3칸 */
+#afm.af-pn.a4 .a4-st b{font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+#afm.af-pn.a4 .a4-st div:nth-child(1) b{color:#2F6FEB}
+#afm.af-pn.a4 .a4-st div:nth-child(2) b{color:#178A50}
+#afm.af-pn.a4 .a4-st div:nth-child(3) b{color:#D97706}
+#afm.af-pn.a4 .a4-lv{color:#fff;padding:1px 10px}
+#afm.af-pn.a4 .a4-lv.r{background:#E5484D;color:#fff}#afm.af-pn.a4 .a4-lv.a{background:#D97706;color:#fff}#afm.af-pn.a4 .a4-lv.g{background:#178A50;color:#fff}
+#afm.af-pn.a4 .a4-sg{display:grid;grid-template-columns:1fr;gap:12px}
+#afm.af-pn.a4 .a4-sg article{border-radius:16px;padding:18px 20px;border:1px solid #DDE3EC}
+#afm.af-pn.a4 .a4-sg i{display:block;width:16px;height:16px;border-radius:50%;margin:3px 0 12px 3px}
+#afm.af-pn.a4 .a4-sg h5{margin:0 0 4px;font-size:21px;font-weight:800;letter-spacing:-.01em}
+#afm.af-pn.a4 .a4-sg p{margin:0;font-size:14px;color:#4A5568;line-height:1.55}
+#afm.af-pn.a4 .a4-sg .r{background:#FDECEC;border-color:#F6CDCE}#afm.af-pn.a4 .a4-sg .r i{background:#E5484D;box-shadow:0 0 0 5px #FDECEC,0 0 0 6px #E5484D}#afm.af-pn.a4 .a4-sg .r h5{color:#E5484D}
+#afm.af-pn.a4 .a4-sg .a{background:#FDF0DD;border-color:#F3D7AE}#afm.af-pn.a4 .a4-sg .a i{background:#D97706;box-shadow:0 0 0 5px #FDF0DD,0 0 0 6px #D97706}#afm.af-pn.a4 .a4-sg .a h5{color:#D97706}
+#afm.af-pn.a4 .a4-sg .g{background:#E2F4EA;border-color:#BFE3CE}#afm.af-pn.a4 .a4-sg .g i{background:#178A50;box-shadow:0 0 0 5px #E2F4EA,0 0 0 6px #178A50}#afm.af-pn.a4 .a4-sg .g h5{color:#178A50}
