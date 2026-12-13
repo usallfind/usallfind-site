@@ -173,17 +173,3 @@
 .af-pn.a4 .a4-buy b{background:#F4983A;color:#0D1E38;font-size:13px;font-weight:800;border-radius:999px;padding:3px 11px}
 .af-pn.a4 .a4-cl>p.a4-buy+p{margin-top:6px}
 @media (min-width:900px){.af-pn.a4 .a4-call{grid-row:1/span 3}}
-/* 아이콘을 제목 옆에 바로 붙임 */
-.af-pn.a4 .a4-ct{margin-bottom:8px}
-.af-pn.a4 .a4-core h4{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
-.af-pn.a4 .a4-core h4 .a4-ci{width:38px;height:38px;border-radius:11px;margin:0}
-.af-pn.a4 .a4-core h4 .a4-tt{font-style:normal}
-.af-pn.a4 .a4-core h4 .a4-sub{margin-left:0}
-.af-pn.a4 .a4-pg b{display:flex;align-items:center;gap:10px}
-.af-pn.a4 .a4-pg b .a4-ci{width:34px;height:34px;border-radius:10px;margin:0}
-.af-pn.a4 .a4-pg p{margin-top:8px}
-@media (min-width:900px){.af-pn.a4 .a4-pg b .a4-ci{margin:0}.af-pn.a4 .a4-pg article{padding:20px 22px}}
-.af-pn.a4 .a4-core h4 .a4-ci{color:#6FA0FF;background:#1B2C4D}
-.af-pn.a4 .a4-core.c2 h4 .a4-ci{background:#3A1D22;color:#FF7B7F}
-.af-pn.a4 .a4-core.c3 h4 .a4-ci{background:#382A15;color:#F0A13C}
-.af-pn.a4 .a4-core.c4 h4 .a4-ci{background:#14301F;color:#3ECF8E}
