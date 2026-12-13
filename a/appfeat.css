@@ -199,6 +199,7 @@
 .af-pn.a4 .a4-chips .a4-ic,.af-pn.a4 .a4-sp .a4-ic{color:#2F6FEB}
 .af-pn.a4 .a4-sp li::after{color:rgba(15,27,45,.05)}
 .af-pn.a4 .a4-cau{background:#FFF8EC;border-color:#F5DFB5;color:#6B5531}
+.af-pn.a4 .a4-cau p{color:#6B5531}
 .af-pn.a4 .a4-cau b{color:#3D2E14}.af-pn.a4 .a4-cau .a4-ic{color:#D9822B}
 .af-pn.a4 .a4-cl{border-top-color:#DDE3EC}
 .af-pn.a4 .a4-cl>p{color:#5B6B82}
