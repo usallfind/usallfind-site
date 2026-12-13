@@ -266,3 +266,28 @@
 #afm.af-pn.a4 .a4-sn b{color:#FFFFFF;font-weight:800}
 #afm.af-pn.a4 .a4-lv{color:#FFFFFF}
 #afm.af-pn.a4 .af-cl{color:#EAF1F8;border-color:#4A78AC;font-weight:700}
+/* 폰(#afm) 최종: 흰 카드를 은은한 톤으로 낮추고, 카드 위 글씨·아이콘을 조금 더 선명하게 (사장님 요청 12-13) */
+#afm.af-pn.a4 .a4-core,#afm.af-pn.a4 .a4-cv,#afm.af-pn.a4 .a4-pg article,#afm.af-pn.a4 .a4-sp li,#afm.af-pn.a4 .a4-sg article,#afm.af-pn.a4 .a4-sg .r,#afm.af-pn.a4 .a4-sg .a,#afm.af-pn.a4 .a4-sg .g,#afm.af-pn.a4 .a4-cl{background:#E9EEF5;border-color:#E9EEF5}
+#afm.af-pn.a4 .a4-core ul,#afm.af-pn.a4 .a4-core li{border-color:#D3DCE8}
+#afm.af-pn.a4 .a4-chips span{background:#DCE4EE;border-color:#C9D4E2;color:#101C30}
+#afm.af-pn.a4 .a4-cau{background:#F1E7D4;border-color:#E2CFA8;color:#3E3016}
+#afm.af-pn.a4 .a4-cd,#afm.af-pn.a4 .a4-core li p,#afm.af-pn.a4 .a4-pg p,#afm.af-pn.a4 .a4-sp p,#afm.af-pn.a4 .a4-sg p,#afm.af-pn.a4 .a4-cl>p{color:#1C2940}
+#afm.af-pn.a4 .a4-core h4,#afm.af-pn.a4 .a4-cv h4,#afm.af-pn.a4 .a4-cl h4,#afm.af-pn.a4 .a4-core li b,#afm.af-pn.a4 .a4-pg b,#afm.af-pn.a4 .a4-sp b,#afm.af-pn.a4 .a4-cl>p.a4-buy{color:#07111F}
+#afm.af-pn.a4 .a4-cn,#afm.af-pn.a4 .a4-core h4 span,#afm.af-pn.a4 .a4-cv h4 span{color:#3C4B62}
+#afm.af-pn.a4 .a4-fine{color:#33425A}
+#afm.af-pn.a4 .a4-no{color:#2E3C53;border-color:#A9B6C8}
+#afm.af-pn.a4 .a4-ic{stroke-width:2.2}
+#afm.af-pn.a4 .a4-ci{background:#D4E0F6;color:#1A56C8}
+#afm.af-pn.a4 .c2 .a4-ci{background:#F4D9DA;color:#C92F35}
+#afm.af-pn.a4 .c3 .a4-ci{background:#F3E2C6;color:#AE5F0E}
+#afm.af-pn.a4 .c4 .a4-ci{background:#D2EBDD;color:#127A47}
+#afm.af-pn.a4 .a4-pg .a4-ci{background:#D4E0F6;color:#1A56C8}
+#afm.af-pn.a4 .a4-chips .a4-ic,#afm.af-pn.a4 .a4-sp .a4-ic{color:#1A56C8}
+#afm.af-pn.a4 .a4-cau .a4-ic{color:#B8650F}
+#afm.af-pn.a4 .a4-sp li::after{color:rgba(15,27,45,.08)}
+#afm.af-pn.a4 .a4-sg .r i{box-shadow:0 0 0 5px #E9EEF5,0 0 0 6px #D45A5E}
+#afm.af-pn.a4 .a4-sg .a i{box-shadow:0 0 0 5px #E9EEF5,0 0 0 6px #C98633}
+#afm.af-pn.a4 .a4-sg .g i{box-shadow:0 0 0 5px #E9EEF5,0 0 0 6px #33895F}
+#afm.af-pn.a4 .a4-sg .r h5{color:#B8343A}
+#afm.af-pn.a4 .a4-sg .a h5{color:#9C5A10}
+#afm.af-pn.a4 .a4-sg .g h5{color:#1C6E45}
