@@ -173,3 +173,35 @@
 .af-pn.a4 .a4-buy b{background:#F4983A;color:#0D1E38;font-size:13px;font-weight:800;border-radius:999px;padding:3px 11px}
 .af-pn.a4 .a4-cl>p.a4-buy+p{margin-top:6px}
 @media (min-width:900px){.af-pn.a4 .a4-call{grid-row:1/span 3}}
+/* 흰색 바탕 시안 (비교용): 펼친 칸 안쪽만 사장님 파일 색 */
+.af-pn.a4{background:#F4F6F9;border-color:#DDE3EC;color:#1B2A41}
+.af-pn.a4 h4,.af-pn.a4 .a4-hd h3{color:#0F1B2D}
+.af-pn.a4 .a4-bd{background:#fff;border-color:#DDE3EC;color:#44546B}
+.af-pn.a4 .a4-hd p,.af-pn.a4 .a4-sh p,.af-pn.a4 .a4-cd,.af-pn.a4 .a4-sn,.af-pn.a4 .a4-app{color:#5B6B82}
+.af-pn.a4 .a4-st{border-top-color:#DDE3EC}
+.af-pn.a4 .a4-st div+div{border-left-color:#DDE3EC}
+.af-pn.a4 .a4-st b{color:#0F1B2D}
+.af-pn.a4 .a4-st span{color:#6B7A90}
+.af-pn.a4 .a4-core,.af-pn.a4 .a4-cv,.af-pn.a4 .a4-pg article,.af-pn.a4 .a4-sp li{background:#fff;border-color:#E3E8EF;box-shadow:0 1px 2px rgba(15,27,45,.04)}
+.af-pn.a4 .a4-cn{color:#8A96A8}
+.af-pn.a4 .a4-ci{background:#EAF1FF;color:#2F6FEB}
+.af-pn.a4 .c2 .a4-ci{background:#FDECEC;color:#E5484D}
+.af-pn.a4 .c3 .a4-ci{background:#FFF3E0;color:#D9822B}
+.af-pn.a4 .c4 .a4-ci{background:#E7F7EE;color:#1F9D61}
+.af-pn.a4 .a4-core h4 span,.af-pn.a4 .a4-cv h4 span{color:#8A96A8}
+.af-pn.a4 .a4-core ul,.af-pn.a4 .a4-core li{border-color:#EDF0F5}
+.af-pn.a4 .a4-no{color:#7A889C;border-color:#DDE3EC}
+.af-pn.a4 .a4-core li b,.af-pn.a4 .a4-pg b,.af-pn.a4 .a4-sp b,.af-pn.a4 .a4-sn b{color:#0F1B2D}
+.af-pn.a4 .a4-core li p,.af-pn.a4 .a4-pg p,.af-pn.a4 .a4-sp p{color:#5B6B82}
+.af-pn.a4 .a4-core li em{color:#2F6FEB}
+.af-pn.a4 .a4-lv.r{background:#FDECEC;color:#D93A3F}.af-pn.a4 .a4-lv.a{background:#FFF3E0;color:#C46F16}.af-pn.a4 .a4-lv.g{background:#E7F7EE;color:#1A8A54}
+.af-pn.a4 .a4-chips span{background:#F4F6F9;border-color:#E3E8EF;color:#1B2A41}
+.af-pn.a4 .a4-chips .a4-ic,.af-pn.a4 .a4-sp .a4-ic{color:#2F6FEB}
+.af-pn.a4 .a4-sp li::after{color:rgba(15,27,45,.05)}
+.af-pn.a4 .a4-cau{background:#FFF8EC;border-color:#F5DFB5;color:#6B5531}
+.af-pn.a4 .a4-cau b{color:#3D2E14}.af-pn.a4 .a4-cau .a4-ic{color:#D9822B}
+.af-pn.a4 .a4-cl{border-top-color:#DDE3EC}
+.af-pn.a4 .a4-cl>p{color:#5B6B82}
+.af-pn.a4 .a4-cl>p.a4-buy{color:#0F1B2D}
+.af-pn.a4 .a4-fine{color:#8A96A8}
+.af-pn.a4 .af-cl{background:#fff;border-color:#C9D3E1;color:#2F6FEB}
