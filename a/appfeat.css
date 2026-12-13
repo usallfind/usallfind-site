@@ -48,3 +48,4 @@
 .af-pn .a2-ln em,.af-pn .a2-nt em{margin:0}
 .af-pn .a2-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;border-top:1px solid #1E4478;padding-top:16px;margin-top:20px}
 .af-pn .a2-cta .afx{margin:0;text-align:left}.af-pn .a2-cta .afbtn{margin:0;padding:12px 28px}}
+.af-pn .a2-top h3,.af-pn .a2-top p,.af-pn .a2-eb{word-break:keep-all}
