@@ -37,6 +37,23 @@ function check(w,name){const d=w.document;const res=[];const W=w.innerWidth;
   const ar=Math.min(a.rc.width*a.rc.height,b.rc.width*b.rc.height);if(x*y>ar*0.25&&items.length<4000)res.push('겹침 "'+a.t.slice(0,18)+'" × "'+b.t.slice(0,18)+'"');}
  d.querySelectorAll('a').forEach(a=>{const h=a.getAttribute('href');if((h===null||h==='#'||h==='')&&!a.onclick&&vis(a,w)&&a.getBoundingClientRect().width>0)res.push('링크없음 "'+a.textContent.trim().slice(0,20)+'"')});
  return [...new Set(res)];}
+async function exptest(){const S=(Q.get('s')||'1366x768,390x844').split(',');const sl=ms=>new Promise(r=>setTimeout(r,ms));
+ for(const sz of S){const [wd,ht]=sz.split('x').map(Number);const f=document.createElement('iframe');f.width=wd;f.height=ht;f.style.width=wd+'px';f.style.height=ht+'px';document.body.appendChild(f);
+  await new Promise(r=>{f.onload=r;f.src='experience.html?t='+Date.now()});await sl(1500);const w=f.contentWindow,d=w.document,$=i=>d.getElementById(i);
+  const st=()=>({scan:$('app').classList.contains('scan'),go:$('go').textContent.slice(0,6),cst:$('cst').textContent,coach:w.getComputedStyle($('coach')).display,tap:$('tap')?$('tap').style.display:'-',glow:(d.querySelector('.glow')||{}).id||((d.querySelector('.glow')||{}).textContent||'').trim().slice(0,8),loc:(d.querySelector('.loc.on')||{}).textContent,end:$('end').style.display,skip:$('cskip').textContent});
+  const L=(t)=>log('['+wd+'] '+t+' '+JSON.stringify(st()));
+  d.querySelectorAll('.loc')[0].click();await sl(600);L('객실 선택');
+  $('go').click();await sl(1600);L('스캔중');d.querySelectorAll('.chip')[1].click();await sl(900);L('스캔중 Bluetooth 누름→멈춤?');
+  $('go').click();await sl(1600);$('cskip').click();await sl(1200);L('스캔중 건너뛰기→차량?');await sl(1000);L('1초 뒤 그대로?');
+  $('go').click();await sl(1500);d.querySelectorAll('.loc')[2].click();await sl(1200);L('스캔중 회의실 누름→멈춤·회의실?');
+  $('go').click();await sl(1500);d.querySelector('.btns div').click();await sl(900);L('스캔중 장소저장 누름→멈춤?');
+  $('cskip').click();await sl(1200);L('건너뛰기→마지막 단계?');
+  const it=d.querySelector('.it');if(it){it.click();await sl(400);log('['+wd+'] 팝업 전화버튼 표시='+w.getComputedStyle($('dtel')).display);$('det').style.display='none'}
+  $('cskip').click();await sl(600);L('닫기→안내 끝?');
+  log('['+wd+'] 머리글 링크='+($('hback')&&$('hback').getAttribute('href'))+' 가로넘침='+(d.documentElement.scrollWidth>wd+1));
+  f.remove();}
+ done=true;log('END');}
+if(Q.get('t')==='exp'){exptest()}else run();
 async function run(){for(const [p,wd,ht] of jobs){const f=document.createElement('iframe');f.width=wd;f.height=ht;f.style.width=wd+'px';f.style.height=ht+'px';document.body.appendChild(f);
   await new Promise(r=>{f.onload=r;f.src=p+'.html?audit='+Date.now()});await new Promise(r=>setTimeout(r,2600));
   let res;try{const w=f.contentWindow;if(Q.get('d')){res=[];const ds=[...w.document.querySelectorAll('details')];for(const dd of ds){ds.forEach(x=>x.open=false);dd.open=true;await new Promise(r=>setTimeout(r,700));const R=dd.getBoundingClientRect();if(R.width<2)continue;const tw=w.document.createTreeWalker(dd,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){if(!n.textContent.trim())continue;const e=n.parentElement;if(!vis(e,w))continue;const r=w.document.createRange();r.selectNodeContents(n);const rc=r.getBoundingClientRect();if(rc.width<2)continue;const o=Math.max(R.left-rc.left,rc.right-R.right,R.top-rc.top,rc.bottom-R.bottom);if(o>2)res.push('펼침 삐져나옴 '+Math.round(o)+'px "'+n.textContent.trim().slice(0,24)+'" in "'+(dd.querySelector('summary')||dd).textContent.trim().slice(0,20)+'"')}}res=[...new Set(res)];}else{res=check(w,p);}}catch(e){res=['ERR '+e]}
@@ -44,5 +61,4 @@ async function run(){for(const [p,wd,ht] of jobs){const f=document.createElement
   if(res.length){issues+=res.length;log('## '+real+' @'+wd+'\n  '+res.slice(0,25).join('\n  ')+(res.length>25?'\n  …+'+(res.length-25):''))}else log('ok '+real+' @'+wd);
   f.remove();}
  done=true;log('END');}
-run();
 </script></body></html>
