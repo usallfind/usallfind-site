@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>AUDIT</title>
+<style>body{background:#fff;color:#000;font:13px monospace;margin:0}#out{white-space:pre-wrap;padding:8px}iframe{border:0;position:absolute;left:0;top:0;visibility:hidden}</style></head><body>
+<div id="out">AUDIT RUNNING</div>
+<script>
+const Q=new URLSearchParams(location.search);
+const PC=['index','about','works','equipment','process','service','news','faq','experience','app','privacy','terms','news-80'];
+const MB=['m-index','m-equipment','m-process','m-service','about','works','news','faq','experience','app','privacy','terms','news-80'];
+let jobs=[];
+const sizes=(Q.get('s')||'1920x1080,1366x768,360x780,390x844,412x915').split(',');
+sizes.forEach(s=>{const [w,h]=s.split('x').map(Number);(w>=900?PC:MB).forEach(p=>jobs.push([p,w,h]))});
+if(Q.get('p'))jobs=jobs.filter(j=>Q.get('p').split(',').includes(j[0]));
+const out=document.getElementById('out');const lines=[];let issues=0;
+function log(t){lines.push(t);out.textContent='AUDIT '+(done?'DONE':'RUNNING')+' '+issues+' issues\n'+lines.join('\n')}
+let done=false;
+function desc(e){return e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.className&&typeof e.className==='string'?'.'+e.className.trim().split(/\s+/).slice(0,2).join('.'):'')}
+function vis(e,w){for(let x=e;x&&x.nodeType===1;x=x.parentElement){const c=w.getComputedStyle(x);if(c.display==='none'||c.visibility==='hidden'||+c.opacity<0.35||x.getAttribute('aria-hidden')==='true')return false}return true}
+function fixedAnc(e,w){for(let x=e;x&&x.nodeType===1;x=x.parentElement){const p=w.getComputedStyle(x).position;if(p==='fixed'||p==='sticky')return true}return false}
+function boxOf(e,w){for(let x=e;x&&x!==w.document.body;x=x.parentElement){const c=w.getComputedStyle(x);
+ if(c.overflowX!=='visible'||c.overflowY!=='visible')return{b:x,clip:c.overflowX,ellip:c.textOverflow==='ellipsis'};
+ const bw=parseFloat(c.borderLeftWidth)+parseFloat(c.borderRightWidth);const bg=c.backgroundColor;const hasBg=bg&&!/rgba\(.*,\s*0\)$/.test(bg)&&bg!=='transparent';
+ if((bw>0&&c.borderLeftStyle!=='none')||hasBg||c.backgroundImage!=='none')return{b:x,clip:null}}return null}
+function check(w,name){const d=w.document;const res=[];const W=w.innerWidth;
+ if(d.documentElement.scrollWidth>W+1)res.push('가로넘침 page scrollWidth '+d.documentElement.scrollWidth+'>'+W);
+ const tw=d.createTreeWalker(d.body,NodeFilter.SHOW_TEXT);const items=[];let n;
+ while(n=tw.nextNode()){const t=n.textContent.trim();if(!t)continue;const e=n.parentElement;if(!e||/SCRIPT|STYLE|NOSCRIPT|OPTION/.test(e.tagName))continue;
+  const r=d.createRange();r.selectNodeContents(n);const rc=r.getBoundingClientRect();if(rc.width<2||rc.height<2)continue;if(!vis(e,w))continue;
+  const bx=boxOf(e,w);if(bx){const B=bx.b.getBoundingClientRect();const c=w.getComputedStyle(bx.b);
+   const pl=0;const over=Math.max(B.left-rc.left,rc.right-B.right);const overV=Math.max(B.top-rc.top,rc.bottom-B.bottom);
+   if(bx.clip===null){if(over>2)res.push('삐져나옴(가로 '+Math.round(over)+'px) "'+t.slice(0,28)+'" in '+desc(bx.b));
+     else if(overV>3)res.push('삐져나옴(세로 '+Math.round(overV)+'px) "'+t.slice(0,28)+'" in '+desc(bx.b));}
+   else if(bx.clip==='hidden'||bx.clip==='clip'){ if(over>2&&!bx.ellip&&rc.right>B.left&&rc.left<B.right)res.push('잘림(가로 '+Math.round(over)+'px) "'+t.slice(0,28)+'" in '+desc(bx.b));}
+  }
+  if(!fixedAnc(e,w))items.push({rc,e,t});}
+ // overlaps
+ for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){const a=items[i],b=items[j];if(a.e===b.e||a.e.contains(b.e)||b.e.contains(a.e))continue;
+  const x=Math.min(a.rc.right,b.rc.right)-Math.max(a.rc.left,b.rc.left),y=Math.min(a.rc.bottom,b.rc.bottom)-Math.max(a.rc.top,b.rc.top);if(x<=2||y<=2)continue;
+  const ar=Math.min(a.rc.width*a.rc.height,b.rc.width*b.rc.height);if(x*y>ar*0.25&&items.length<4000)res.push('겹침 "'+a.t.slice(0,18)+'" × "'+b.t.slice(0,18)+'"');}
+ d.querySelectorAll('a').forEach(a=>{const h=a.getAttribute('href');if((h===null||h==='#'||h==='')&&!a.onclick&&vis(a,w)&&a.getBoundingClientRect().width>0)res.push('링크없음 "'+a.textContent.trim().slice(0,20)+'"')});
+ return [...new Set(res)];}
+async function run(){for(const [p,wd,ht] of jobs){const f=document.createElement('iframe');f.width=wd;f.height=ht;f.style.width=wd+'px';f.style.height=ht+'px';document.body.appendChild(f);
+  await new Promise(r=>{f.onload=r;f.src=p+'.html?audit='+Date.now()});await new Promise(r=>setTimeout(r,2600));
+  let res;try{const w=f.contentWindow;w.document.querySelectorAll('details').forEach(x=>x.open=true);await new Promise(r=>setTimeout(r,300));res=check(w,p);}catch(e){res=['ERR '+e]}
+  const real=f.contentWindow.location.pathname.split('/').pop();
+  if(res.length){issues+=res.length;log('## '+real+' @'+wd+'\n  '+res.slice(0,25).join('\n  ')+(res.length>25?'\n  …+'+(res.length-25):''))}else log('ok '+real+' @'+wd);
+  f.remove();}
+ done=true;log('END');}
+run();
+</script></body></html>
