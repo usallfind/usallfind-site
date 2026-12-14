@@ -88,7 +88,7 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 <div class="ax" style="left:0;right:0;top:50%;height:1px"></div><div class="ax" style="top:0;bottom:0;left:50%;width:1px"></div>
 <div class="sweep" id="sw"></div><div id="dots"></div>
 <div style="position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#3ddc84"></div>
-<span class="lbl" style="left:182px;top:92px">NEAR</span><span class="lbl" style="right:12px;top:92px">5m&nbsp;&nbsp;FAR</span>
+<span class="lbl" style="left:calc(50% + 6px);top:92px">NEAR</span><span class="lbl" style="right:8px;top:92px">5m&nbsp;&nbsp;FAR</span>
 <div class="num" style="left:14px;top:10px"><i id="na" style="color:#E5484D">0</i><em>경보</em></div>
 <div class="num" style="left:14px;top:58px"><i id="ns" style="color:#FFC21A">0</i><em>의심</em></div>
 <div class="num" style="right:14px;top:10px"><i id="no" style="color:#4FA3FF">0</i><em>안정</em></div>
@@ -206,7 +206,7 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
    $('dh').textContent=it.querySelector('.nm b').textContent.replace('(예시)','').trim();
    $('dd').textContent=(EX[x]||'안정: 평소 쓰는 기기로 보입니다.')+' 신호 세기 기준 거리: '+it.querySelector('.nm span').textContent;
    $('det').style.display='flex';next('det');});
- $('kcta').addEventListener('click',()=>next('end'));$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();window.__expNoDone=false;$('det').style.display='none';
+ $('kcta').addEventListener('click',()=>next('end'));$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();$('det').style.display='none';
    if(step>=8){on=false;show();return}
    if(step<3){locs[1].click()}else if(step<6){locs[2].click()}else{if(!locs[2].classList.contains('on'))locs[2].click();window.__expInstant();step=8;setTimeout(show,300)}};
  $('again').addEventListener('click',e=>{e.preventDefault();location.replace('experience.html')});
