@@ -291,3 +291,8 @@
 #afm.af-pn.a4 .a4-sg .r h5{color:#B8343A}
 #afm.af-pn.a4 .a4-sg .a h5{color:#9C5A10}
 #afm.af-pn.a4 .a4-sg .g h5{color:#1C6E45}
+/* 폰(#afm) 숫자 줄: 두 칸 + 아래 한 줄 (사장님 시안 12-14) */
+#afm.af-pn.a4 .a4-st{grid-template-columns:1fr 1fr}
+#afm.af-pn.a4 .a4-st div:nth-child(3){grid-column:1/-1;border-left:0;padding:14px 0 0;margin-top:14px;border-top:1px solid #24497A;display:flex;align-items:center;gap:14px}
+#afm.af-pn.a4 .a4-st div:nth-child(3) b{flex:none}
+#afm.af-pn.a4 .a4-st div:nth-child(3) span{margin-top:0}
