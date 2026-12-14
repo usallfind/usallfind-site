@@ -67,6 +67,10 @@ s = re.sub(r'<body[^>]*>', f'<body data-news="{k}">', s, count=1)
 s = re.sub(r'<title>[^<]*</title>', f'<title>{E(d["ttl"])} · 유에스올파인드</title>', s, count=1)
 s = re.sub(r'<meta name="description"[^>]*>', '', s)
 s = s.replace('</title>', f'</title><meta name="description" content="{E(re.sub("<[^>]+>","",d["sum"]))[:150]}">', 1)
+# 글 끝 상담 문구를 이야기 주제에 맞춤 (12/14)
+_c = d.get('cat', '') + d.get('ttl', '')
+_lead = '차량 점검' if ('위치추적' in _c or '차량' in _c) else ('도청 점검' if '도청' in _c else '몰래카메라 점검')
+s = re.sub(r'<p>[^<]*점검 상담 내용은 비밀로 지켜집니다', f'<p>{_lead} 상담 내용은 비밀로 지켜집니다', s)
 open(f'{k}.html', 'w', encoding='utf-8').write(s)
 
 # 목록
