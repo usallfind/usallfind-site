@@ -39,7 +39,7 @@ function check(w,name){const d=w.document;const res=[];const W=w.innerWidth;
  return [...new Set(res)];}
 async function run(){for(const [p,wd,ht] of jobs){const f=document.createElement('iframe');f.width=wd;f.height=ht;f.style.width=wd+'px';f.style.height=ht+'px';document.body.appendChild(f);
   await new Promise(r=>{f.onload=r;f.src=p+'.html?audit='+Date.now()});await new Promise(r=>setTimeout(r,2600));
-  let res;try{const w=f.contentWindow;res=check(w,p);}catch(e){res=['ERR '+e]}
+  let res;try{const w=f.contentWindow;if(Q.get('d')){res=[];const ds=[...w.document.querySelectorAll('details')];for(const dd of ds){ds.forEach(x=>x.open=false);dd.open=true;await new Promise(r=>setTimeout(r,700));const R=dd.getBoundingClientRect();if(R.width<2)continue;const tw=w.document.createTreeWalker(dd,NodeFilter.SHOW_TEXT);let n;while(n=tw.nextNode()){if(!n.textContent.trim())continue;const e=n.parentElement;if(!vis(e,w))continue;const r=w.document.createRange();r.selectNodeContents(n);const rc=r.getBoundingClientRect();if(rc.width<2)continue;const o=Math.max(R.left-rc.left,rc.right-R.right,R.top-rc.top,rc.bottom-R.bottom);if(o>2)res.push('펼침 삐져나옴 '+Math.round(o)+'px "'+n.textContent.trim().slice(0,24)+'" in "'+(dd.querySelector('summary')||dd).textContent.trim().slice(0,20)+'"')}}res=[...new Set(res)];}else{res=check(w,p);}}catch(e){res=['ERR '+e]}
   const real=f.contentWindow.location.pathname.split('/').pop();
   if(res.length){issues+=res.length;log('## '+real+' @'+wd+'\n  '+res.slice(0,25).join('\n  ')+(res.length>25?'\n  …+'+(res.length-25):''))}else log('ok '+real+' @'+wd);
   f.remove();}
