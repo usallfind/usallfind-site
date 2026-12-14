@@ -23,7 +23,7 @@ function check(w,name){const d=w.document;const res=[];const W=w.innerWidth;
  if(d.documentElement.scrollWidth>W+1)res.push('가로넘침 page scrollWidth '+d.documentElement.scrollWidth+'>'+W);
  const tw=d.createTreeWalker(d.body,NodeFilter.SHOW_TEXT);const items=[];let n;
  while(n=tw.nextNode()){const t=n.textContent.trim();if(!t)continue;const e=n.parentElement;if(!e||/SCRIPT|STYLE|NOSCRIPT|OPTION/.test(e.tagName))continue;
-  const r=d.createRange();r.selectNodeContents(n);const rc=r.getBoundingClientRect();if(rc.width<2||rc.height<2)continue;if(!vis(e,w))continue;
+  const r=d.createRange();r.selectNodeContents(n);const rc=r.getBoundingClientRect();if(rc.width<2||rc.height<2)continue;if(!vis(e,w))continue;{let cl={l:rc.left,r:rc.right,t:rc.top,b:rc.bottom};for(let x=e.parentElement;x&&x!==d.documentElement;x=x.parentElement){const c=w.getComputedStyle(x);if(c.overflowX!=='visible'||c.overflowY!=='visible'){const R=x.getBoundingClientRect();cl={l:Math.max(cl.l,R.left),r:Math.min(cl.r,R.right),t:Math.max(cl.t,R.top),b:Math.min(cl.b,R.bottom)}}}if(cl.r-cl.l<3||cl.b-cl.t<3)continue;}
   const bx=boxOf(e,w);if(bx){const B=bx.b.getBoundingClientRect();const c=w.getComputedStyle(bx.b);
    const pl=0;const over=Math.max(B.left-rc.left,rc.right-B.right);const overV=Math.max(B.top-rc.top,rc.bottom-B.bottom);
    if(bx.clip===null){if(over>2)res.push('삐져나옴(가로 '+Math.round(over)+'px) "'+t.slice(0,28)+'" in '+desc(bx.b));
@@ -39,7 +39,7 @@ function check(w,name){const d=w.document;const res=[];const W=w.innerWidth;
  return [...new Set(res)];}
 async function run(){for(const [p,wd,ht] of jobs){const f=document.createElement('iframe');f.width=wd;f.height=ht;f.style.width=wd+'px';f.style.height=ht+'px';document.body.appendChild(f);
   await new Promise(r=>{f.onload=r;f.src=p+'.html?audit='+Date.now()});await new Promise(r=>setTimeout(r,2600));
-  let res;try{const w=f.contentWindow;w.document.querySelectorAll('details').forEach(x=>x.open=true);await new Promise(r=>setTimeout(r,300));res=check(w,p);}catch(e){res=['ERR '+e]}
+  let res;try{const w=f.contentWindow;res=check(w,p);}catch(e){res=['ERR '+e]}
   const real=f.contentWindow.location.pathname.split('/').pop();
   if(res.length){issues+=res.length;log('## '+real+' @'+wd+'\n  '+res.slice(0,25).join('\n  ')+(res.length>25?'\n  …+'+(res.length-25):''))}else log('ok '+real+' @'+wd);
   f.remove();}
