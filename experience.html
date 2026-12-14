@@ -72,7 +72,7 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 .end{margin:14px 14px 0;border:1px solid #2A5A8E;padding:14px;text-align:center;display:none}
 .fix{display:flex;border-top:1px solid #1E3F6E;margin-top:16px}.fix div{flex:1;text-align:center;padding:13px;font-size:14px}
 </style><link rel="stylesheet" href="a/type.css"><link rel="stylesheet" href="a/r3d-logo2.css?v=2312"></head><body><a href="index.html" style="position:fixed;left:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 14px;font-size:13px;text-decoration:none">‹ 홈으로</a><div class="ph">
-<div style="padding:11px 14px;border-bottom:1px solid #1E3F6E;color:#A9BED6;font-size:12px;display:flex;justify-content:space-between"><span>← 탐지 체험</span><span style="border:1px solid #1E3F6E;color:#86C9F4;padding:1px 8px;font-size:11px">시연</span></div>
+<div style="padding:11px 14px;border-bottom:1px solid #1E3F6E;color:#A9BED6;font-size:12px;display:flex;justify-content:space-between"><a id="hback" href="index.html" style="color:inherit;text-decoration:none;cursor:pointer">← 탐지 체험</a><span style="border:1px solid #1E3F6E;color:#86C9F4;padding:1px 8px;font-size:11px">시연</span></div>
 <div style="padding:18px 16px 12px;text-align:center">
 <p class="serif" style="color:#EAF1F8;font-size:20px;margin:0 0 6px">실제 점검 앱으로 체험해 보세요</p>
 <p class="muted" style="font-size:12px;margin:0">장소를 고르고 <span style="color:#3ddc84">스캔 시작</span>을 누르세요</p></div>
@@ -118,7 +118,11 @@ const P=[
  {name:'차량',items:[['ok','차량 오디오','BT',30,'약 1m (-50)'],['ok','블랙박스','WiFi',25,'약 1m (-48)'],['su','추적 태그 (에어태그형)','BT',60,'제조사 미확인 · 약 3m (-71)'],['al','추적기 의심 블루투스 신호','BT',40,'제조사 미확인 · 약 2m (-63)'],['ok','휴대폰','BT',80,'약 6m (-79)']]},
  {name:'회의실',items:[['ok','회의실 공유기','WiFi',40,'약 3m (-58)'],['ok','노트북','WiFi',55,'약 4m (-66)'],['su','스마트워치','BT',65,'제조사 미확인 · 약 5m (-74)'],['ok','프린터','LAN',75,'같은 네트워크'],['su','이름 없는 카메라','LAN',35,'같은 네트워크 · 제조사 확인 필요'],['ok','무선 마이크','BT',85,'약 8m (-81)']]}];
 const $=i=>document.getElementById(i);let k=0,tm=null,found=[],filt='chk';
-document.querySelectorAll('.loc').forEach(b=>b.onclick=()=>{if(tm)return;document.querySelectorAll('.loc').forEach(x=>x.classList.remove('on'));b.classList.add('on');k=+b.dataset.k;reset();});
+function halt(){if(!tm)return false;clearInterval(tm);tm=null;window.__expNoDone=true;finish(true);return true}
+function instant(){reset();found=P[k].items.slice();const c={al:0,su:0,ok:0},ct={BT:0,WiFi:0,LAN:0};found.forEach(f=>{c[f[0]]++;ct[f[2]]++});$('na').textContent=c.al;$('ns').textContent=c.su;$('no').textContent=c.ok;$('c0').textContent=c.al+c.su;$('c1').textContent=ct.BT;$('c2').textContent=ct.WiFi;$('c3').textContent=ct.LAN;draw();finish(false)}
+window.__expHalt=halt;window.__expInstant=instant;
+document.addEventListener('click',e=>{if(!tm)return;const t=e.target.closest&&e.target.closest('button,a,.chip,.btns div,.it,.exam');if(!t||t.id==='go'||t.id==='sfx'||t.classList.contains('loc'))return;halt()},true);
+document.querySelectorAll('.loc').forEach(b=>b.onclick=()=>{if(tm){clearInterval(tm);tm=null;window.__expNoDone=true;}document.querySelectorAll('.loc').forEach(x=>x.classList.remove('on'));b.classList.add('on');k=+b.dataset.k;reset();});
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;draw();});
 function reset(){found=[];$('dots').innerHTML='';['na','ns','no','c0','c1','c2','c3'].forEach(i=>$(i).textContent=0);$('app').className='app';$('pill').textContent='○ IDLE';$('msg').style.display='none';$('tm').style.display='none';$('end').style.display='none';$('go').innerHTML='스캔 시작<small>START SCAN</small>';draw();}
 function bars(lvl,x){const c=x==='al'?'#E5484D':x==='su'?'#FFC21A':'#4FA3FF';let h='';for(let i=0;i<4;i++)h+='<i style="height:'+(4+i*4)+'px;background:'+(i<lvl?c:'#444')+'"></i>';return h;}
@@ -152,6 +156,7 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
 #coach{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:200;width:min(380px,92vw);background:#14376C;border:2px solid #F4983A;border-radius:16px;padding:12px 14px 12px 16px;box-shadow:0 14px 40px rgba(0,0,0,.6);color:#EAF1F8;font-size:15px;line-height:1.5;display:flex;align-items:center;gap:10px}
 #coach b{flex:none;background:#F4983A;color:#0D1E38;border-radius:999px;width:28px;height:28px;display:grid;place-items:center;font-size:14px}
 #coach span{flex:1}
+@media(max-width:899px){#dtel{display:none!important}}
 #cskip{flex:none;background:none;border:0;color:#A9BED6;font-size:12px;cursor:pointer}
 .glow{position:relative;z-index:5;animation:glw .9s ease-in-out infinite;outline:4px solid #B5DDF8;outline-offset:4px;border-radius:12px;box-shadow:0 0 0 0 rgba(255,170,40,.9)}
 @keyframes glw{0%{box-shadow:0 0 0 0 rgba(255,170,40,.9)}50%{box-shadow:0 0 0 14px rgba(255,170,40,0),0 0 34px rgba(255,170,40,.9);outline-color:#EAF1F8}100%{box-shadow:0 0 0 0 rgba(255,170,40,0)}}
@@ -190,18 +195,21 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
   {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
   {t:"회의실 결과를 확인하세요. 실제 점검이 필요하면 아래 '카톡으로 정밀 점검 상담'을 누르세요",el:()=>$('kcta'),wait:'end'}];
  function show(){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';if(!on||step>=S.length){$('coach').style.display='none';return}
-  const s=S[step];$('cst').textContent=step+1;$('ctx').textContent=s.t;const e=s.el();if(e){e.classList.add('glow');e.scrollIntoView({block:'center',behavior:'smooth'});place(e)}}
+  const s=S[step];$('cst').textContent=step+1;$('cskip').textContent=step===S.length-1?'닫기':'건너뛰기';$('ctx').textContent=s.t;const e=s.el();if(e){e.classList.add('glow');e.scrollIntoView({block:'center',behavior:'smooth'});place(e)}}
  function place(e){let t=$('tap');if(!t){t=document.createElement('div');t.id='tap';t.innerHTML='<i></i><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-.5V4a1.5 1.5 0 013 0v6m0-1a1.5 1.5 0 013 0v2m0-.5a1.5 1.5 0 013 0V15c0 4-3 7-7 7h-1.5c-2.2 0-3.5-1-4.8-2.6L3.6 15.6a1.6 1.6 0 012.5-2L9 16V11" fill="#EAF1F8" stroke="#0D1E38" stroke-width="1.3" stroke-linejoin="round"/></svg>';document.body.appendChild(t);(function loop(){const g=document.querySelector('.glow');if(g&&t.style.display!=='none'){const r=g.getBoundingClientRect();t.style.left=(r.left+r.width/2-8)+'px';t.style.top=(r.top+r.height/2-4)+'px'}requestAnimationFrame(loop)})()}t.style.display='block';beep(180,.18,.03)}
  function next(w){if(on&&S[step]&&S[step].wait===w){step++;setTimeout(show,300)}}
- locs[0].addEventListener('click',()=>next('loc0'));locs[1].addEventListener('click',()=>next('loc1'));locs[2].addEventListener('click',()=>next('loc2'));
- let was=false;setInterval(()=>{const sc=$('app').classList.contains('scan');if(was&&!sc){next('done')}if(sc&&!was&&on&&S[step]&&S[step].wait==='done'){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';$('ctx').textContent='스캔 중입니다… 끝날 때까지 잠시 기다리세요'}was=sc;
+ locs.forEach((b,i)=>b.addEventListener('click',()=>{if(!on)return;step=[1,4,7][i];setTimeout(show,300)}));
+ let was=false;setInterval(()=>{const sc=$('app').classList.contains('scan');if(was&&!sc){if(window.__expNoDone){window.__expNoDone=false;show()}else next('done')}if(sc&&!was&&on&&S[step]&&S[step].wait==='done'){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';$('ctx').textContent='스캔 중입니다… 끝날 때까지 잠시 기다리세요'}was=sc;
    const g=document.querySelector('.glow');if(on&&S[step]&&S[step].wait==='det'&&!g){show()}},300);
  document.getElementById('list').addEventListener('click',e=>{const it=e.target.closest('.it');if(!it)return;
    const x=it.classList.contains('al')?'al':it.classList.contains('su')?'su':'ok';
    $('dh').textContent=it.querySelector('.nm b').textContent.replace('(예시)','').trim();
    $('dd').textContent=(EX[x]||'안정: 평소 쓰는 기기로 보입니다.')+' 신호 세기 기준 거리: '+it.querySelector('.nm span').textContent;
    $('det').style.display='flex';next('det');});
- $('kcta').addEventListener('click',()=>next('end'));$('cskip').onclick=()=>{on=false;show()};
+ $('kcta').addEventListener('click',()=>next('end'));$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();window.__expNoDone=false;$('det').style.display='none';
+   if(step>=8){on=false;show();return}
+   if(step<3){locs[1].click()}else if(step<6){locs[2].click()}else{if(!locs[2].classList.contains('on'))locs[2].click();window.__expInstant();step=8;setTimeout(show,300)}};
+ $('again').addEventListener('click',e=>{e.preventDefault();location.replace('experience.html')});
  show();
 })();
 </script>
