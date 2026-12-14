@@ -466,3 +466,6 @@ html body .tc .tph:after{left:10px!important;top:10px!important}
 html body .eqr3>*,html body .eqr>*,html body .rail>*,html body .hrail>*{scroll-snap-stop:normal!important;transition:none!important;filter:none!important}
 html body .eqr3,html body .eqr{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 html body .eqr3>*{will-change:transform}
+
+/* 12/14 글 끝 상담 칸 문구를 가운데로 */
+html body .cta p{margin-left:auto!important;margin-right:auto!important}
