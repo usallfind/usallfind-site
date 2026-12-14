@@ -465,5 +465,16 @@
    "https://www.segye.com/newsView/20221020520446"
   ],
   "ttl": "탐지기에 아무것도 안 떴는데, 정말 카메라가 없는 걸까요?"
+ },
+ {
+  "id": "news-81",
+  "date": "2026-12-14",
+  "kind": "case",
+  "event_key": "2026-07-30 경기 용인 물놀이시설 여자탈의실 손목시계형 카메라 가발 침입 구속송치",
+  "urls": [
+   "https://www.wikitree.co.kr/articles/1155576",
+   "https://zdnet.co.kr/view?no=20261117154259"
+  ],
+  "ttl": "손목시계에 숨긴 카메라, 가발 쓰고 여자 탈의실에 세 번 들어갔다"
  }
 ]
