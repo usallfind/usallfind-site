@@ -193,7 +193,7 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
   {t:"'경보' 항목을 눌러 추적기 의심 신호를 확인하세요",el:()=>document.querySelector('.it.al')||document.querySelector('.it'),wait:'det'},
   {t:"마지막으로 '회의실'을 눌러 보세요",el:()=>locs[2],wait:'loc2'},
   {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
-  {t:"회의실 결과를 확인하세요. 실제 점검이 필요하면 아래 '카톡으로 정밀 점검 상담'을 누르세요",el:()=>$('kcta'),wait:'end'}];
+  {t:"회의실 결과를 확인하세요. 실제 점검이 필요하면 아래 '카톡으로 점검 상담'을 누르세요",el:()=>$('kcta'),wait:'end'}];
  function show(){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';if(!on||step>=S.length){$('coach').style.display='none';return}
   const s=S[step];$('cst').textContent=step+1;$('cskip').textContent=step===S.length-1?'닫기':'건너뛰기';$('ctx').textContent=s.t;const e=s.el();if(e){e.classList.add('glow');e.scrollIntoView({block:'center',behavior:'smooth'});place(e)}}
  function place(e){let t=$('tap');if(!t){t=document.createElement('div');t.id='tap';t.innerHTML='<i></i><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-.5V4a1.5 1.5 0 013 0v6m0-1a1.5 1.5 0 013 0v2m0-.5a1.5 1.5 0 013 0V15c0 4-3 7-7 7h-1.5c-2.2 0-3.5-1-4.8-2.6L3.6 15.6a1.6 1.6 0 012.5-2L9 16V11" fill="#EAF1F8" stroke="#0D1E38" stroke-width="1.3" stroke-linejoin="round"/></svg>';document.body.appendChild(t);(function loop(){const g=document.querySelector('.glow');if(g&&t.style.display!=='none'){const r=g.getBoundingClientRect();t.style.left=(r.left+r.width/2-8)+'px';t.style.top=(r.top+r.height/2-4)+'px'}requestAnimationFrame(loop)})()}t.style.display='block';beep(180,.18,.03)}
