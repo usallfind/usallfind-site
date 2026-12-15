@@ -485,3 +485,9 @@ html body .navbtn{display:none}
  html body .hd.navopen .nav,html body .pch.navopen nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px 26px!important;position:absolute;left:0;right:0;top:100%;margin:0!important;padding:14px 24px 16px;background:rgba(8,26,51,.97);border-bottom:1px solid #1E3F6E;z-index:40}
  html body .hd .tel small,html body .pch .ptel small{display:none!important}
 }
+/* 12/15 좁은 PC 창에서 바닥글이 옆으로 삐져나오지 않게 */
+@media (min-width:900px) and (max-width:1499px){
+ html body .ft .wrap,html body .pcf .pw{flex-wrap:wrap!important;gap:10px 24px!important}
+ html body .ft .wrap>div,html body .pcf .pw>div{min-width:0;max-width:100%}
+ html body .ft p,html body .pcf p{white-space:normal!important}
+}
