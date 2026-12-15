@@ -523,3 +523,5 @@ html body .navbtn{display:none}
 }
 /* 12/15 폰 페이지를 넓은 창에서 열었을 때 아래 바가 화면 폭 안에만 있게 */
 @media(min-width:900px){html body .fx4{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:calc(100% - 64px)!important;max-width:1200px!important;box-sizing:border-box}}
+/* 12/15 좁은 PC 창: '모든 상담·점검 비밀 보장' 옆 작은 글이 겹치지 않게 아랫줄로 */
+@media (min-width:900px) and (max-width:1299px){html body .sec-line{flex-wrap:wrap;row-gap:2px}html body .sec-line b{white-space:nowrap;flex:none}html body .sec-line span{flex:0 0 100%;padding-left:30px;box-sizing:border-box}}
