@@ -469,3 +469,19 @@ html body .eqr3>*{will-change:transform}
 
 /* 12/14 글 끝 상담 칸 문구를 가운데로 */
 html body .cta p{margin-left:auto!important;margin-right:auto!important}
+/* 12/15 PC 창을 좁힐 때 맨 위 줄이 겹치거나 카톡 버튼이 잘리지 않게 */
+html body .navbtn{display:none}
+@media (min-width:900px) and (max-width:1499px){
+ html body .hd .wrap,html body .pch .pw{gap:12px!important}
+ html body .hd .nav,html body .pch nav{gap:16px!important}
+ html body .hd .yt span{display:none}
+ html body .hd .yt,html body .pch .pyt{font-size:0!important;padding:8px 10px!important;gap:0!important}
+}
+@media (min-width:900px) and (max-width:1299px){
+ html body .hd .wrap,html body .pch .pw{position:relative;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box}
+ html body .hd .nav,html body .pch nav{display:none!important}
+ html body .navbtn{display:inline-flex;align-items:center;gap:8px;margin-left:auto;padding:9px 14px;border:1px solid #2F6FA8;border-radius:10px;background:transparent;color:#EAF1F8;font:inherit;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap}
+ html body .navbtn span{font-size:18px;line-height:1}
+ html body .hd.navopen .nav,html body .pch.navopen nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px 26px!important;position:absolute;left:0;right:0;top:100%;margin:0!important;padding:14px 24px 16px;background:rgba(8,26,51,.97);border-bottom:1px solid #1E3F6E;z-index:40}
+ html body .hd .tel small,html body .pch .ptel small{display:none!important}
+}
