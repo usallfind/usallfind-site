@@ -50,7 +50,7 @@ open(f'a/{k}.svg', 'w', encoding='utf-8').write(_svg)
 t = open('news-sample.html', encoding='utf-8').read()
 a0 = t.find('<article class="art">'); a1 = t.find('</article>') + len('</article>')
 P = lambda xs: ''.join(f'<p class="p">{x}</p>' for x in xs)
-ck = ''.join(f'<li><em>{i+1}</em><span>{x}</span></li>'  # 12/15 굵은 글씨가 있어도 한 칸에 for i, x in enumerate(d['ck']))
+ck = ''.join(f'<li><em>{i+1}</em><span>{x}</span></li>' for i, x in enumerate(d['ck']))  # 12/15 굵은 글씨가 있어도 한 칸에
 law = ''
 if d.get('law'):
     law = f'<p class="h3"><i>04</i>법으로는</p><div class="law"><b>{d.get("lawt","관련 법")}</b><p class="p" style="margin:0">{d["law"]}</p></div>'
