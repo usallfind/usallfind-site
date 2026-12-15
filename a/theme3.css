@@ -525,3 +525,6 @@ html body .navbtn{display:none}
 @media(min-width:900px){html body .fx4{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:calc(100% - 64px)!important;max-width:1200px!important;box-sizing:border-box}}
 /* 12/15 좁은 PC 창: '모든 상담·점검 비밀 보장' 옆 작은 글이 겹치지 않게 아랫줄로 */
 @media (min-width:900px) and (max-width:1299px){html body .sec-line{flex-wrap:wrap;row-gap:2px}html body .sec-line b{white-space:nowrap;flex:none}html body .sec-line span{flex:0 0 100%;padding-left:30px;box-sizing:border-box}}
+/* 12/15 좁은 PC 창: 전화번호 글자 줄여 카톡 버튼이 잘리지 않게 (하위 페이지 포함) */
+@media (min-width:1024px) and (max-width:1299px){html body .hd a.tel span,html body .pch a.ptel span{font-size:16px!important}}
+@media (min-width:1024px) and (max-width:1199px){html body .hd a.tel span,html body .pch a.ptel span{font-size:14.5px!important}html body .pch .pw{padding-left:14px!important;padding-right:14px!important}}
