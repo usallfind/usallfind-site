@@ -487,5 +487,16 @@
    "https://www.specialtimes.co.kr/news/articleView.html?idxno=495891"
   ],
   "ttl": "세면대 밑에 붙인 카메라, 집행유예 중에 또 숨겼다가 법정구속"
+ },
+ {
+  "id": "news-83",
+  "date": "2026-12-16",
+  "kind": "note",
+  "event_key": "2026-12-16 탐지노트 와이파이 무선IP카메라 실시간전송 전파 워터폴 원리 (2019 숙박업소 생중계 사건 인용)",
+  "urls": [
+   "https://www.newsis.com/view/NISX20190320_0000593309",
+   "https://www.ytn.co.kr/_ln/0103_201903201835135899"
+  ],
+  "ttl": "영상을 실시간으로 보내는 카메라는 전파를 쉬지 않고 냅니다, 와이파이 카메라를 전파로 보는 법"
  }
 ]
