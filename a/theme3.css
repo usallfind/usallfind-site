@@ -477,7 +477,32 @@ html body .navbtn{display:none}
  html body .hd .yt span{display:none}
  html body .hd .yt,html body .pch .pyt{font-size:0!important;padding:8px 10px!important;gap:0!important}
 }
-@media (min-width:900px) and (max-width:1299px){
+/* 12/15 1024~1299: 메뉴는 펼친 채로 글자·간격만 줄임 (사장님: PC에서 폰처럼 접히면 안 됨) */
+@media (min-width:1024px) and (max-width:1299px){
+ html body .hd .wrap,html body .pch .pw{padding-left:20px!important;padding-right:20px!important;gap:10px!important;box-sizing:border-box}
+ html body .hd .nav,html body .pch nav{gap:12px!important}
+ html body .hd .nav .nk,html body .pch nav .nk{font-size:14px!important}
+ html body .hd .nav .ne,html body .pch nav .ne{font-size:9px!important;letter-spacing:1.2px!important}
+ html body .hd .tel,html body .pch .ptel{font-size:17px!important;gap:6px!important}
+ html body .hd .tel small,html body .pch .ptel small{display:none!important}
+ html body .hd .hkt,html body .pch .hkt{padding:8px 12px!important;font-size:14px!important}
+}
+/* 12/15 1024~1199: 한 단계 더 작게 (메뉴는 계속 펼침) */
+@media (min-width:1024px) and (max-width:1199px){
+ html body .hd .wrap,html body .pch .pw{padding-left:16px!important;padding-right:16px!important;gap:12px!important}
+ html body .hd .lgo img,html body .pch .lgo img{height:36px!important}
+ html body .hd .lgo b,html body .pch .lgo b{font-size:21px!important}
+ html body .hd .lgo small,html body .pch .lgo small{font-size:9.5px!important;letter-spacing:.5px!important}
+ html body .hd .lgo,html body .pch .lgo{gap:7px!important}
+ html body .hd .nav,html body .pch nav{gap:14px!important}
+ html body .hd .nav .nk,html body .pch nav .nk{font-size:13px!important}
+ html body .hd .nav .ne,html body .pch nav .ne{font-size:8.5px!important;letter-spacing:.8px!important}
+ html body .hd a.tel,html body .pch a.ptel{font-size:15px!important;padding:6px 10px!important}
+ html body .hd .tel svg{width:16px;height:16px}
+ html body .hd .hkt,html body .pch .hkt{padding:8px 10px!important;font-size:13px!important;margin-left:0!important}
+ html body .hd .yt,html body .pch .pyt{padding:6px 8px!important}
+}
+@media (min-width:900px) and (max-width:1023px){
  html body .hd .wrap,html body .pch .pw{position:relative;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box}
  html body .hd .nav,html body .pch nav{display:none!important}
  html body .navbtn{display:inline-flex;align-items:center;gap:8px;margin-left:auto;padding:9px 14px;border:1px solid #2F6FA8;border-radius:10px;background:transparent;color:#EAF1F8;font:inherit;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap}
@@ -496,3 +521,10 @@ html body .navbtn{display:none}
  html body .secret .wrap{padding:14px 24px!important;box-sizing:border-box;flex-wrap:wrap;row-gap:6px}
  html body .secret span{white-space:normal}
 }
+/* 12/15 폰 페이지를 넓은 창에서 열었을 때 아래 바가 화면 폭 안에만 있게 */
+@media(min-width:900px){html body .fx4{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:calc(100% - 64px)!important;max-width:1200px!important;box-sizing:border-box}}
+/* 12/15 좁은 PC 창: '모든 상담·점검 비밀 보장' 옆 작은 글이 겹치지 않게 아랫줄로 */
+@media (min-width:900px) and (max-width:1299px){html body .sec-line{flex-wrap:wrap;row-gap:2px}html body .sec-line b{white-space:nowrap;flex:none}html body .sec-line span{flex:0 0 100%;padding-left:30px;box-sizing:border-box}}
+/* 12/15 좁은 PC 창: 전화번호 글자 줄여 카톡 버튼이 잘리지 않게 (하위 페이지 포함) */
+@media (min-width:1024px) and (max-width:1299px){html body .hd a.tel span,html body .pch a.ptel span{font-size:16px!important}}
+@media (min-width:1024px) and (max-width:1199px){html body .hd a.tel span,html body .pch a.ptel span{font-size:14.5px!important}html body .pch .pw{padding-left:14px!important;padding-right:14px!important}}
