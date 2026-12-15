@@ -4,6 +4,8 @@ document.addEventListener('click',function(e){
   var hd=a.closest('.hd'),first=hd&&hd.querySelector('a')===a;
   var arrow=/^‹/.test((a.textContent||'').trim())&&a.getBoundingClientRect().top<160;
   if(!first&&!arrow)return;
+  if(innerWidth>=900&&!arrow)return; /* 12/15 PC 로고·홈은 늘 첫 화면으로 */
+  try{var u=new URL(a.href,location.href);if(/(^|\/)(index|m-index)?(\.html)?$/.test(u.pathname)&&/(^|\/)(index|m-index)?(\.html)?$/.test(location.pathname))return}catch(_){}
   try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(_){}
 },true);
 /* '펼쳐 보기'로 연 칸 맨 아래에 '접기' 버튼 */
