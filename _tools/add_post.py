@@ -71,8 +71,6 @@ s = s.replace('</title>', f'</title><meta name="description" content="{E(re.sub(
 _c = d.get('cat', '') + d.get('ttl', '')
 _lead = '차량 점검' if ('위치추적' in _c or '차량' in _c) else ('도청 점검' if '도청' in _c else '몰래카메라 점검')
 s = re.sub(r'<p>[^<]*점검 상담 내용은 비밀로 지켜집니다', f'<p>{_lead} 상담 내용은 비밀로 지켜집니다', s)
-if _lead == '차량 점검':  # 12/15 사장님 차량 점검 안내 문구
-    s = s.replace('<div class="cta" style="margin-top:22px"><p>', '<div class="cta" style="margin-top:22px">' + '<div class="ctg"><p>차량 점검은 가급적 지정 협력 정비업체로 방문하시는 것을 권장합니다.</p><p>협력 정비업체는 평소 주변 전파 환경이 모두 파악된 곳이라 새로운 이상 전파가 잡히면 즉시 구별할 수 있고, 차량 하부까지 정밀하게 살필 수 있습니다.</p><p>외부 소행으로 차 아래에 붙이는 방식과 내부 소행으로 실내에 숨기는 방식을 구분해 점검하며, 이상 신호가 있다고 판단되면 끝까지 놓치지 않고 찾아냅니다.</p></div>' + '<p>', 1)
 open(f'{k}.html', 'w', encoding='utf-8').write(s)
 
 # 목록

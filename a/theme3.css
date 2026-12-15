@@ -469,6 +469,3 @@ html body .eqr3>*{will-change:transform}
 
 /* 12/14 글 끝 상담 칸 문구를 가운데로 */
 html body .cta p{margin-left:auto!important;margin-right:auto!important}
-/* 12/15 차량 이야기 끝 협력 정비업체 안내 */
-html body .cta .ctg{max-width:44em;margin:0 auto 16px;text-align:left}
-html body .cta .ctg p{font-size:14px!important;line-height:1.7;color:#CCDBEC!important;margin:0 0 8px!important}
