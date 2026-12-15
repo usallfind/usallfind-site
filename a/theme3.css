@@ -487,6 +487,21 @@ html body .navbtn{display:none}
  html body .hd .tel small,html body .pch .ptel small{display:none!important}
  html body .hd .hkt,html body .pch .hkt{padding:8px 12px!important;font-size:14px!important}
 }
+/* 12/15 1024~1199: 한 단계 더 작게 (메뉴는 계속 펼침) */
+@media (min-width:1024px) and (max-width:1199px){
+ html body .hd .wrap,html body .pch .pw{padding-left:16px!important;padding-right:16px!important;gap:12px!important}
+ html body .hd .lgo img,html body .pch .lgo img{height:36px!important}
+ html body .hd .lgo b,html body .pch .lgo b{font-size:21px!important}
+ html body .hd .lgo small,html body .pch .lgo small{font-size:9.5px!important;letter-spacing:.5px!important}
+ html body .hd .lgo,html body .pch .lgo{gap:7px!important}
+ html body .hd .nav,html body .pch nav{gap:14px!important}
+ html body .hd .nav .nk,html body .pch nav .nk{font-size:13px!important}
+ html body .hd .nav .ne,html body .pch nav .ne{font-size:8.5px!important;letter-spacing:.8px!important}
+ html body .hd a.tel,html body .pch a.ptel{font-size:15px!important;padding:6px 10px!important}
+ html body .hd .tel svg{width:16px;height:16px}
+ html body .hd .hkt,html body .pch .hkt{padding:8px 10px!important;font-size:13px!important;margin-left:0!important}
+ html body .hd .yt,html body .pch .pyt{padding:6px 8px!important}
+}
 @media (min-width:900px) and (max-width:1023px){
  html body .hd .wrap,html body .pch .pw{position:relative;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box}
  html body .hd .nav,html body .pch nav{display:none!important}
