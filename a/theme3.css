@@ -491,3 +491,8 @@ html body .navbtn{display:none}
  html body .ft .wrap>div,html body .pcf .pw>div{min-width:0;max-width:100%}
  html body .ft p,html body .pcf p{white-space:normal!important}
 }
+/* 12/15 좁은 PC 창에서 비밀 보장 띠가 화면 끝에 붙지 않게 */
+@media (min-width:900px) and (max-width:1299px){
+ html body .secret .wrap{padding:14px 24px!important;box-sizing:border-box;flex-wrap:wrap;row-gap:6px}
+ html body .secret span{white-space:normal}
+}

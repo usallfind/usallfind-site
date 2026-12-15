@@ -75,7 +75,8 @@ open(f'{k}.html', 'w', encoding='utf-8').write(s)
 
 # 목록
 L = open('news.html', encoding='utf-8').read()
-item = f'<a class="nl" href="{k}.html" data-d="{today}"><img src="a/{k}.svg" alt=""><div><span>{E(label)} · 조회 <i data-cnt-id="{k}" style="font-style:normal">0</i></span><b>{E(d["ttl"])}</b></div></a>'
+_thumb = f'a/{k}.webp' if os.path.exists(f'a/{k}.webp') else f'a/{k}.svg'   # 12/15 그림 파일이 있으면 목록에도 그 그림
+item = f'<a class="nl" href="{k}.html" data-d="{today}"><img src="{_thumb}" alt=""><div><span>{E(label)} · 조회 <i data-cnt-id="{k}" style="font-style:normal">0</i></span><b>{E(d["ttl"])}</b></div></a>'
 m = re.search(rf'<div id="{sec}"><p class="h3"[^>]*>.*?</p>', L)
 if not m: sys.exit('news.html 목록 칸을 못 찾음: ' + sec)
 L = L[:m.end()] + item + L[m.end():]
