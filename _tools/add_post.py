@@ -39,6 +39,12 @@ k = f'news-{n}'
 today = d.get('date') or datetime.date.today().isoformat()
 sec, label, h1, h2 = KINDS[d['kind']]
 E = html.escape
+_COMMON = '#유에스올파인드 #몰카탐지 #몰래카메라탐지 #위치추적기탐지 #도청탐지 #불법촬영탐지 #울산몰카탐지 #ALLFIND'.split()
+def _merge_tags(own):   # 12/18 공통 필수 해시태그 + 글 주제 해시태그 (_tools/해시태그.md)
+    out = []
+    for t in _COMMON + own.split():
+        if t not in out: out.append(t)
+    return ' '.join(out)
 
 # 그림
 _svg = d['svg']
@@ -61,7 +67,7 @@ inner = f'''<article class="art"><div class="cat"><span>{E(d['cat'])}</span><spa
 <p class="h3"><i>02</i>{h2}</p><div class="pro"><div class="who"><img src="a/25.webp" alt=""><div><b>유에스올파인드 탐지팀</b><span>불법감청설비탐지업 제2018-61호</span></div></div>{P(d['pro'])}</div>
 <p class="h3"><i>03</i>이럴 땐 이렇게</p><ul class="ck">{ck}</ul>
 {law}
-<p class="src">참고 · {d['src']}<br>{note}</p><p class="tag">{E(d.get('tag',''))}</p></article>'''
+<p class="src">참고 · {d['src']}<br>{note}</p><p class="tag">{' '.join('<span style="white-space:nowrap">'+E(t)+'</span>' for t in _merge_tags(d.get('tag','')).split())}</p></article>'''
 s = t[:a0] + inner + t[a1:]
 s = re.sub(r'<body[^>]*>', f'<body data-news="{k}">', s, count=1)
 s = re.sub(r'<title>[^<]*</title>', f'<title>{E(d["ttl"])} · 유에스올파인드</title>', s, count=1)
