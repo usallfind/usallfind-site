@@ -219,7 +219,7 @@ function render(t){const s=state(t),w=$('win'),app=$('app');app.classList.add('s
 let raf=null,t0=0,lp=-1,done=false;
 function fin(){if(done)return;done=true;window.__spyDone=true;setTimeout(()=>{if(done)back()},3500)}
 function play(){cancelAnimationFrame(raf);done=false;if(window.__expHalt)window.__expHalt();
- const red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(red){render(T_FIN+1200);fin();return}
+ const red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
  t0=performance.now();lp=-1;(function f(now){const t=now-t0,s=render(t);if(s.pause!==null&&s.pause!==lp){lp=s.pause;const a=$('app');a.classList.remove('flash');void a.offsetWidth;a.classList.add('flash')}if(t<T_FIN+1200)raf=requestAnimationFrame(f);else fin()})(t0)}
 function back(){cancelAnimationFrame(raf);done=false;$('app').classList.remove('spy-on');$('pill').textContent='○ DONE'}
 $('spyb').onclick=play;
