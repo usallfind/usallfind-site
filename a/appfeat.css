@@ -380,3 +380,9 @@
 #afp.af-pn.a4 .a4-sg .r h5{color:#B8343A}
 #afp.af-pn.a4 .a4-sg .a h5{color:#9C5A10}
 #afp.af-pn.a4 .a4-sg .g h5{color:#1C6E45}
+
+/* 2122 미확인 카드·스파이앱 검사 카드 */
+#afm.af-pn.a4 .a4-sg .u,#afp.af-pn.a4 .a4-sg .u{background:#E9EEF5;border:0}
+#afm.af-pn.a4 .a4-sg .u i,#afp.af-pn.a4 .a4-sg .u i{background:#5B7FB5;box-shadow:0 0 0 5px #E9EEF5,0 0 0 6px #5B7FB5}
+#afm.af-pn.a4 .a4-sg .u h5,#afp.af-pn.a4 .a4-sg .u h5{color:#2F4F80}
+#afm.af-pn.a4 .a4-cv,#afp.af-pn.a4 .a4-cv{display:block}
