@@ -71,6 +71,46 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 .demotag{font-size:10px;font-weight:800;background:#FFC21A;color:#3a2a00;border-radius:6px;padding:2px 5px;margin-left:4px}
 .end{margin:14px 14px 0;border:1px solid #2A5A8E;padding:14px;text-align:center;display:none}
 .fix{display:flex;border-top:1px solid #1E3F6E;margin-top:16px}.fix div{flex:1;text-align:center;padding:13px;font-size:14px}
+
+/* ===== 2312 새 디자인(실제 앱 사진 기준) ===== */
+.app{background:#000;border:3px solid #3DE08A;border-radius:28px;overflow:hidden;--o:#FF9F2E}
+.app.scan{border-color:#3DE08A}.app.alert{border-color:#3DE08A}
+.app.flash{animation:fl .6s ease-out}@keyframes fl{30%{border-color:#FF9F2E;box-shadow:0 0 0 4px rgba(255,159,46,.45) inset}}
+.logo{background:#fff}.pill{border-color:#4a5560;color:#cdd6df}.app.scan .pill,.app.alert .pill{border-color:#3DE08A;color:#3DE08A}
+.sb2{display:flex;justify-content:space-between;align-items:center;margin-top:9px;background:#0d1210;border-radius:8px;padding:7px 10px;font-size:11.5px;color:#9aa8b8}
+.sb2 i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3DE08A;margin-right:5px}.sb2 i.stb{background:none;border:1.5px solid #9aa8b8}.sb2 .tmc{color:#3DE08A}
+.radar{border-color:#1d7a4c;background:radial-gradient(circle at 50% 50%,#08301d 0,#020d08 72%)}.app.scan .radar,.app.alert .radar{border-color:#1d7a4c}
+.msg{border:2px solid #1d7a4c;background:#06140d}.msg b{color:#3DE08A}.app.alert .msg{border-color:#1d7a4c;background:#06140d}.app.alert .msg b{color:#3DE08A}
+.start{background:linear-gradient(#4de8a0,#27b672);color:#04150c}
+.btns div{border-color:#1d7a4c;background:#07100b;color:#EAF1F8}.btns div.rs{border-color:#8a3436;color:#ff7b7e}
+.chip{border-color:#1d7a4c;color:#EAF1F8;background:#0a120e}.chip.on{background:#2fd887;color:#04150c;border-color:#2fd887}
+.it{background:#050a07;border-color:#1d3a2c}.it.su{border-color:#8a6a00;background:#1a1400}.it.al{border-color:#9b2a2e;background:#1e0809}
+.spyb{position:absolute;right:11px;bottom:22px;display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:#EAF1F8;background:none;border:0;cursor:pointer;font-family:inherit;padding:2px;z-index:3}
+.spyb:before{content:"";width:12px;height:10px;border:2px solid #3DE08A;border-radius:3px;display:inline-block}
+.spyb.glow{outline:0;border-radius:8px;text-shadow:0 0 12px #3DE08A}
+.sp{display:none}.app.spy-on .sp{display:block}.app.spy-on .nrm{display:none}
+.win{position:relative;height:196px;margin-top:9px;border:2px solid #1d7a4c;border-radius:16px;overflow:hidden;background:#04110a}
+.win .ln{position:absolute;left:0;right:0;height:32px;display:flex;align-items:center;padding:0 14px;font-size:14px;color:#bcd0c4;white-space:nowrap;overflow:hidden}
+.win .ln small{margin-left:8px;color:#5f7a6b;font-size:10.5px}.win .ln.c{color:#EAF1F8;font-weight:700}
+.win.hit .ln.c{background:rgba(255,159,46,.22);color:#ffb766;font-size:19px;font-weight:800;height:40px;box-shadow:0 0 0 2px #FF9F2E inset}
+.win:after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,transparent,#3DE08A,transparent);margin-top:-1px;box-shadow:0 0 12px #3DE08A}.win.hit:after{opacity:0}
+.win .fade{position:absolute;left:0;right:0;height:56px;pointer-events:none}.win .f1{top:0;background:linear-gradient(#04110a,transparent)}.win .f2{bottom:0;background:linear-gradient(transparent,#04110a)}
+.cnt{display:flex;justify-content:space-between;align-items:center;margin-top:9px;font-size:14px}.cnt b{color:#3DE08A}.cnt .nz{color:#FF9F2E;font-weight:800}
+.pb{height:5px;background:#0f2a1d;border-radius:3px;margin-top:6px;overflow:hidden}.pb i{display:block;height:100%;width:0;background:#3DE08A}
+.stamp{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:10px;background:#04110a}
+.win.fin .stamp{display:flex}.win.fin .ln,.win.fin:after,.win.fin .fade{display:none}
+.stp{border:4px solid #FF9F2E;color:#FF9F2E;border-radius:14px;padding:6px 18px;font-size:27px;font-weight:900;transform:rotate(-4deg);animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{0%{transform:scale(2.2) rotate(-4deg);opacity:0}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+.stn{font-size:12.5px;color:#d5dde4;margin-top:12px;line-height:1.45}
+.two{display:none;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}.two.on{display:grid}
+.two div{border:2px solid #1d7a4c;border-radius:14px;text-align:center;padding:9px 4px;background:#07100b}.two small{display:block;font-size:11px;color:#9aa8b8}.two b{font-size:22px;color:#EAF1F8}
+.it.or{border-color:#a8641a;background:#1c1204}.bd.or{background:#FF9F2E;color:#2a1600}
+.skip{display:none;margin:9px auto 0;background:none;border:1px solid #3a4a58;color:#cfd8e0;border-radius:999px;padding:7px 18px;font-size:13px;cursor:pointer;font-family:inherit}.app.spy-on .skip{display:block}
+.promo{margin:0 0 12px;text-align:left}.ph1{color:#EAF1F8;font-size:15px;font-weight:700;line-height:1.5;margin:0 0 10px}
+.stp2{display:grid;gap:8px}.stp2>div{display:flex;gap:10px;align-items:flex-start;background:#0b1c36;border-radius:12px;padding:10px 12px}
+.stp2 i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:#FF9F2E;color:#2a1600;font-weight:800;display:grid;place-items:center;font-size:13px}
+.stp2 b{display:block;font-size:14px;color:#EAF1F8}.stp2 span{font-size:12.5px;color:#A9BED6;line-height:1.5}
+@media (prefers-reduced-motion:reduce){.stp,.sweep{animation:none}}
 </style><link rel="stylesheet" href="a/type.css"><link rel="stylesheet" href="a/r3d-logo2.css?v=2312"></head><body><a href="index.html" style="position:fixed;left:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 14px;font-size:13px;text-decoration:none">‹ 홈으로</a><div class="ph">
 <div style="padding:11px 14px;border-bottom:1px solid #1E3F6E;color:#A9BED6;font-size:12px;display:flex;justify-content:space-between"><a id="hback" href="index.html" style="color:inherit;text-decoration:none;cursor:pointer">← 탐지 체험</a><span style="border:1px solid #1E3F6E;color:#86C9F4;padding:1px 8px;font-size:11px">시연</span></div>
 <div style="padding:18px 16px 12px;text-align:center">
@@ -79,10 +119,9 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 <div class="locs"><button class="loc" data-k="0">숙박업소 객실</button><button class="loc" data-k="1">차량</button><button class="loc" data-k="2">회의실</button></div>
 
 <div class="app" id="app">
-<div class="wm"><span class="w2">체험용 DEMO</span><span>체험용 DEMO</span><span class="w3">체험용 DEMO</span></div>
-<div class="demo-bar"><div>⚠ 체험용 시연 화면 · 실제 검사가 아닙니다</div></div>
 <div class="top"><div class="logo"><svg width="16" height="20" viewBox="0 0 120 160"><path d="M60 8 C72 16 88 18 100 10 L114 26 C108 56 112 84 116 98 C112 128 90 146 60 158 C30 146 8 128 4 98 C8 84 12 56 6 26 L20 10 C32 18 48 16 60 8 Z" fill="none" stroke="#1D78C9" stroke-width="12"/><circle cx="60" cy="68" r="10" fill="#86C9F4"/></svg><b>ALLFIND</b></div>
-<div class="ttl"><b>USALLFIND</b><span>RF DETECTOR<em class="demotag" style="font-style:normal">DEMO</em></span></div><div class="pill" id="pill">○ IDLE</div></div>
+<div class="ttl"><b>USALLFIND</b><span>RF DETECTOR</span></div><div class="pill" id="pill">○ IDLE</div></div>
+<div class="nrm"><div class="sb2"><span><i></i>GPS</span><span>BAT 100%</span><span><i class="stb"></i>STBY</span><span class="tmc">22:30:00</span></div>
 <div class="radar">
 <div class="rg" style="width:56px;height:56px"></div><div class="rg" style="width:140px;height:140px"></div><div class="rg" style="width:300px;height:230px;border-style:dashed;border-color:#0F6E56"></div>
 <div class="ax" style="left:0;right:0;top:50%;height:1px"></div><div class="ax" style="top:0;bottom:0;left:50%;width:1px"></div>
@@ -92,14 +131,17 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 <div class="num" style="left:14px;top:10px"><i id="na" style="color:#E5484D">0</i><em>경보</em></div>
 <div class="num" style="left:14px;top:58px"><i id="ns" style="color:#FFC21A">0</i><em>의심</em></div>
 <div class="num" style="right:14px;top:10px"><i id="no" style="color:#4FA3FF">0</i><em>안정</em></div>
-<div class="time" id="tm">스캔 00:00 · 남은 시간 00:10</div></div>
+<button class="spyb" id="spyb" type="button">스파이앱</button><div class="time" id="tm">스캔 00:00 · 남은 시간 00:10</div></div>
 <div class="msg" id="msg"><b id="mt">스캔 중 (Scanning · 스캐닝) · 지금까지 경보 0 · 의심 0</b><span id="ms">신호를 분류하고 있습니다</span></div>
-<div class="exam"><div><b>시험장 모드</b><span>켜면 미등록 휴대폰·워치·이어폰·안경을 의심으로 표시</span></div><div class="tg"></div></div>
 <button class="start" id="go">스캔 시작<small>START SCAN</small></button>
 <div class="btns"><div>장소 저장<small>SAVE</small></div><div>불러오기<small>LOAD</small></div><div>결과저장<small>EXPORT</small></div><div class="rs">초기화<small>RESET</small></div></div>
 <div class="chips"><button class="chip on" data-f="chk">Check <span id="c0">0</span></button><button class="chip" data-f="BT">Bluetooth <span id="c1">0</span></button><button class="chip" data-f="WiFi">WiFi <span id="c2">0</span></button><button class="chip" data-f="LAN">LAN <span id="c3">0</span></button></div>
 <p class="hint" id="hint">요주의 (Check · 체크, 살펴볼 것) · 의심 이상만 표시</p>
 <div class="list" id="list"><p class="none">의심 항목 없음 (None · 넌) · 모두 안정입니다</p></div>
+</div><div class="sp" id="sp"><div class="win" id="win"><div class="fade f1"></div><div class="fade f2"></div><div class="stamp"><div class="stp" id="stp">확인 필요 3건</div><div class="stn">스파이앱이라는 뜻이 아닙니다.<br>점검자가 확인할 앱입니다.</div></div></div>
+<div class="cnt"><span id="cn"><b>0</b> / 189개 확인</span><span class="nz" id="nz">확인 필요 0</span></div><div class="pb"><i id="pbi"></i></div>
+<div class="two" id="two"><div><small>확인한 앱</small><b>189</b></div><div><small>이상 없음</small><b id="two2">186</b></div></div>
+<div class="list" id="sl"></div><button class="skip" id="skip" type="button">건너뛰기</button></div>
 <p class="hint" style="margin-top:10px;color:#86C9F4">※ 앱은 신호 세기로 대략의 거리만 알려 줍니다. 정확한 숨은 위치는 탐지 요원이 전문 장비로 찾아냅니다.</p>
 </div>
 
@@ -107,6 +149,8 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 <p style="color:#EAF1F8;font-size:16px;margin:0 0 4px" id="endt"></p>
 <p id="endalert" style="display:none;color:#FFB4B4;font-size:16px;font-weight:700;margin:0 0 8px">실제라면 바로 점검이 필요한 상황입니다</p>
 <p class="muted" style="font-size:14px;margin:0 0 12px">의심 신호는 전문 장비로 정확한 위치를 찾아야 합니다</p>
+<div class="promo"><p class="ph1">앱으로 먼저 확인하고, 의심되면 회사에서 폰을 직접 연결해 정밀 점검합니다.</p>
+<div class="stp2"><div><i>1</i><span><b>앱 검사 · 손님이 먼저 보는 1차 확인</b>확인이 필요한 앱을 표시해 드립니다. 최종 판단은 점검자가 합니다.</span></div><div><i>2</i><span><b>회사 방문 · 정밀 점검</b>폰을 연결해 전문 점검자가 직접 확인합니다.</span></div></div></div>
 <a id="again" href="experience.html" style="display:block;text-decoration:none;text-align:center;background:#86C9F4;color:#0D1E38;font-weight:800;padding:14px;font-size:17px;border-radius:12px">다른 장소 체험하기</a>
 <a id="kcta" href="https://pf.kakao.com/_MvVxmX/chat" target="_blank" rel="noopener" style="display:block;text-decoration:none;text-align:center;margin-top:10px;border:1px solid #2A5A8E;color:#9AD1FF;font-weight:600;padding:8px;font-size:15px;border-radius:10px">카톡으로 점검 상담</a></div>
 <p class="muted" style="font-size:11px;text-align:center;line-height:1.7;margin:16px 16px 0">시연 화면입니다 · 실제 주변 기기를 검사하지 않습니다<br>실제 점검은 오스코 그린 등 전문 장비로 현장에서 진행합니다</p>
@@ -150,6 +194,36 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
  $('app').className='app'+(al?' alert':'');$('endt').textContent='[예시 결과] '+P[k].name+' · 경보 '+al+'건 · 의심 '+su+'건';$('endalert').style.display=al?'block':'none';$('end').style.display='block';}
 </script>
 
+
+<script>
+(function(){
+const $=i=>document.getElementById(i);
+const TOTAL=189,SCROLL=5500,PAUSE=1000;
+const POOL=['맑은날 날씨','모아 가계부','걷기메이트','오늘의 메모','별빛 갤러리','꼼꼼 계산기','하루 달력','알람 시계 플러스','음악 상자','사진 정리함','책갈피 독서','길벗 지도','영수증 모음','바른 자세 알림','생활 번역기','나만의 일기','쿠폰 지갑','택배 확인','운동 기록장','공부 타이머','레시피 노트','차계부','할 일 체크','손전등 라이트','QR 읽기','단어 암기장','헬스 다이어리','걸음 수 세기','가족 앨범','시간표'];
+const HITS=[{i:47,n:'시스템 동기화 서비스',p:'com.sample.syncsvc'},{i:102,n:'화면 도우미',p:'com.sample.screenhelp'},{i:151,n:'알림 정리 매니저',p:'com.sample.notimgr'}];
+function nameAt(i){const h=HITS.find(x=>x.i===i);if(h)return[h.n,h.p];return[POOL[(i*7+3)%POOL.length],'com.sample.app'+(100+(i*13)%900)]}
+const T_FIN=SCROLL+PAUSE*HITS.length;
+function state(t){let ex=0,idx,pause=null;for(let k=0;k<HITS.length;k++){const ps=HITS[k].i/TOTAL*SCROLL+k*PAUSE;if(t>=ps&&t<ps+PAUSE){pause=k;idx=HITS[k].i;break}if(t>=ps+PAUSE)ex=(k+1)*PAUSE}if(pause===null)idx=Math.min(TOTAL,Math.floor((t-ex)/SCROLL*TOTAL));return{idx,pause,fin:t>=T_FIN}}
+function render(t){const s=state(t),w=$('win'),app=$('app');app.classList.add('spy-on');w.querySelectorAll('.ln').forEach(e=>e.remove());
+ if(!s.fin){for(let r=-3;r<=3;r++){const i=s.idx+r;if(i<0||i>=TOTAL)continue;const[n,p]=nameAt(i),d=document.createElement('div');d.className='ln'+(r===0?' c':'');d.style.top=(98+r*32-(r===0&&s.pause!==null?4:0))+'px';d.innerHTML=n+'<small>'+p+'</small>';w.insertBefore(d,w.querySelector('.fade'))}}
+ w.classList.toggle('hit',s.pause!==null);w.classList.toggle('fin',s.fin);
+ const found=HITS.filter(h=>s.fin||h.i<=s.idx);$('nz').textContent='확인 필요 '+found.length;$('cn').innerHTML='<b>'+(s.fin?TOTAL:s.idx+1)+'</b> / '+TOTAL+'개 확인';$('pbi').style.width=((s.fin?TOTAL:s.idx+1)/TOTAL*100)+'%';
+ $('pill').textContent=s.fin?'○ DONE':'● LIVE';$('two2').textContent=TOTAL-HITS.length;$('two').classList.toggle('on',s.fin&&t>=T_FIN+700);
+ $('sl').innerHTML=found.map(h=>'<div class="it or"><span class="bd or">확인 필요</span><div class="nm"><b>'+h.n+'</b><span>'+h.p+'</span></div></div>').reverse().join('');return s}
+let raf=null,t0=0,lp=-1,done=false;
+function fin(){if(done)return;done=true;window.__spyDone=true}
+function play(){cancelAnimationFrame(raf);done=false;if(window.__expHalt)window.__expHalt();
+ const red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;if(red){render(T_FIN+1200);fin();return}
+ t0=performance.now();lp=-1;(function f(now){const t=now-t0,s=render(t);if(s.pause!==null&&s.pause!==lp){lp=s.pause;const a=$('app');a.classList.remove('flash');void a.offsetWidth;a.classList.add('flash')}if(t<T_FIN+1200)raf=requestAnimationFrame(f);else fin()})(t0)}
+function back(){cancelAnimationFrame(raf);$('app').classList.remove('spy-on')}
+$('spyb').onclick=play;
+$('skip').onclick=()=>{cancelAnimationFrame(raf);render(T_FIN+1200);fin()};
+window.__spyPlay=play;
+['go'].forEach(id=>$(id).addEventListener('click',()=>{if($('app').classList.contains('spy-on'))back()},true));
+document.querySelectorAll('.loc').forEach(b=>b.addEventListener('click',back));
+setInterval(()=>{const t=$('tm');if(t){const m=t.textContent.match(/(\d\d:\d\d)/);}},1e9);
+})();
+</script>
 <div id="coach"><b id="cst"></b><span id="ctx"></span><button id="cskip">건너뛰기</button></div>
 <div id="det" onclick="this.style.display='none'"><div class="dbox"><p class="dh" id="dh"></p><p id="dd"></p><p class="dn">실제 점검에서는 탐지 요원이 전문 장비로 정확한 위치를 찾아냅니다.</p><button>닫기</button></div></div>
 <style>
@@ -193,7 +267,8 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
   {t:"'경보' 항목을 눌러 추적기 의심 신호를 확인하세요",el:()=>document.querySelector('.it.al')||document.querySelector('.it'),wait:'det'},
   {t:"마지막으로 '회의실'을 눌러 보세요",el:()=>locs[2],wait:'loc2'},
   {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
-  {t:"회의실 결과를 확인하세요. 다시 해 보려면 '다른 장소 체험하기'를 누르세요",el:()=>$('again'),wait:'end'}];
+  {t:"'스파이앱' 버튼을 눌러 폰에 숨은 앱을 확인하는 모습을 보세요",el:()=>$('spyb'),wait:'spy'},
+  {t:"결과를 확인하세요. 다시 해 보려면 '다른 장소 체험하기'를 누르세요",el:()=>$('again'),wait:'end'}];
  function show(){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';if(!on||step>=S.length){$('coach').style.display='none';return}
   const s=S[step];$('cst').textContent=step+1;$('cskip').textContent=step===S.length-1?'닫기':'건너뛰기';$('ctx').textContent=s.t;const e=s.el();if(e){e.classList.add('glow');e.scrollIntoView({block:'center',behavior:'smooth'});place(e)}}
  function place(e){let t=$('tap');if(!t){t=document.createElement('div');t.id='tap';t.innerHTML='<i></i><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-.5V4a1.5 1.5 0 013 0v6m0-1a1.5 1.5 0 013 0v2m0-.5a1.5 1.5 0 013 0V15c0 4-3 7-7 7h-1.5c-2.2 0-3.5-1-4.8-2.6L3.6 15.6a1.6 1.6 0 012.5-2L9 16V11" fill="#EAF1F8" stroke="#0D1E38" stroke-width="1.3" stroke-linejoin="round"/></svg>';document.body.appendChild(t);(function loop(){const g=document.querySelector('.glow');if(g&&t.style.display!=='none'){const r=g.getBoundingClientRect();t.style.left=(r.left+r.width/2-8)+'px';t.style.top=(r.top+r.height/2-4)+'px'}requestAnimationFrame(loop)})()}t.style.display='block';beep(180,.18,.03)}
@@ -206,9 +281,9 @@ function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 
    $('dh').textContent=it.querySelector('.nm b').textContent.replace('(예시)','').trim();
    $('dd').textContent=(EX[x]||'안정: 평소 쓰는 기기로 보입니다.')+' 신호 세기 기준 거리: '+it.querySelector('.nm span').textContent;
    $('det').style.display='flex';next('det');});
- $('kcta').addEventListener('click',()=>next('end'));$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();$('det').style.display='none';
-   if(step>=8){on=false;show();return}
-   if(step<3){locs[1].click()}else if(step<6){locs[2].click()}else{if(!locs[2].classList.contains('on'))locs[2].click();window.__expInstant();step=8;setTimeout(show,300)}};
+ $('kcta').addEventListener('click',()=>next('end'));$('spyb').addEventListener('click',()=>{if(on&&S[step]&&S[step].wait==='spy'){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';const w=setInterval(()=>{if(window.__spyDone){clearInterval(w);window.__spyDone=false;next('spy')}},300)}});$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();$('det').style.display='none';
+   if(step>=S.length-1){on=false;show();return}
+   if(step<3){locs[1].click()}else if(step<6){locs[2].click()}else{if(!locs[2].classList.contains('on'))locs[2].click();window.__expInstant();step=S.length-1;setTimeout(show,300)}};
  $('again').addEventListener('click',e=>{e.preventDefault();location.replace('experience.html')});
  show();
 })();
