@@ -111,7 +111,13 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 .stp2 i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:#FF9F2E;color:#2a1600;font-weight:800;display:grid;place-items:center;font-size:13px}
 .stp2 b{display:block;font-size:14px;color:#EAF1F8}.stp2 span{font-size:12.5px;color:#A9BED6;line-height:1.5}
 @media (prefers-reduced-motion:reduce){.stp,.sweep{animation:none}}
-</style><link rel="stylesheet" href="a/type.css"><link rel="stylesheet" href="a/r3d-logo2.css?v=2312"></head><body><a href="index.html" style="position:fixed;left:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 14px;font-size:13px;text-decoration:none">‹ 홈으로</a><div class="ph">
+</style><link rel="stylesheet" href="a/type.css"><link rel="stylesheet" href="a/r3d-logo2.css?v=2312"><style>
+.spyb{right:8px!important;bottom:26px!important;padding:6px 12px 6px 10px!important;border:2px solid #FF9F2E!important;border-radius:999px!important;background:#2a1600!important;color:#FFC27A!important;font-size:14px!important;font-weight:800!important;animation:spyp 1.4s ease-in-out infinite}
+.spyb:before{border-color:#FF9F2E!important}
+.spyb:after{content:"▶ 눌러 보세요";position:absolute;right:0;top:-24px;white-space:nowrap;font-size:11px;font-weight:800;color:#2a1600;background:#FF9F2E;border-radius:6px;padding:2px 7px}
+@keyframes spyp{50%{box-shadow:0 0 0 7px rgba(255,159,46,.0),0 0 18px rgba(255,159,46,.8)}0%,100%{box-shadow:0 0 0 0 rgba(255,159,46,.6)}}
+.app.spy-on .spyb{display:none}.spyb.glow:after{display:none}.spyb.glow{animation:none}
+</style></head><body><a href="index.html" style="position:fixed;left:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 14px;font-size:13px;text-decoration:none">‹ 홈으로</a><div class="ph">
 <div style="padding:11px 14px;border-bottom:1px solid #1E3F6E;color:#A9BED6;font-size:12px;display:flex;justify-content:space-between"><a id="hback" href="index.html" style="color:inherit;text-decoration:none;cursor:pointer">← 탐지 체험</a><span style="border:1px solid #1E3F6E;color:#86C9F4;padding:1px 8px;font-size:11px">시연</span></div>
 <div style="padding:18px 16px 12px;text-align:center">
 <p class="serif" style="color:#EAF1F8;font-size:20px;margin:0 0 6px">실제 점검 앱으로 체험해 보세요</p>
@@ -131,7 +137,7 @@ body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo"
 <div class="num" style="left:14px;top:10px"><i id="na" style="color:#E5484D">0</i><em>경보</em></div>
 <div class="num" style="left:14px;top:58px"><i id="ns" style="color:#FFC21A">0</i><em>의심</em></div>
 <div class="num" style="right:14px;top:10px"><i id="no" style="color:#4FA3FF">0</i><em>안정</em></div>
-<button class="spyb" id="spyb" type="button">스파이앱</button><div class="time" id="tm">스캔 00:00 · 남은 시간 00:10</div></div>
+<button class="spyb" id="spyb" type="button">스파이앱 검사</button><div class="time" id="tm">스캔 00:00 · 남은 시간 00:10</div></div>
 <div class="msg" id="msg"><b id="mt">스캔 중 (Scanning · 스캐닝) · 지금까지 경보 0 · 의심 0</b><span id="ms">신호를 분류하고 있습니다</span></div>
 <button class="start" id="go">스캔 시작<small>START SCAN</small></button>
 <div class="btns"><div>장소 저장<small>SAVE</small></div><div>불러오기<small>LOAD</small></div><div>결과저장<small>EXPORT</small></div><div class="rs">초기화<small>RESET</small></div></div>
