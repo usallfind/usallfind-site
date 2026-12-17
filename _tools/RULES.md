@@ -49,3 +49,6 @@
 1. 글을 JSON 으로 만든다(항목: kind, cat, ttl, sum, cap, what[], pro[], ck[], lawt, law, src, tag, event_key, urls[], svg).
 2. `python3 _tools/add_post.py 글.json`
 3. git commit, push (자동으로 1~2분 뒤 홈페이지 반영).
+
+## 검색어 (12/18 추가)
+- 탐지 이야기 제목·본문에 몰카 탐지, 위치추적기 탐지, 도청 탐지 단어를 자연스럽게 포함한다. 해시태그 기준은 `_tools/해시태그.md` 참고.
