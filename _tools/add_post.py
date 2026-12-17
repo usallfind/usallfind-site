@@ -61,6 +61,7 @@ law = ''
 if d.get('law'):
     law = f'<p class="h3"><i>04</i>법으로는</p><div class="law"><b>{d.get("lawt","관련 법")}</b><p class="p" style="margin:0">{d["law"]}</p></div>'
 note = '위 글은 보도 내용을 바탕으로 유에스올파인드가 새로 정리하고 해설을 더한 것입니다. 유에스올파인드는 보도된 사건에 관여하지 않았으며, 해설은 일반적인 탐지 원리에 따른 설명입니다. 기사 사진은 사용하지 않았습니다.' if d['urls'] else ''
+if d.get('note'): note = d['note']   # 12/18 보도 기사가 아닌 글은 안내문을 직접 지정
 inner = f'''<article class="art"><div class="cat"><span>{E(d['cat'])}</span><span class="r">{label}</span></div><h1 class="ttl">{E(d['ttl'])}</h1><p class="meta">유에스올파인드 탐지팀 · 조회 <span data-cnt>0</span></p><p class="sum">{d['sum']}</p>
 <div class="fig fig2"><img src="a/{k}.svg" alt="{E(d['cap'])}"><p>{E(d['cap'])}</p></div>
 <p class="h3"><i>01</i>{h1}</p>{P(d['what'])}
