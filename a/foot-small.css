@@ -9,3 +9,9 @@ html body footer.ft .wrap>p,html body footer.pcf .pw>p{font-size:10px!important}
 html body footer.ft .wrap>div>p:first-of-type,html body footer.pcf .pw>div>p:first-of-type{display:none!important}
 html body footer.ft p span,html body footer.pcf p span{font-size:10.5px!important;color:#5f6b7d!important}
 }
+@media(min-width:900px){
+html body footer.ft .wrap,html body footer.pcf .pw{display:flex!important;flex-wrap:wrap!important;gap:1px 12px!important;align-items:baseline!important;justify-content:flex-start!important}
+html body footer.ft .wrap>div,html body footer.pcf .pw>div{display:contents!important}
+html body footer.ft,html body footer.pcf{padding:4px 0!important}
+html body footer.ft .wrap>p,html body footer.pcf .pw>p{order:99}
+}
