@@ -19,7 +19,7 @@
    로고 그림 원본 그대로, 계속 깜빡이지 않음, 폭 900px 미만(폰)·움직임 줄이기 설정이면 꺼짐 */
 (function(){
   if(window.__hfx)return;window.__hfx=1;
-  var P='html body header.hfx',Q='@media(min-width:900px){';
+  var P='html body header.hfx',Q='@media(min-width:900px){',P2='html body header.hfx.hfx',Q2='}@media(min-width:900px){';
   var css=Q+
   P+' .hfx-shd{position:relative;display:inline-block;line-height:0;flex:none}'+
   P+' .hfx-shd i,'+P+' .hfx-shd s{position:absolute;left:49.5%;top:39.5%;border-radius:50%;pointer-events:none;opacity:0}'+
@@ -40,6 +40,18 @@
   P+'.hfx-thin nav a{padding-top:4px!important;padding-bottom:4px!important}'+
   P+'.hfx-thin .tel,'+P+'.hfx-thin .ptel{padding-top:3px!important;padding-bottom:3px!important}'+
   P+'.hfx-thin .hkt{padding-top:7px!important;padding-bottom:7px!important}'+
+  /* 12/18 사장님 OK 안3: 칸 66px, 한글 진하게·영어 연하게 (내리면 기존대로 58px) */
+  Q2+P2+':not(.hfx-thin) .wrap,'+P2+':not(.hfx-thin) .pw{height:66px!important}'+
+  P2+':not(.hfx-thin) nav a{padding-top:5px!important;padding-bottom:5px!important}'+
+  P2+':not(.hfx-thin) .tel,'+P2+':not(.hfx-thin) .ptel{padding-top:4px!important;padding-bottom:4px!important}'+
+  P2+':not(.hfx-thin) .hkt{padding-top:8px!important;padding-bottom:8px!important}'+
+  P2+' nav a:not(.on) .nk{color:#EAF1F8!important;font-weight:700!important}'+
+  P2+' nav .ne{opacity:.5;font-weight:500!important;font-size:8.5px!important;letter-spacing:1.4px!important;margin-top:3px!important}'+
+  P2+' nav a.on .ne,'+P2+' nav a:hover .ne{opacity:.9}'+
+  '}@media(min-width:1300px){'+P2+':not(.hfx-thin) .lgo img{height:38px!important}'+
+  P2+':not(.hfx-thin) .lgo b{font-size:22px!important}'+
+  P2+':not(.hfx-thin) .lgo small{font-size:10px!important}'+
+  P2+' nav .nk{font-size:14px!important}'+
   '}@keyframes hfxping{0%{transform:scale(.45);opacity:.95}100%{transform:scale(3.1);opacity:0}}'+
   '@keyframes hfxcore{0%{opacity:0}25%{opacity:1}100%{opacity:0}}'+
   '@keyframes hfxglow{0%,100%{text-shadow:none}35%{text-shadow:0 0 14px rgba(255,176,32,.75)}}'+
