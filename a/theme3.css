@@ -534,3 +534,5 @@ html body .navbtn{display:none}
    원인 2) 인사말·실적·이야기·질문 페이지(.pch)만 좌우 여백 64px·폭 제한 없음 → 첫 화면(.hd)과 똑같이 */
 @media(min-width:900px){html{scrollbar-gutter:stable}}
 @media(min-width:1300px){html body header.hd .wrap,html body header.pch .pw{max-width:1600px!important;margin-left:auto!important;margin-right:auto!important;padding-left:clamp(24px,4vw,72px)!important;padding-right:clamp(24px,4vw,72px)!important;box-sizing:border-box!important;gap:24px!important}}
+/* 12/18: 전화 칸 아이콘이 페이지마다 크기·간격이 달라 메뉴가 몇 px씩 밀림 → 모든 PC 페이지 같게 */
+@media(min-width:900px){html body header.hd a.tel svg,html body header.pch a.ptel svg{width:17px!important;height:17px!important;flex:none!important}html body header.hd a.tel,html body header.pch a.ptel{gap:8px!important;display:flex!important;align-items:center!important}}
