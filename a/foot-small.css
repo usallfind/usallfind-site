@@ -1,0 +1,11 @@
+@media(min-width:900px){
+html body footer.ft,html body footer.pcf{padding:6px 0!important;margin-top:0!important}
+html body footer.ft .wrap>div,html body footer.pcf .pw>div{display:flex!important;flex-wrap:wrap;gap:0 12px!important;align-items:baseline}
+html body footer.ft p,html body footer.pcf p{font-size:10.5px!important;color:#5f6b7d!important;line-height:1.45!important;margin:0!important}
+html body footer.ft b,html body footer.pcf b{font-size:11.5px!important;margin:0!important;color:#9fb0c6!important;display:inline!important}
+html body footer.ft a,html body footer.pcf a{color:#6f9fc8!important;font-weight:500!important}
+html body footer.ft svg,html body footer.pcf svg{width:11px!important;height:11px!important;margin-right:4px!important;stroke:#5f86ab!important}
+html body footer.ft .wrap>p,html body footer.pcf .pw>p{font-size:10px!important}
+html body footer.ft .wrap>div>p:first-of-type,html body footer.pcf .pw>div>p:first-of-type{display:none!important}
+html body footer.ft p span,html body footer.pcf p span{font-size:10.5px!important;color:#5f6b7d!important}
+}
