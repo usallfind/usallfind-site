@@ -54,6 +54,8 @@
   P2+'.hfx-thin .tel,'+P2+'.hfx-thin .ptel{padding-top:0!important;padding-bottom:0!important}'+
   P2+'.hfx-thin .hkt{padding-top:4px!important;padding-bottom:4px!important}'+
   P2+'.hfx-thin .yt,'+P2+'.hfx-thin .pyt{padding-top:3px!important;padding-bottom:3px!important}'+
+  P2+' .navbtn{padding-top:5px!important;padding-bottom:5px!important}'+
+  P2+'.hfx-thin .navbtn{padding-top:3px!important;padding-bottom:3px!important}'+
   P2+' nav a:not(.on) .nk{color:#EAF1F8!important;font-weight:700!important}'+
   P2+' nav .ne{opacity:.5;font-weight:500!important;font-size:8px!important;letter-spacing:1.3px!important;margin-top:2px!important}'+
   P2+' nav a.on .ne,'+P2+' nav a:hover .ne{opacity:.9}'+
