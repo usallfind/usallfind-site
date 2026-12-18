@@ -18,3 +18,22 @@ html body footer.ft .wrap>p,html body footer.pcf .pw>p{order:99}
 @media(min-width:900px){
 html body footer.ft p.fen,html body footer.pcf p.fen{order:100;flex-basis:100%;font-size:10px!important;color:#3e4858!important;letter-spacing:.2px}
 }
+@media(min-width:900px){
+html body footer.ft .wrap{max-width:1400px!important}
+html body footer.ft p.fen{order:1!important;flex-basis:auto!important}
+html body footer.ft .wrap>div>p:nth-of-type(n+6){order:5}
+html body footer.ft .wrap>p{order:99}
+}
+@media(min-width:900px){
+html body footer.pcf .pw{max-width:1400px!important}
+html body footer.pcf p.fen{order:1!important;flex-basis:auto!important}
+html body footer.pcf .pw>div>p:nth-of-type(n+6){order:5}
+html body footer.pcf .pw>p{order:99}
+}
+@media(min-width:900px){
+html body footer.pcf .pw>div>p,html body footer.ft .wrap>div>p{font-size:10.5px!important;line-height:1.45!important;color:#5f6b7d!important;letter-spacing:normal!important}
+html body footer.pcf .pw>div>p *:not(svg),html body footer.ft .wrap>div>p *:not(svg){font-size:inherit!important}
+html body footer.pcf .pw>div>p.fen,html body footer.ft .wrap>div>p.fen{font-size:10px!important;color:#3e4858!important}
+html body footer.pcf .pw>div>p a,html body footer.ft .wrap>div>p a{color:#6f9fc8!important}
+}
+@media(min-width:900px){html body footer.pcf .pw>p,html body footer.ft .wrap>p{color:#5f6b7d!important;font-weight:400!important;font-size:10px!important}}
