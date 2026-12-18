@@ -528,3 +528,9 @@ html body .navbtn{display:none}
 /* 12/15 좁은 PC 창: 전화번호 글자 줄여 카톡 버튼이 잘리지 않게 (하위 페이지 포함) */
 @media (min-width:1024px) and (max-width:1299px){html body .hd a.tel span,html body .pch a.ptel span{font-size:16px!important}}
 @media (min-width:1024px) and (max-width:1199px){html body .hd a.tel span,html body .pch a.ptel span{font-size:14.5px!important}html body .pch .pw{padding-left:14px!important;padding-right:14px!important}}
+
+/* 12/18 사장님: 메뉴 옮길 때마다 맨 위 간판 줄 자리가 바뀜 → 모든 PC 페이지 같은 자리로 (폰 영향 없음)
+   원인 1) 첫 화면은 스크롤 막대가 없고 다른 페이지는 있어서 15px 밀림 → 스크롤 막대 자리 항상 비워 둠
+   원인 2) 인사말·실적·이야기·질문 페이지(.pch)만 좌우 여백 64px·폭 제한 없음 → 첫 화면(.hd)과 똑같이 */
+@media(min-width:900px){html{scrollbar-gutter:stable}}
+@media(min-width:1300px){html body header.hd .wrap,html body header.pch .pw{max-width:1600px!important;margin-left:auto!important;margin-right:auto!important;padding-left:clamp(24px,4vw,72px)!important;padding-right:clamp(24px,4vw,72px)!important;box-sizing:border-box!important;gap:24px!important}}
