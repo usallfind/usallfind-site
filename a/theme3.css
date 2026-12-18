@@ -539,3 +539,5 @@ html body .navbtn{display:none}
 /* 12/18: 카톡 버튼 앞 간격이 첫 화면 8px·인사말 등 0px이라 메뉴가 8px 밀림 → 같게. 1024~1199 여백도 같게 */
 @media(min-width:1200px){html body header.pch .hkt{margin-left:8px!important}}
 @media(min-width:1024px) and (max-width:1199px){html body header.pch .pw{padding-left:16px!important;padding-right:16px!important}}
+/* 12/18: 지금 보는 메뉴 글자만 굵기가 페이지마다 달라 2~3px 밀림 → 다른 메뉴와 같은 굵기 (색·밑줄로 표시) */
+@media(min-width:900px){html body header.hd nav a.on .nk,html body header.pch nav a.on .nk,html body header.hd .nav a.on .nk{font-weight:700!important}}
