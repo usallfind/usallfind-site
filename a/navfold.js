@@ -40,18 +40,31 @@
   P+'.hfx-thin nav a{padding-top:4px!important;padding-bottom:4px!important}'+
   P+'.hfx-thin .tel,'+P+'.hfx-thin .ptel{padding-top:3px!important;padding-bottom:3px!important}'+
   P+'.hfx-thin .hkt{padding-top:7px!important;padding-bottom:7px!important}'+
-  /* 12/18 사장님 OK 안3: 칸 66px, 한글 진하게·영어 연하게 (내리면 기존대로 58px) */
-  Q2+P2+':not(.hfx-thin) .wrap,'+P2+':not(.hfx-thin) .pw{height:66px!important}'+
-  P2+':not(.hfx-thin) nav a{padding-top:5px!important;padding-bottom:5px!important}'+
-  P2+':not(.hfx-thin) .tel,'+P2+':not(.hfx-thin) .ptel{padding-top:4px!important;padding-bottom:4px!important}'+
-  P2+':not(.hfx-thin) .hkt{padding-top:8px!important;padding-bottom:8px!important}'+
+  /* 12/18 사장님: 안3에서 원래(76px)보다 약 30% 줄임 → 칸 54px, 내리면 46px. 한글 진하게·영어 연하게 */
+  Q2+P2+':not(.hfx-thin) .wrap,'+P2+':not(.hfx-thin) .pw{height:54px!important}'+
+  P2+':not(.hfx-thin) .lgo img{height:30px!important}'+
+  P2+' nav a{padding-top:3px!important;padding-bottom:3px!important}'+
+  P2+' .tel,'+P2+' .ptel{padding-top:2px!important;padding-bottom:2px!important}'+
+  P2+' .hkt{padding-top:6px!important;padding-bottom:6px!important}'+
+  P2+' .yt,'+P2+' .pyt{padding-top:5px!important;padding-bottom:5px!important}'+
+  P2+'.hfx-thin .wrap,'+P2+'.hfx-thin .pw{height:46px!important}'+
+  P2+'.hfx-thin .lgo img{height:26px!important}'+
+  P2+'.hfx-thin .lgo b{font-size:16px!important}'+
+  P2+'.hfx-thin nav a{padding-top:1px!important;padding-bottom:1px!important}'+
+  P2+'.hfx-thin .tel,'+P2+'.hfx-thin .ptel{padding-top:0!important;padding-bottom:0!important}'+
+  P2+'.hfx-thin .hkt{padding-top:4px!important;padding-bottom:4px!important}'+
+  P2+'.hfx-thin .yt,'+P2+'.hfx-thin .pyt{padding-top:3px!important;padding-bottom:3px!important}'+
   P2+' nav a:not(.on) .nk{color:#EAF1F8!important;font-weight:700!important}'+
-  P2+' nav .ne{opacity:.5;font-weight:500!important;font-size:8.5px!important;letter-spacing:1.4px!important;margin-top:3px!important}'+
+  P2+' nav .ne{opacity:.5;font-weight:500!important;font-size:8px!important;letter-spacing:1.3px!important;margin-top:2px!important}'+
   P2+' nav a.on .ne,'+P2+' nav a:hover .ne{opacity:.9}'+
-  '}@media(min-width:1300px){'+P2+':not(.hfx-thin) .lgo img{height:38px!important}'+
-  P2+':not(.hfx-thin) .lgo b{font-size:22px!important}'+
-  P2+':not(.hfx-thin) .lgo small{font-size:10px!important}'+
-  P2+' nav .nk{font-size:14px!important}'+
+  '}@media(min-width:1300px){'+P2+':not(.hfx-thin) .lgo img{height:32px!important}'+
+  P2+':not(.hfx-thin) .lgo b{font-size:19px!important}'+
+  P2+':not(.hfx-thin) .lgo small{font-size:8.5px!important}'+
+  P2+' nav .nk{font-size:13.5px!important}'+
+  P2+' a.tel span,'+P2+' a.ptel span{font-size:16px!important}'+
+  P2+' a.tel small,'+P2+' a.ptel small{font-size:9.5px!important}'+
+  P2+' a.tel svg{width:17px;height:17px}'+
+  P2+' .hkt{font-size:13.5px!important;padding-left:13px!important;padding-right:13px!important}'+
   '}@keyframes hfxping{0%{transform:scale(.45);opacity:.95}100%{transform:scale(3.1);opacity:0}}'+
   '@keyframes hfxcore{0%{opacity:0}25%{opacity:1}100%{opacity:0}}'+
   '@keyframes hfxglow{0%,100%{text-shadow:none}35%{text-shadow:0 0 14px rgba(255,176,32,.75)}}'+
