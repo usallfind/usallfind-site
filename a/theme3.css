@@ -562,3 +562,7 @@ html body:has(nav a.on[href="service.html"]),html body:has(nav a.on[href="works.
  url(s3/shield-wm.png) left -3% top 10%/auto 60vh no-repeat fixed,
  linear-gradient(180deg,#0C2242 0%,#0D1E38 38%,#071730 100%) fixed!important}
 }
+/* 12/19 오류: 메뉴 줄 새 글 빨간 점이 옆 "자주 묻는 질문" 글자를 덮음 → 해당 메뉴 글자 바로 위 가운데로 (PC) */
+@media(min-width:900px){html body header nav a>.ndot{right:auto!important;left:50%!important;top:-7px!important;transform:translateX(-50%) scale(.8)}}
+/* 12/19 오류: PC 첫 화면이 화면보다 짧으면 바닥글 아래 빈 남색 띠 → 바닥글이 남는 높이를 채움 */
+@media(min-width:900px){html body:has(section.hero){display:flex!important;flex-direction:column;min-height:100vh}html body:has(section.hero)>footer{flex:1 0 auto}}
