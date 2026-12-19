@@ -394,6 +394,8 @@ sp(hv,'zoom','1');sp(hv,'transform','scale('+z+')');sp(hv,'transform-origin','10
 sp(hv,'left','auto');sp(hv,'right',(hr.right-R)+'px');sp(hv,'top',(T-hr.top)+'px');sp(hv,'width',(W/z)+'px');
 sp(v1,'width',(W/z)+'px');
 var bb=btn.getBoundingClientRect().bottom,qt=qr.getBoundingClientRect().top,h=(bb-qt)/z;
+/* 12/19 사장님 OK 안 1: 큰 화면(1440 이상)은 앱 칸을 노트북 화면 크기로 고정(보이는 높이 135px 이하), 남는 자리는 비워 둠 */
+if(innerWidth>=1440){var hc=135/z;if(h>hc)h=hc}
 if(h>=60){sp(qr,'height',h+'px');sp(qr,'min-height','0');sp(qr,'padding-top','6px');sp(qr,'padding-bottom','6px');sp(qr,'overflow','hidden');
 var is=Math.max(44,Math.min(92,h-15));if(qi){sp(qi,'width',is+'px');sp(qi,'height',is+'px')}
 qr.classList.toggle('qrthin',h<100)}
