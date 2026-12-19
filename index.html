@@ -385,10 +385,9 @@ var z=parseFloat(getComputedStyle(hv).zoom)||1,hr=hero.getBoundingClientRect(),
 cr=cp.getBoundingClientRect().right+28+RING,R=kt.getBoundingClientRect().right-RING,T=reg.getBoundingClientRect().top+RING,
 qn=qr.offsetHeight*z,gap=(qr.offsetTop-(v1.offsetTop+v1.offsetHeight))*z,
 Wmax=(btn.getBoundingClientRect().bottom-T-gap-qn)*16/9,
-/* 왼쪽 끝은 메뉴 글자 왼쪽 선 중 하나에 맞춤: 높이가 맞는 가장 넓은 칸(넓은 화면), 안 되면 "자주 묻는 질문" */
-xs=[].map.call(document.querySelectorAll('header nav a .nk'),function(e){return e.getBoundingClientRect().left+RING}).filter(function(x){return x>=cr}).sort(function(a,b){return a-b}),
-L=faq.getBoundingClientRect().left+RING;
-for(var i=0;i<xs.length;i++){if(R-xs[i]<=Wmax){L=xs[i];break}}
+/* 12/19 사장님: 왼쪽 끝=아래 "통신비밀보호법" 칸 왼쪽, 오른쪽 끝=ADMIN ONLY 칸 끝 (폭이 바뀌어도 같이 따라감) */
+p1=q('.secret .sc2 i'),ad=q('.secret .sc2 .adm'),L=p1?p1.getBoundingClientRect().left+RING:faq.getBoundingClientRect().left+RING;
+if(ad)R=ad.getBoundingClientRect().right-RING;
 if(L<cr)L=cr;var W=R-L;if(W<200)return;
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
 sp(hv,'zoom','1');sp(hv,'transform','scale('+z+')');sp(hv,'transform-origin','100% 0');sp(hv,'margin','0');
@@ -398,6 +397,7 @@ var bb=btn.getBoundingClientRect().bottom,qt=qr.getBoundingClientRect().top,h=(b
 if(h>=60){sp(qr,'height',h+'px');sp(qr,'min-height','0');sp(qr,'padding-top','6px');sp(qr,'padding-bottom','6px');sp(qr,'overflow','hidden');
 var is=Math.max(44,Math.min(92,h-15));if(qi){sp(qi,'width',is+'px');sp(qi,'height',is+'px')}
 qr.classList.toggle('qrthin',h<100)}
+var v=v1.getBoundingClientRect(),qb=qr.getBoundingClientRect();hv.setAttribute('role','note');hv.setAttribute('aria-label','chk w'+innerWidth+' L'+(v.left-RING-(p1?p1.getBoundingClientRect().left:0)).toFixed(1)+' R'+(v.right+RING-(ad?ad.getBoundingClientRect().right:0)).toFixed(1)+' T'+(v.top-RING-reg.getBoundingClientRect().top).toFixed(1)+' B'+(qb.bottom-btn.getBoundingClientRect().bottom).toFixed(1)+' h'+h.toFixed(0));
 }finally{busy=0}}
 var t;function later(){clearTimeout(t);t=setTimeout(run,120)}
 if(document.readyState==='complete')later();else addEventListener('load',later);setTimeout(run,900);setTimeout(run,1800);setTimeout(run,3500);/* 예전 pcalign1613(600ms)보다 뒤에 맞춤 */
