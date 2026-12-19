@@ -385,7 +385,7 @@ L=faq.getBoundingClientRect().left+RING,cr=cp.getBoundingClientRect().right+28+R
 var W=R-L;if(W<200)return;if(W>1280)W=1280;
 v1.style.setProperty('width',(W/z)+'px','important');
 var cur=0;for(var k=0;k<3;k++){var d=(reg.getBoundingClientRect().top+RING)-v1.getBoundingClientRect().top;cur+=d/z;hv.style.setProperty('transform','translateY(calc(-50% + '+cur+'px))','important')}
-var bb=btn.getBoundingClientRect().bottom,qt=qr.getBoundingClientRect().top,h=(bb-qt)/z;
+var rr=reg.getBoundingClientRect(),vr=v1.getBoundingClientRect();hv.setAttribute('role','note');hv.setAttribute('aria-label','dbg z'+z+' reg'+rr.top.toFixed(1)+' v1t'+vr.top.toFixed(1)+' v1l'+vr.left.toFixed(1)+' cur'+cur.toFixed(1)+' faqL'+faq.getBoundingClientRect().left.toFixed(1)+' btnB'+btn.getBoundingClientRect().bottom.toFixed(1));var bb=btn.getBoundingClientRect().bottom,qt=qr.getBoundingClientRect().top,h=(bb-qt)/z;
 if(h>=60){qr.style.setProperty('height',h+'px','important');qr.style.setProperty('min-height','0','important');qr.style.setProperty('padding-top','6px','important');qr.style.setProperty('padding-bottom','6px','important');qr.style.setProperty('overflow','hidden','important');
 var is=Math.max(44,Math.min(92,h-15));if(qi){qi.style.setProperty('width',is+'px','important');qi.style.setProperty('height',is+'px','important')}
 qr.classList.toggle('qrthin',h<100)}
