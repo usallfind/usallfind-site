@@ -186,13 +186,13 @@ html,body{height:100%}body{overflow:hidden}
 .regw{display:none}
 @media(min-width:900px){
 html body .hero .regw{display:inline-flex;flex-direction:column;justify-content:center;gap:3px;vertical-align:top;box-sizing:border-box;margin-left:14px;padding-left:14px;border-left:1px solid #2A5A8E;text-decoration:none;font-size:11.5px;line-height:1.3;color:#A9BED6;white-space:nowrap}
-html body .hero .regw span{display:block;text-align:justify;text-align-last:justify}
+html body .hero .regw span{display:block}
 html body .hero .regw span:first-child{color:#F2B266;font-weight:700}
 html body .hero .regw:hover span:last-child{color:#86C9F4;text-decoration:underline}
 html body .hero .regw.under{display:flex;margin:-14px 0 22px 4px;padding-left:0;border-left:0;width:auto!important}
 html body .hero .regw.under span{text-align:left;text-align-last:auto}
 }</style>
-<script id="regw1219js">(function(){function fit(){var a=document.querySelector('.hero .regw'),h=document.querySelector('.hero .hcopy h1');if(!a||!h)return;a.classList.remove('under');a.style.width='';if(innerWidth<900)return;var r=document.createRange();r.selectNodeContents(h);var R=r.getBoundingClientRect().right,L=a.getBoundingClientRect().left,need=a.scrollWidth,w=Math.round(R-L);if(w<need){a.classList.add('under');return}a.style.width=w+'px'}addEventListener('load',function(){fit();setTimeout(fit,700)});var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(fit,150)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script></head><body>
+<script id="regw1219js">/* 아래 줄 글자 크기를 조절해 오른쪽 끝을 큰 제목 끝에 맞춤 */(function(){function fit(){var a=document.querySelector('.hero .regw'),h=document.querySelector('.hero .hcopy h1');if(!a||!h)return;a.classList.remove('under');a.style.fontSize='';if(innerWidth<900)return;var sp=a.querySelectorAll('span'),r=document.createRange();r.selectNodeContents(h);var R=r.getBoundingClientRect().right,L=sp[1].getBoundingClientRect().left,w2=sp[1].scrollWidth,avail=R-L;if(avail<w2*0.92){a.classList.add('under');return}var fs=Math.min(13.5,11.5*avail/w2);a.style.fontSize=fs.toFixed(2)+'px'}addEventListener('load',function(){fit();setTimeout(fit,700)});var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(fit,150)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)})();</script></head><body>
 
 <style>
 .top{background:var(--g);color:#EAF1F8;font-size:13px;text-align:center;padding:9px}
