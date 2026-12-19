@@ -382,9 +382,14 @@ reg=q('.hcopy .reg'),cp=q('.hcopy'),btn=q('.af-tg'),faq=q('header nav a[href="fa
 [hv,v1,qr,qi].forEach(function(e){if(e)e.removeAttribute('style')});
 if(innerWidth<1024||!hero||!hv||!v1||!qr||!reg||!btn||!faq||!kt||!faq.offsetWidth)return;
 var z=parseFloat(getComputedStyle(hv).zoom)||1,hr=hero.getBoundingClientRect(),
-L=faq.getBoundingClientRect().left+RING,cr=cp.getBoundingClientRect().right+28+RING;if(L<cr)L=cr;
-var R=kt.getBoundingClientRect().right-RING,W=R-L;if(W<200)return;
-var T=reg.getBoundingClientRect().top+RING;
+cr=cp.getBoundingClientRect().right+28+RING,R=kt.getBoundingClientRect().right-RING,T=reg.getBoundingClientRect().top+RING,
+qn=qr.offsetHeight*z,gap=(qr.offsetTop-(v1.offsetTop+v1.offsetHeight))*z,
+Wmax=(btn.getBoundingClientRect().bottom-T-gap-qn)*16/9,
+/* 왼쪽 끝은 메뉴 글자 왼쪽 선 중 하나에 맞춤: 높이가 맞는 가장 넓은 칸(넓은 화면), 안 되면 "자주 묻는 질문" */
+xs=[].map.call(document.querySelectorAll('header nav a .nk'),function(e){return e.getBoundingClientRect().left+RING}).filter(function(x){return x>=cr}).sort(function(a,b){return a-b}),
+L=faq.getBoundingClientRect().left+RING;
+for(var i=0;i<xs.length;i++){if(R-xs[i]<=Wmax){L=xs[i];break}}
+if(L<cr)L=cr;var W=R-L;if(W<200)return;
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
 sp(hv,'zoom','1');sp(hv,'transform','scale('+z+')');sp(hv,'transform-origin','100% 0');sp(hv,'margin','0');
 sp(hv,'left','auto');sp(hv,'right',(hr.right-R)+'px');sp(hv,'top',(T-hr.top)+'px');sp(hv,'width',(W/z)+'px');
