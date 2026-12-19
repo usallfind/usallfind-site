@@ -547,3 +547,18 @@ html body .navbtn{display:none}
 @media(min-width:900px){html body header.pch{font-size:15px!important;line-height:1.65!important;-webkit-font-smoothing:antialiased}}
 /* 12/19: 1024~1199 폭에서 인사말·자주 묻는 질문 등(.pch) 머리줄이 첫 화면(.hd)보다 오른쪽 칸 4px, 메뉴 폭 3px 넓게 나와 실측으로 맞춤 */
 @media(min-width:1024px) and (max-width:1199px){html body header.pch .pw{padding-right:20px!important}html body header.pch nav{gap:13.57px!important}}
+/* 12/19 사장님 OK: 하위 페이지 바탕 무늬 — 큰 방패 로고 한 번 + 조준경 원·십자선 곳곳 (PC만, 첫 화면 제외, 화면에 고정) */
+@media(min-width:900px){
+html body:not(:has(section.hero)){background:
+ url(s3/scope-wm.svg) right 9% top 14%/260px no-repeat fixed,
+ url(s3/scope-wm.svg) left -60px top 62%/340px no-repeat fixed,
+ url(s3/scope-wm.svg) right -40px bottom 6%/220px no-repeat fixed,
+ url(s3/shield-wm.png) right 2% top 6%/auto 72vh no-repeat fixed,
+ linear-gradient(180deg,#0C2242 0%,#0D1E38 38%,#071730 100%) fixed!important}
+html body:has(nav a.on[href="service.html"]),html body:has(nav a.on[href="works.html"]),html body:has(nav a.on[href="news.html"]){background:
+ url(s3/scope-wm.svg) right 7% top 8%/240px no-repeat fixed,
+ url(s3/scope-wm.svg) left 2% bottom 14%/260px no-repeat fixed,
+ url(s3/scope-wm.svg) left 48% top 20%/120px no-repeat fixed,
+ url(s3/shield-wm.png) left -3% top 10%/auto 60vh no-repeat fixed,
+ linear-gradient(180deg,#0C2242 0%,#0D1E38 38%,#071730 100%) fixed!important}
+}
