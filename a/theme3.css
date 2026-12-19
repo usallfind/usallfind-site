@@ -545,3 +545,5 @@ html body .navbtn{display:none}
 @media(min-width:1500px){html body header.pch .pyt{font-size:13px!important;padding:8px 12px!important;gap:8px!important}}
 /* 12/18: 인사말·자주 묻는 질문 등(.pch)은 바탕 글자 16px·줄간격 기본이라 1024 폭에서 메뉴 줄이 첫 화면보다 4px 넓음 → 첫 화면(.hd)과 같은 바탕으로 */
 @media(min-width:900px){html body header.pch{font-size:15px!important;line-height:1.65!important;-webkit-font-smoothing:antialiased}}
+/* 12/19: 1024~1199 폭에서 인사말·자주 묻는 질문 등(.pch) 머리줄이 첫 화면(.hd)보다 오른쪽 칸 4px, 메뉴 폭 3px 넓게 나와 실측으로 맞춤 */
+@media(min-width:1024px) and (max-width:1199px){html body header.pch .pw{padding-right:20px!important}html body header.pch nav{gap:13.57px!important}}
