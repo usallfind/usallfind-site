@@ -216,7 +216,7 @@ a.classList.remove('on');c.classList.remove('eqfit','equn','equj');if(u){u.style
 var cr=c.getBoundingClientRect(),z=(cr.width/c.offsetWidth)||1,r=document.createRange();r.selectNodeContents(h);var hr=r.getBoundingClientRect(),W=hr.width/z;
 function tw(e){var q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect().width/z}
 c.classList.add('eqfit','equn');var r0=W/tw(u);
-if(r0>=0.9){var us=[u].concat([].slice.call(u.querySelectorAll('span'))),ub=us.map(function(e){return parseFloat(getComputedStyle(e).fontSize)}),rr=1;for(var k=0;k<4;k++){var uw=tw(u);if(!(uw>0)||Math.abs(uw-W)<1)break;rr=rr*W/uw;us.forEach(function(e,j){e.style.setProperty('font-size',(ub[j]*rr).toFixed(2)+'px','important')})}}
+if(r0>=0.7){var us=[u].concat([].slice.call(u.querySelectorAll('span'))),ub=us.map(function(e){return parseFloat(getComputedStyle(e).fontSize)}),rr=1;for(var k=0;k<4;k++){var uw=tw(u);if(!(uw>0)||Math.abs(uw-W)<1)break;rr=rr*W/uw;us.forEach(function(e,j){e.style.setProperty('font-size',(ub[j]*rr).toFixed(2)+'px','important')})}}
 else{c.classList.remove('equn');c.classList.add('equj');u.style.setProperty('max-width',W+'px','important')}
 var bw=tw(b);if(bw>0&&W/bw>0.75&&W/bw<1.35){var ls=parseFloat(getComputedStyle(b).letterSpacing)||0,nc=b.textContent.length;b.style.setProperty('letter-spacing',(ls+(W-bw)/nc).toFixed(2)+'px','important')}
 var R=Math.max(hr.right,u.getBoundingClientRect().left+tw(u)*z,b.getBoundingClientRect().left+tw(b)*z);
