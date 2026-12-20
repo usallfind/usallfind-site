@@ -210,9 +210,9 @@ html body .hero .eqsl.on{display:block;position:absolute;z-index:3;text-decorati
 </style>
 <script id="eqsl1220js">(function(){var n=0,tm;function step(){var a=document.querySelector('.hero .eqsl');if(!a)return;var f=a.querySelectorAll('figure');if(!f.length)return;var cur=a.querySelector('figure.on');if(cur)cur.classList.remove('on');setTimeout(function(){f[n].classList.add('on');n=(n+1)%f.length},cur?1150:0)}
 function fit(){var a=document.querySelector('.hero .eqsl'),h=document.querySelector('.hero .hcopy h1.hh'),c=document.querySelector('.hero .hcopy'),v=document.querySelector('.trust .vB');if(!a||!h||!c||!v)return;var u=h.nextElementSibling,b=document.querySelector('.hero .hcopy p.en2');
-a.classList.remove('on');if(u)u.style.removeProperty('font-size');if(b)b.style.removeProperty('letter-spacing');if(innerWidth<900||!u||!b)return;
+a.classList.remove('on');if(u){u.style.removeProperty('font-size');[].forEach.call(u.querySelectorAll('span'),function(e){e.style.removeProperty('font-size')})}if(b)b.style.removeProperty('letter-spacing');if(innerWidth<900||!u||!b)return;
 var cr=c.getBoundingClientRect(),z=(cr.width/c.offsetWidth)||1,r=document.createRange();r.selectNodeContents(h);var hr=r.getBoundingClientRect(),W=hr.width/z;
-function tw(e){var q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect().width/z}var fs=parseFloat(getComputedStyle(u).fontSize),uw=tw(u);if(uw>0)u.style.setProperty('font-size',(fs*W/uw).toFixed(2)+'px','important');
+function tw(e){var q=document.createRange();q.selectNodeContents(e);return q.getBoundingClientRect().width/z}var us=[u].concat([].slice.call(u.querySelectorAll('span'))),ub=us.map(function(e){return parseFloat(getComputedStyle(e).fontSize)}),rr=1;for(var k=0;k<4;k++){var uw=tw(u);if(!(uw>0)||Math.abs(uw-W)<1)break;rr=rr*W/uw;us.forEach(function(e,j){e.style.setProperty('font-size',(ub[j]*rr).toFixed(2)+'px','important')})}
 var ls=parseFloat(getComputedStyle(b).letterSpacing)||0,bw=tw(b),nc=b.textContent.length;b.style.setProperty('letter-spacing',(ls+(W-bw)/nc).toFixed(2)+'px','important');
 var h2=h.querySelector('.hh2'),t2=h2?h2.getBoundingClientRect().top:hr.top,br=b.getBoundingClientRect(),vr=v.getBoundingClientRect();
 var left=(hr.right-cr.left)/z+18,width=(vr.right-hr.right)/z-18,top=(t2-cr.top)/z,height=(br.bottom-t2)/z;
