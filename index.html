@@ -218,7 +218,7 @@ function tw(e){var q=document.createRange();q.selectNodeContents(e);return q.get
 c.classList.add('eqfit','equn');var r0=W/tw(u);
 var fs0=parseFloat(getComputedStyle(u).fontSize),e2=r0<0.7||fs0*r0*z<12.5;var ln=[].slice.call(u.querySelectorAll('.eqa,.eqb'));function setfs(x){u.style.setProperty('font-size',x.toFixed(2)+'px','important');ln.forEach(function(e){e.style.setProperty('font-size',x.toFixed(2)+'px','important')})}if(!e2){var f=fs0;for(var k=0;k<4;k++){var uw=tw(u);if(!(uw>0)||Math.abs(uw-W)<1)break;f=f*W/uw;setfs(f)}}else if(ln.length==2){c.classList.add('eq2');var f=fs0;for(var k=0;k<4;k++){var mw=Math.max(tw(ln[0]),tw(ln[1]));if(!(mw>0)||Math.abs(mw-W)<1)break;f=Math.min(f*W/mw,fs0*1.2);setfs(f)}ln.forEach(function(e){var w=tw(e),nc=e.textContent.length;if(w>0&&w<W)e.style.setProperty('letter-spacing',((W-w)/Math.max(nc-1,1)).toFixed(2)+'px','important')})}
 var bw=tw(b);if(bw>0&&W/bw>0.75&&W/bw<1.35){var ls=parseFloat(getComputedStyle(b).letterSpacing)||0,nc=b.textContent.length;b.style.setProperty('letter-spacing',(ls+(W-bw)/nc).toFixed(2)+'px','important')}
-var R=Math.max(hr.right,u.getBoundingClientRect().left+tw(u)*z,b.getBoundingClientRect().left+tw(b)*z);
+var R=Math.max(hr.right,u.getBoundingClientRect().left+(c.classList.contains('eq2')?W:tw(u))*z,b.getBoundingClientRect().left+tw(b)*z);
 var h2=h.querySelector('.hh2'),t2=h2?h2.getBoundingClientRect().top:hr.top,br=b.getBoundingClientRect(),vr=v.getBoundingClientRect();
 var left=(R-cr.left)/z+18,width=(vr.right-R)/z-18,top=(t2-cr.top)/z,height=(br.bottom-t2)/z;
 if(width<90||height<110)return;a.style.left=left+'px';a.style.width=width+'px';a.style.top=top+'px';a.style.height=height+'px';a.classList.add('on')}
