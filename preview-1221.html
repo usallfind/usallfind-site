@@ -502,8 +502,13 @@ sp(hv,'left','auto');sp(hv,'right',(hr.right-R)+'px');sp(hv,'top',(T-hr.top)+'px
 sp(v1,'width','100%');sp(qr,'height',(QH/z)+'px');if(qi){sp(qi,'width',((QH-14)/z)+'px');sp(qi,'height',((QH-14)/z)+'px');sp(qi,'padding','3px')}
 var a=hpt.querySelector('a.hsh');if(a)sp(a,'height',(QH/z)+'px');
 var used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
-var vh=(B-T-used)/z;if(vh>60)sp(v1,'height',vh+'px');
-window.__pc1221={W:Math.round(W),V:Math.round(B-T-used),z:z};hv.classList.add('alok');
+/* 영상 칸은 항상 16:9. 가로가 남으면 오른쪽 끝(ADMIN ONLY 끝)에 붙이고, 세로가 남으면 위아래 가운데 */
+var av=B-T-used,Wv=Math.min(W,av*16/9);sp(hv,'width',(Wv/z)+'px');
+used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
+av=B-T-used;if(Wv>av*16/9){Wv=av*16/9;sp(hv,'width',(Wv/z)+'px')}
+var vH=Wv*9/16;sp(v1,'height',(vH/z)+'px');sp(v1,'aspect-ratio','16/9');
+var gap=Math.max(0,(B-T)-(vH+used))/2;sp(hv,'top',(T-hr.top+gap)+'px');
+window.__pc1221={W:Math.round(Wv),V:Math.round(vH),gap:Math.round(gap),z:z};hv.classList.add('alok');
 }finally{busy=0}}
 var t;function later(){clearTimeout(t);t=setTimeout(run,120)}
 addEventListener('load',later);[200,600,1300,2500].forEach(function(n){setTimeout(run,n)});
