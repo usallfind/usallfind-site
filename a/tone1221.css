@@ -3,5 +3,5 @@ html body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2
 html.tn1221 body{background-color:#091629!important}
 /* 12/21 PC 맨 위 줄: 첫 화면처럼 메뉴를 로고 옆에 붙이고(위치는 a/tone1221.js가 '홈'을 로고 기준에 맞춤), 전화 버튼 빼고 인스타 넣음. 폰(900 미만)은 그대로 */
 @media(max-width:899px){html body header .ig{display:none!important}}
-@media(min-width:900px){html body header.hd a.tel,html body header.pch a.ptel{display:none!important}html body header .ig:hover{border-color:#E1306C!important}}
+@media(min-width:900px){html body header.hd .wrap a.tel,html body header.pch .pw a.ptel{display:none!important}html body header .ig:hover{border-color:#E1306C!important}}
 @media(min-width:1024px){html body header.hd .wrap .nav,html body header.pch nav{margin-left:56px!important;margin-right:0!important}html body header.hd .yt:not(.ig),html body header.pch .pyt:not(.ig){margin-left:auto!important}}
