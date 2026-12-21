@@ -496,6 +496,12 @@ if(/[?&]fit=1/.test(location.search))document.documentElement.classList.add('fit
 if(/[?&]alt=1/.test(location.search)){document.documentElement.classList.add('alt');(function(){var b=document.querySelector('.af-tg'),r=b&&b.parentNode;if(r)r.querySelectorAll('a[href*="pf.kakao.com"],a[href="experience.html"]').forEach(function(a){a.style.display='none'});
 var g=document.querySelector('.hcopy .reg'),w=document.querySelector('.hcopy .regw');if(g&&w&&!g.parentNode.classList.contains('rgp')){var d=document.createElement('span');d.className='rgp';g.parentNode.insertBefore(d,g);d.appendChild(g);d.appendChild(w);var t=w.querySelectorAll('.rt>span');if(t[1])t[1].textContent='미등록 시 5년 이하 징역'}})()}
 (function(){var p=document.querySelector('.secret .wrap>p');if(!p||p.parentNode.classList.contains('sct'))return;var d=document.createElement('div');d.className='sct';p.parentNode.insertBefore(d,p);d.appendChild(p);var m=document.createElement('small');m.textContent='Confidentiality is not a promise. It is the duty of a government-registered company.';d.appendChild(m)})()</script>
+<script id="newslatest">/* 12/21 시안: 탐지 이야기 편수와 '최신' 글을 news.html 목록에서 자동으로 읽어 옴(날짜 data-d가 가장 늦은 글, 같으면 번호 큰 글) */
+(function(){var lk=document.querySelector('.tgo .tlk b'),nw=document.querySelector('.tgo .tnew');if(!lk||!nw)return;
+fetch('news.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;var d=new DOMParser().parseFromString(h,'text/html'),seen={},best=null,n=0;
+d.querySelectorAll('a.nl[href^="news-"]').forEach(function(a){var f=a.getAttribute('href'),m=f.match(/^news-(\d+)\.html$/);if(!m||seen[f])return;seen[f]=1;n++;var k=(a.getAttribute('data-d')||'0000-00-00')+'|'+('00000'+m[1]).slice(-5);if(!best||k>best.k){var b=a.querySelector('b');best={k:k,f:f,t:b?b.textContent.trim():''}}});
+if(n>0&&lk.firstChild&&lk.firstChild.nodeType===3)lk.firstChild.nodeValue=String(n);
+if(best&&best.t){var sh=best.t.split(' — ')[0];nw.href=best.f;nw.title=best.t;nw.innerHTML='<i>최신</i>';nw.appendChild(document.createTextNode(sh))}}).catch(function(){})})()</script>
 <script id="pc1221js">/* 12/21 시안: 오른쪽 칸 = 윗선은 정부 등록 배지, 아랫선은 앱 핵심 기능 보기 줄, 왼쪽은 글 칸 끝+28, 오른쪽은 ADMIN ONLY 끝. 영상 칸이 남는 자리를 다 채움(QR 줄은 얇게 고정) */
 (function(){var QH=64,busy=0;function q(s){return document.querySelector(s)}
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
