@@ -484,7 +484,20 @@ html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) .hdemo{position:static!important
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) i{position:absolute!important;left:6px;top:50%;transform:translateY(-50%);width:auto!important;font-style:normal;font-size:13px;color:#fff;text-shadow:0 0 6px #000;margin-left:8px}
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) small{position:static!important;background:none!important;padding:0!important;font-size:12.5px!important;color:#EAF1F8!important;white-space:nowrap;text-align:left!important}
 }</style>
-<style id="fit1221">html.band body .hero .eqsl{display:none!important}
+<style id="fit1221">/* 색 B안: 주황은 전화 상담 버튼에만, 숫자는 상아색·차분한 금색, 바탕 더 깊게, 브랜드 색(카톡·유튜브)은 밝기 낮춤 */
+html.toneb body{background:linear-gradient(180deg,#0A1A33 0%,#091629 40%,#060F1F 100%)!important;background-attachment:fixed!important}
+html.toneb body .trust b{color:#ECE4D3!important}html.toneb body .trust b small{color:#C7B183!important}
+html.toneb body .hh em{background:none!important;color:#A8C8E2!important;-webkit-text-fill-color:#A8C8E2}
+html.toneb body .tnew i{background:#3A3122!important;color:#E2C68C!important;border:1px solid #6B5A36}
+html.toneb body .secret{background:linear-gradient(90deg,#0C1D38,#10264A 50%,#0C1D38)!important;border-top:1px solid #2C3E5C!important;border-bottom:1px solid #1B2A44!important}
+html.toneb body .adm b{background:transparent!important;color:#E2C68C!important;border:1px solid #8C7448;box-shadow:none!important}
+html.toneb body .regw .rt span:first-child,html.toneb body .regw .rt>span:first-child{color:#D9C08C!important}
+html.toneb body .hcap em{background:#13284A!important;color:#A8C8E2!important}
+html.toneb body header .hkt{background:#E6D100!important;padding:10px 16px!important;font-size:14px!important;filter:brightness(.92)}
+html.toneb body header .yt svg{opacity:.85}
+html.toneb body .secret .sct p b{color:#A8C8E2!important}
+html.toneb body .trust .tgo .tap,html.toneb body .trust .vB .tnew{color:#9FC0DC!important}
+html.band body .hero .eqsl{display:none!important}
 html body .secret .eqm{display:block;flex:1 1 auto;min-width:0;max-width:420px;height:44px;margin:0 auto;overflow:hidden;position:relative;text-decoration:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
 html body .secret .eqm .eqt{display:flex;width:max-content;height:100%;align-items:center;animation:eqm1221 44s linear infinite}
 html body .secret .eqm:hover .eqt{animation-play-state:paused}
@@ -505,17 +518,18 @@ html.alt .hcopy .rgp .reg,html.alt .hcopy .rgp .regw{border:0!important;border-r
 html.alt .hcopy .rgp .regw{border-left:1px solid rgba(120,160,220,.28)!important;gap:10px}
 html.alt .hcopy .rgp .regw .rt{display:inline!important}html.alt .hcopy .rgp .regw .rt>span{display:inline!important}html.alt .hcopy .rgp .regw .rt>span+span::before{content:" · "}
 html.fit body .hero>.wrap,html.fit body .hero>.hvid{zoom:.8!important}
-html body .secret .sct{display:flex;flex-direction:column;gap:3px;min-width:0}html body .secret .sct p{margin:0}
-html body .secret .sct small{display:block;font-size:11.5px;line-height:1.2;color:rgba(214,226,245,.42);letter-spacing:.03em;font-weight:400;white-space:nowrap}</style>
+html body .secret .sct{display:inline-grid;grid-template-columns:max-content;gap:3px;min-width:0;flex:none}html body .secret .sct p{margin:0}
+html body .secret .sct small{display:block;width:0;min-width:100%;font-size:11.5px;line-height:1.2;color:rgba(214,226,245,.5);letter-spacing:.02em;font-weight:400;white-space:nowrap;text-align:justify;text-align-last:justify;text-justify:inter-word}html body .secret .sct p{white-space:nowrap}</style>
 <script>/* 12/21 시안: 고정 틀 안(fit=1)에서는 첫 화면 글 칸을 조금 줄여 메뉴 '홈'이 큰 제목 왼쪽 선에 오게 함. 비밀 유지 문장 밑 영어 한 줄 */
 if(/[?&]fit=1/.test(location.search))document.documentElement.classList.add('fit');
+if(/[?&]tone=b/.test(location.search))document.documentElement.classList.add('toneb');
 if(/[?&]band=1/.test(location.search)){document.documentElement.classList.add('band');(function(){var w=document.querySelector('.secret .wrap'),sc=w&&w.querySelector('.sc2');if(!w||!sc||w.querySelector('.eqm'))return;var fs=document.querySelectorAll('.hero .eqsl figure'),h='';
 fs.forEach(function(f){var im=f.querySelector('img'),c=f.querySelector('figcaption');if(!im||!c)return;var nm=c.firstChild?c.firstChild.textContent.trim():'',sb=c.querySelector('i');h+='<span class="eqi"><img src="'+im.getAttribute('src')+'" alt=""><b>'+nm+'<i>'+(sb?sb.textContent:'')+'</i></b></span>'});if(!h)return;
 var m=document.createElement('a');m.className='eqm';m.href='equipment.html';m.setAttribute('aria-label','보유 장비 보기');m.onclick=function(e){e.stopPropagation()};m.innerHTML='<span class="eqt">'+h+h+'</span>';w.insertBefore(m,sc)})()}
 if(/[?&]alt=1/.test(location.search)){document.documentElement.classList.add('alt');(function(){var b=document.querySelector('.af-tg'),r=b&&b.parentNode;if(r)r.querySelectorAll('a[href*="pf.kakao.com"],a[href="experience.html"]').forEach(function(a){a.style.display='none'});
 var g=document.querySelector('.hcopy .reg'),w=document.querySelector('.hcopy .regw');if(g&&w&&!g.parentNode.classList.contains('rgp')){var d=document.createElement('span');d.className='rgp';g.parentNode.insertBefore(d,g);d.appendChild(g);d.appendChild(w);var t=w.querySelectorAll('.rt>span');if(t[1])t[1].textContent='미등록 시 5년 이하 징역'}})()}
 function enfit(){var d=document.querySelector('.secret .sct'),p=d&&d.querySelector('p'),m=d&&d.querySelector('small');if(!p||!m)return;m.style.removeProperty('font-size');m.style.removeProperty('letter-spacing');var r=document.createRange();r.selectNodeContents(p);var pw=r.getBoundingClientRect().width;r.selectNodeContents(m);var mw=r.getBoundingClientRect().width;if(!(pw>0&&mw>0))return;var fs=parseFloat(getComputedStyle(m).fontSize);m.style.setProperty('font-size',(fs*pw/mw).toFixed(2)+'px','important');r.selectNodeContents(m);mw=r.getBoundingClientRect().width;var n=m.textContent.length,z=(m.getBoundingClientRect().width/m.offsetWidth)||1;if(Math.abs(pw-mw)>0.5)m.style.setProperty('letter-spacing',((pw-mw)/z/n).toFixed(3)+'px','important')}
-addEventListener('load',function(){setTimeout(enfit,300);setTimeout(enfit,1500)});if(document.fonts&&document.fonts.ready)document.fonts.ready.then(enfit);
+
 (function(){var p=document.querySelector('.secret .wrap>p');if(!p||p.parentNode.classList.contains('sct'))return;var d=document.createElement('div');d.className='sct';p.parentNode.insertBefore(d,p);d.appendChild(p);var m=document.createElement('small');m.textContent='Confidentiality is not a promise. It is the duty of a government-registered company.';d.appendChild(m)})()</script>
 <script id="newslatest">/* 12/21 시안: 탐지 이야기 편수와 '최신' 글을 news.html 목록에서 자동으로 읽어 옴(날짜 data-d가 가장 늦은 글, 같으면 번호 큰 글) */
 (function(){var lk=document.querySelector('.tgo a.tlk[href="news.html"] b'),nw=document.querySelector('.tgo .tnew');if(!lk||!nw)return;

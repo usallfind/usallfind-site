@@ -4,7 +4,7 @@
 #st{position:fixed;left:0;top:0;width:1920px;height:940px;transform-origin:0 0;border:0;display:block}</style></head>
 <body><iframe id="st" scrolling="no" title="유에스올파인드 첫 화면"></iframe>
 <script>/* 12/21 시안: 첫 화면을 1920×940 틀 하나로 고정해 두고, 화면 크기에 맞춰 통째로 키우고 줄임(가로세로 비율 그대로, 가운데 정렬). 배치·줄바꿈·칸 모양은 어느 화면에서나 같음 */
-(function(){var f=document.getElementById('st'),DW=1920,DH=940;f.src='preview-1221.html?fit=1'+(/[?&]alt=1/.test(location.search)?'&alt=1':'')+(/[?&]v85=1/.test(location.search)?'&v85=1':'')+(/[?&]band=1/.test(location.search)?'&band=1':'');
+(function(){var f=document.getElementById('st'),DW=1920,DH=940;f.src='preview-1221.html?fit=1'+(/[?&]alt=1/.test(location.search)?'&alt=1':'')+(/[?&]v85=1/.test(location.search)?'&v85=1':'')+(/[?&]band=1/.test(location.search)?'&band=1':'')+(/[?&]tone=b/.test(location.search)?'&tone=b':'');
 function fit(){/* 넓은 화면: 높이에 맞추고 틀을 옆으로 넓혀 띠·배경이 화면 끝까지 이어지게(내용 배치는 가운데 그대로) */var s,w=DW;if(innerWidth/innerHeight>DW/DH){s=innerHeight/DH;w=Math.ceil(innerWidth/s)}else s=innerWidth/DW;f.style.width=w+'px';var x=(innerWidth-w*s)/2,y=Math.max(0,(innerHeight-DH*s)/2);f.style.transform='translate('+x+'px,'+y+'px) scale('+s+')'}
 f.addEventListener('load',function(){try{var d=f.contentDocument,b=d.createElement('base');b.target='_top';d.head.insertBefore(b,d.head.firstChild);document.body.style.background=getComputedStyle(d.body).backgroundColor||'#0a1220'}catch(e){}});
 addEventListener('resize',fit);fit()})()</script></body></html>
