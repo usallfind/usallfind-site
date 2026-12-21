@@ -488,15 +488,15 @@ html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) small{position:static!important;
 (function(){var QH=64,busy=0;function q(s){return document.querySelector(s)}
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
 function ig(){var y=q('header .yt');if(!y||q('header .ig'))return;var a=document.createElement('a');a.className='yt ig';a.href='https://www.instagram.com/usallfind/';a.target='_blank';a.rel='noopener';a.title='인스타그램';a.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#igg)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.1" fill="#fff"/></svg><span>인스타그램</span>';y.parentNode.insertBefore(a,y.nextSibling)}
-function foot(){var lg=q('header .lgo'),fw=q('footer.ft .wrap');if(!lg||!fw)return;fw.style.removeProperty('padding-left');fw.style.removeProperty('max-width');if(innerWidth<1024)return;var fc=fw.firstElementChild;if(!fc)return;var d=fc.getBoundingClientRect().left-lg.getBoundingClientRect().left;var pl=parseFloat(getComputedStyle(fw).paddingLeft)||0;sp(fw,'max-width','none');var d2=fc.getBoundingClientRect().left-lg.getBoundingClientRect().left;sp(fw,'padding-left',Math.max(0,(parseFloat(getComputedStyle(fw).paddingLeft)||0)-d2)+'px')}
+function foot(){var hw=q('header.hd .wrap'),fw=q('footer.ft .wrap');if(!hw||!fw)return;['padding-left','padding-right','max-width'].forEach(function(k){fw.style.removeProperty(k)});if(innerWidth<1024)return;var c=getComputedStyle(hw);sp(fw,'max-width',c.maxWidth);sp(fw,'padding-left',c.paddingLeft);sp(fw,'padding-right',c.paddingRight)}
 function run(){if(busy)return;busy=1;try{ig();foot();
 var hero=q('.hero'),hv=q('.hero>.hvid'),v1=hv&&hv.querySelector('.hv1'),cap=hv&&hv.querySelector('.hcap'),hpt=hv&&hv.querySelector('.hpt'),qr=hv&&hv.querySelector('.pcqr'),qi=qr&&qr.querySelector('img'),
 reg=q('.hcopy .reg'),cp=q('.hcopy'),btn=q('.af-tg'),ad=q('.secret .sc2 .adm'),kt=q('header .hkt');
 [hv,v1,qr,qi,hpt].forEach(function(e){if(e)e.removeAttribute('style')});
 if(innerWidth<1024||!hero||!hv||!v1||!hpt||!qr||!reg||!btn||!cp)return;
 var z=parseFloat(getComputedStyle(hv).zoom)||1,hr=hero.getBoundingClientRect(),
-L=cp.getBoundingClientRect().right+28,R=ad?ad.getBoundingClientRect().right:kt.getBoundingClientRect().right,T=reg.getBoundingClientRect().top,B=btn.getBoundingClientRect().bottom,W=R-L;
-if(W<240)return;
+L=cp.getBoundingClientRect().right+28,tm=q('header nav a[href="news.html"] .nk'),R=ad?ad.getBoundingClientRect().right:kt.getBoundingClientRect().right,T=reg.getBoundingClientRect().top,B=btn.getBoundingClientRect().bottom,W=R-L;
+if(tm){var tl=tm.getBoundingClientRect().left;if(tl>L)L=tl}if(/[?&]w=small/.test(location.search))L=L+(R-L)*0.15;W=R-L;if(W<240)return;
 sp(hv,'zoom','1');sp(hv,'transform','scale('+z+')');sp(hv,'transform-origin','100% 0');sp(hv,'margin','0');
 sp(hv,'left','auto');sp(hv,'right',(hr.right-R)+'px');sp(hv,'top',(T-hr.top)+'px');sp(hv,'width',(W/z)+'px');
 sp(v1,'width','100%');sp(qr,'height',(QH/z)+'px');if(qi){sp(qi,'width',((QH-14)/z)+'px');sp(qi,'height',((QH-14)/z)+'px');sp(qi,'padding','3px')}
