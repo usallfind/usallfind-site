@@ -229,7 +229,13 @@ html body .secret.secret:before{content:"";position:absolute;inset:0;pointer-eve
 @keyframes secshn{0%{background-position:-160px 0}55%,100%{background-position:calc(100% + 160px) 0}}}
 @media(prefers-reduced-motion:reduce){html body .secret.secret p .sw,html body .secret.secret:before{animation:none}}</style>
 <script id="secwv1220js">(function(){function go(){var p=document.querySelector('.secret .wrap>p');if(!p||p.getAttribute('data-wv'))return;p.setAttribute('data-wv','1');var i=0;function wrap(n){[].slice.call(n.childNodes).forEach(function(c){if(c.nodeType===3){var f=document.createDocumentFragment();for(var ch of c.textContent){var s=document.createElement('span');s.className='sw';s.textContent=ch;s.style.animationDelay=(0.5+i*0.07).toFixed(2)+'s';f.appendChild(s);i++}c.parentNode.replaceChild(f,c)}else if(c.nodeType===1){wrap(c)}})}wrap(p);p.setAttribute('aria-label',p.textContent)}if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
-</head><body>
+<style id="one1221">/* 12/21 사장님 OK: PC 첫 화면 앱 칸은 지금 모양 유지, 지난 영상은 가운데(사건 파일 #7) 1개만 (나머지 영상은 지우지 않고 숨김) */@media(min-width:1024px){
+html body .hvid .hph{display:none!important}
+html body .hvid .hcap .reelyt{display:inline!important}
+html body .hvid .hpt>a.hsh:nth-of-type(1),html body .hvid .hpt>a.hsh:nth-of-type(3){display:none!important}
+html body .hvid .hpt>a.hsh:nth-of-type(2){display:block;flex:none;width:19%;position:relative;border-radius:9px;overflow:hidden;border:1.5px solid rgba(134,201,244,.45);background:#000;text-decoration:none}
+html body .hvid .hpt>a.hsh small{font-size:9px;padding:10px 3px 4px}
+}</style></head><body>
 
 <style>
 .top{background:var(--g);color:#EAF1F8;font-size:13px;text-align:center;padding:9px}
@@ -426,7 +432,7 @@ function q(s){return document.querySelector(s)}
 function run(){if(busy)return;busy=1;try{
 var hero=q('.hero'),hv=q('.hero>.hvid'),v1=hv&&hv.querySelector('.hv1'),qr=hv&&hv.querySelector('.pcqr'),qi=qr&&qr.querySelector('img'),
 reg=q('.hcopy .reg'),cp=q('.hcopy'),btn=q('.af-tg'),faq=q('header nav a[href="faq.html"] .nk'),kt=q('header .hkt');
-[hv,v1,qr,qi].forEach(function(e){if(e)e.removeAttribute('style')});
+var hpt=hv&&hv.querySelector('.hpt');[hv,v1,qr,qi,hpt].forEach(function(e){if(e)e.removeAttribute('style')});
 if(innerWidth<1024||!hero||!hv||!v1||!qr||!reg||!btn||!faq||!kt||!faq.offsetWidth)return;
 var z=parseFloat(getComputedStyle(hv).zoom)||1,hr=hero.getBoundingClientRect(),
 cr=cp.getBoundingClientRect().right+28+RING,R=kt.getBoundingClientRect().right-RING,T=reg.getBoundingClientRect().top+RING,
@@ -445,7 +451,7 @@ hv.classList.remove('nopast');var bb=btn.getBoundingClientRect().bottom,qt=qr.ge
 if(bb-qt<90){hv.classList.add('nopast');qt=qr.getBoundingClientRect().top;h=(bb-qt)/z}
 /* 12/19 사장님 OK 안 1: 큰 화면(1440 이상)은 앱 칸을 노트북 화면 크기로 고정(보이는 높이 135px 이하), 남는 자리는 비워 둠 */
 /* 12/20 사장님: 큰 화면도 QR 칸 아랫선 = 앱 핵심 기능 보기 줄 (135px 고정 해제) */
-if(h>0&&h<56)h=56;if(h>=56){sp(qr,'height',h+'px');sp(qr,'min-height','0');sp(qr,'padding-top','6px');sp(qr,'padding-bottom','6px');sp(qr,'overflow','hidden');
+/* 12/21 사장님: 큰 화면도 지금 모양 유지(앱 칸 보이는 높이 110px 이하) + 가운데 영상 1개, 아랫선은 앱 핵심 기능 보기 줄에 맞춤 */var cap=110/z;if(h>cap&&hpt){sp(hpt,'margin-top',(h-cap)+'px');h=cap}if(h>0&&h<56)h=56;if(h>=56){sp(qr,'height',h+'px');sp(qr,'min-height','0');sp(qr,'padding-top','6px');sp(qr,'padding-bottom','6px');sp(qr,'overflow','hidden');
 var is=Math.max(44,Math.min(92,h-15));if(qi){sp(qi,'width',is+'px');sp(qi,'height',is+'px')}
 qr.classList.toggle('qrthin',h<100)}
 var sig=[hv.style.top,hv.style.right,hv.style.width,qr.style.height].join('|');if(document.readyState==='complete'&&sig===window.__alsig)hv.classList.add('alok');window.__alsig=sig;
