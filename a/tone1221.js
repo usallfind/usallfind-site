@@ -23,3 +23,20 @@ function go(){var a=document.body?document.body.querySelectorAll('*'):[];for(var
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 addEventListener('load',function(){setTimeout(go,400);setTimeout(go,2500)});
 })();
+/* 12/21 PC 맨 위 줄: 인스타 버튼 넣고, 메뉴 '홈' 왼쪽을 로고 방패 왼쪽 + 145px(첫 화면과 같은 자리)에 맞춤. 버튼과 겹치면 줄임. 폰 페이지·900 미만은 손대지 않음 */
+(function(){
+if(/\/m-[^\/]*$/.test(location.pathname))return;
+var SVG='<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igg" cx="30%" cy="107%" r="150%"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285AEB"/></radialGradient></defs><rect x="1" y="1" width="22" height="22" rx="6" fill="url(#igg)"/><rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.4" cy="7.6" r="1.1" fill="#fff"/></svg>';
+function hdr(){return document.querySelector('header.hd,header.pch')}
+function ig(h){var y=h.querySelector('.yt,.pyt');if(!y||h.querySelector('.ig'))return;var a=document.createElement('a');a.className=y.className.split(' ')[0]+' ig';a.href='https://www.instagram.com/usallfind/';a.target='_blank';a.rel='noopener';a.title='인스타그램';a.innerHTML=SVG+(y.querySelector('span')?'<span>인스타그램</span>':'인스타그램');y.parentNode.insertBefore(a,y.nextSibling)}
+function al(){var h=hdr();if(!h)return;var n=h.querySelector('nav');if(!n)return;
+ if(innerWidth<1024){n.style.removeProperty('margin-left');return}
+ var im=h.querySelector('.lgo img'),k=n.querySelector('.nk'),y=h.querySelector('.yt:not(.ig),.pyt:not(.ig)');if(!im||!k)return;
+ n.style.setProperty('margin-left','56px','important');
+ var m=56+(im.getBoundingClientRect().left+145)-k.getBoundingClientRect().left;
+ if(m<16)m=16;n.style.setProperty('margin-left',Math.round(m)+'px','important');
+ if(y){var o=n.getBoundingClientRect().right+12-y.getBoundingClientRect().left;if(o>0)n.style.setProperty('margin-left',Math.max(16,Math.round(m-o))+'px','important')}}
+function run(){var h=hdr();if(!h||innerWidth<900)return;ig(h);al()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+addEventListener('load',run);addEventListener('resize',run);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(run);
+})();
