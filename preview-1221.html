@@ -497,7 +497,7 @@ if(/[?&]alt=1/.test(location.search)){document.documentElement.classList.add('al
 var g=document.querySelector('.hcopy .reg'),w=document.querySelector('.hcopy .regw');if(g&&w&&!g.parentNode.classList.contains('rgp')){var d=document.createElement('span');d.className='rgp';g.parentNode.insertBefore(d,g);d.appendChild(g);d.appendChild(w);var t=w.querySelectorAll('.rt>span');if(t[1])t[1].textContent='미등록 시 5년 이하 징역'}})()}
 (function(){var p=document.querySelector('.secret .wrap>p');if(!p||p.parentNode.classList.contains('sct'))return;var d=document.createElement('div');d.className='sct';p.parentNode.insertBefore(d,p);d.appendChild(p);var m=document.createElement('small');m.textContent='Confidentiality is not a promise. It is the duty of a government-registered company.';d.appendChild(m)})()</script>
 <script id="newslatest">/* 12/21 시안: 탐지 이야기 편수와 '최신' 글을 news.html 목록에서 자동으로 읽어 옴(날짜 data-d가 가장 늦은 글, 같으면 번호 큰 글) */
-(function(){var lk=document.querySelector('.tgo .tlk b'),nw=document.querySelector('.tgo .tnew');if(!lk||!nw)return;
+(function(){var lk=document.querySelector('.tgo a.tlk[href="news.html"] b'),nw=document.querySelector('.tgo .tnew');if(!lk||!nw)return;
 fetch('news.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;var d=new DOMParser().parseFromString(h,'text/html'),seen={},best=null,n=0;
 d.querySelectorAll('a.nl[href^="news-"]').forEach(function(a){var f=a.getAttribute('href'),m=f.match(/^news-(\d+)\.html$/);if(!m||seen[f])return;seen[f]=1;n++;var k=(a.getAttribute('data-d')||'0000-00-00')+'|'+('00000'+m[1]).slice(-5);if(!best||k>best.k){var b=a.querySelector('b');best={k:k,f:f,t:b?b.textContent.trim():''}}});
 if(n>0&&lk.firstChild&&lk.firstChild.nodeType===3)lk.firstChild.nodeValue=String(n);
@@ -524,7 +524,7 @@ sp(v1,'width','100%');sp(qr,'height',(QH/z)+'px');if(qi){sp(qi,'width',((QH-14)/
 var a=hpt.querySelector('a.hsh');if(a)sp(a,'height',(QH/z)+'px');
 var used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 /* 영상 칸은 항상 16:9. 가로가 남으면 오른쪽 끝(ADMIN ONLY 끝)에 붙이고, 세로가 남으면 위아래 가운데 */
-var av=B-T-used,Wv=Math.min(W,av*16/9);sp(hv,'width',(Wv/z)+'px');
+var av=B-T-used,Wv=Math.min(W,av*16/9);if(/[?&]v85=1/.test(location.search))Wv*=0.85;sp(hv,'width',(Wv/z)+'px');
 used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 av=B-T-used;if(Wv>av*16/9){Wv=av*16/9;sp(hv,'width',(Wv/z)+'px')}
 var vH=Wv*9/16;sp(v1,'height',(vH/z)+'px');sp(v1,'aspect-ratio','16/9');

@@ -1,0 +1,10 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<title>시안 12/21 · 영상 크기 비교</title>
+<style>html,body{margin:0;background:#0a1220;color:#dfe8f5;font-family:sans-serif}
+.row{display:flex;gap:16px;padding:12px}.col{flex:1;min-width:0}.col h2{margin:0 0 6px;font-size:15px;font-weight:600}
+.box{position:relative;width:100%;overflow:hidden;border:1px solid #2a3d5c}.box iframe{position:absolute;left:0;top:0;width:1920px;height:940px;border:0;transform-origin:0 0}</style></head>
+<body><div class="row"><div class="col"><h2>지금 크기</h2><div class="box"><iframe data-q="" scrolling="no"></iframe></div></div>
+<div class="col"><h2>한 단계 작게 (85%)</h2><div class="box"><iframe data-q="&v85=1" scrolling="no"></iframe></div></div></div>
+<script>(function(){var alt=/[?&]alt=1/.test(location.search)?'&alt=1':'';var fs=document.querySelectorAll('iframe');
+fs.forEach(function(f){f.src='preview-1221.html?fit=1'+alt+f.getAttribute('data-q');f.addEventListener('load',function(){try{var d=f.contentDocument,b=d.createElement('base');b.target='_top';d.head.insertBefore(b,d.head.firstChild)}catch(e){}})});
+function fit(){fs.forEach(function(f){var bx=f.parentNode,s=bx.clientWidth/1920;bx.style.height=(940*s)+'px';f.style.transform='scale('+s+')'})}addEventListener('resize',fit);fit()})()</script></body></html>
