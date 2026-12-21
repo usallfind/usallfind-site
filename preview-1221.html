@@ -484,7 +484,12 @@ html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) .hdemo{position:static!important
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) i{position:absolute!important;left:6px;top:50%;transform:translateY(-50%);width:auto!important;font-style:normal;font-size:13px;color:#fff;text-shadow:0 0 6px #000;margin-left:8px}
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) small{position:static!important;background:none!important;padding:0!important;font-size:12.5px!important;color:#EAF1F8!important;white-space:nowrap;text-align:left!important}
 }</style>
-<style id="fit1221">html.fit,html.fit body{overflow:hidden!important;scrollbar-gutter:auto!important}
+<style id="fit1221">html body .tgo .tnew .tk{display:inline-block;white-space:nowrap;vertical-align:bottom}
+html body .tgo .tnew.tkon{text-overflow:clip!important;overflow:hidden!important}
+html body .tgo .tnew.tkon .tk{animation:tk1221 12s ease-in-out infinite alternate}
+@keyframes tk1221{0%,18%{transform:translateX(0)}82%,100%{transform:translateX(var(--d,0))}}
+@media(min-width:1024px){html body .hvid .hpt>.pcqr{flex:1 1 0!important;min-width:0}html body .hvid .hpt>a.hsh:nth-of-type(1){flex:1 1 0!important;width:auto!important;min-width:0}}
+html.fit,html.fit body{overflow:hidden!important;scrollbar-gutter:auto!important}
 html.alt .hcopy .rgp{display:inline-flex;align-items:stretch;border:1px solid rgba(120,160,220,.38);border-radius:999px;overflow:hidden;background:rgba(10,22,40,.55);max-width:100%}
 html.alt .hcopy .rgp .reg,html.alt .hcopy .rgp .regw{border:0!important;border-radius:0!important;margin:0!important;box-shadow:none!important;background:transparent!important;display:inline-flex!important;align-items:center!important;white-space:nowrap}
 html.alt .hcopy .rgp .regw{border-left:1px solid rgba(120,160,220,.28)!important;gap:10px}
@@ -502,7 +507,7 @@ var g=document.querySelector('.hcopy .reg'),w=document.querySelector('.hcopy .re
 fetch('news.html',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(h){if(!h)return;var d=new DOMParser().parseFromString(h,'text/html'),seen={},best=null,n=0;
 d.querySelectorAll('a.nl[href^="news-"]').forEach(function(a){var f=a.getAttribute('href'),m=f.match(/^news-(\d+)\.html$/);if(!m||seen[f])return;seen[f]=1;n++;var k=(a.getAttribute('data-d')||'0000-00-00')+'|'+('00000'+m[1]).slice(-5);if(!best||k>best.k){var b=a.querySelector('b');best={k:k,f:f,t:b?b.textContent.trim():''}}});
 if(n>0&&lk.firstChild&&lk.firstChild.nodeType===3)lk.firstChild.nodeValue=String(n);
-if(best&&best.t){var sh=best.t.split(' — ')[0];nw.href=best.f;nw.title=best.t;nw.innerHTML='<i>최신</i>';nw.appendChild(document.createTextNode(sh))}}).catch(function(){})})()</script>
+if(best&&best.t){var sh=best.t.split(' — ')[0];nw.href=best.f;nw.title=best.t;nw.innerHTML='<i>최신</i><span class="tk"></span>';var tk=nw.querySelector('.tk');tk.textContent=sh;setTimeout(function(){var o=tk.scrollWidth-(nw.clientWidth-(tk.offsetLeft-nw.offsetLeft))+4;if(o>4){nw.classList.add('tkon');tk.style.setProperty('--d',(-o)+'px');tk.style.animationDuration=Math.max(8,o/12+6)+'s'}},900)}}).catch(function(){})})()</script>
 <script id="pc1221js">/* 12/21 시안: 오른쪽 칸 = 윗선은 정부 등록 배지, 아랫선은 앱 핵심 기능 보기 줄, 왼쪽은 글 칸 끝+28, 오른쪽은 ADMIN ONLY 끝. 영상 칸이 남는 자리를 다 채움(QR 줄은 얇게 고정) */
 (function(){var QH=64,busy=0;function q(s){return document.querySelector(s)}
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
@@ -525,11 +530,12 @@ sp(v1,'width','100%');sp(qr,'height',(QH/z)+'px');if(qi){sp(qi,'width',((QH-14)/
 var a=hpt.querySelector('a.hsh');if(a)sp(a,'height',(QH/z)+'px');
 var used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 /* 영상 칸은 항상 16:9. 가로가 남으면 오른쪽 끝(ADMIN ONLY 끝)에 붙이고, 세로가 남으면 위아래 가운데 */
-var av=B-T-used,Wv=Math.min(W,av*16/9);if(/[?&]v85=1/.test(location.search))Wv*=0.85;sp(hv,'width',(Wv/z)+'px');
+var alt=/[?&]alt=1/.test(location.search),EQ=alt?150:0;var av=B-T-used,Wv=Math.min(W-EQ,av*16/9);if(/[?&]v85=1/.test(location.search))Wv*=0.85;sp(hv,'width',(Wv/z)+'px');
 used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 av=B-T-used;if(Wv>av*16/9){Wv=av*16/9;sp(hv,'width',(Wv/z)+'px')}
 var vH=Wv*9/16;sp(v1,'height',(vH/z)+'px');sp(v1,'aspect-ratio','16/9');
 var gap=Math.max(0,(B-T)-(vH+used))/2;sp(hv,'top',(T-hr.top+gap)+'px');
+if(alt){var eq=q('.hero .eqsl.on');if(eq){var er=eq.getBoundingClientRect(),ez=(er.width/eq.offsetWidth)||1,vl=R-Wv,nw=(vl-18-er.left)/ez;if(nw>90)eq.style.setProperty('width',nw+'px','important')}}
 window.__pc1221={W:Math.round(Wv),V:Math.round(vH),gap:Math.round(gap),z:z};hv.classList.add('alok');
 }finally{busy=0}}
 var t;function later(){clearTimeout(t);t=setTimeout(run,120)}
