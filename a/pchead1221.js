@@ -10,7 +10,7 @@ function go(){
  d.head.appendChild(st);
  var f=d.createElement('iframe');f.id='pch1221';f.src='pchead.html';f.title='메뉴';f.setAttribute('scrolling','no');
  d.body.insertBefore(f,d.body.firstChild);
- function fit(){try{var h=f.contentDocument.querySelector('header');if(h&&h.offsetHeight)f.style.height=h.offsetHeight+'px'}catch(e){}}
+ function fit(){try{var h=f.contentDocument.querySelector('header');if(!h||!h.offsetHeight)return;f.style.height=(h.classList.contains('navopen')?Math.max(h.offsetHeight,innerHeight-40):h.offsetHeight)+'px';f.style.background=h.classList.contains('navopen')?'transparent':'';if(!h._o){h._o=1;new MutationObserver(fit).observe(h,{attributes:true,attributeFilter:['class']})}}catch(e){}}
  f.addEventListener('load',function(){fit();setTimeout(fit,600);setTimeout(fit,2000)});addEventListener('resize',fit);
 }
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',go);else go();
