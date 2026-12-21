@@ -484,7 +484,17 @@ html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) .hdemo{position:static!important
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) i{position:absolute!important;left:6px;top:50%;transform:translateY(-50%);width:auto!important;font-style:normal;font-size:13px;color:#fff;text-shadow:0 0 6px #000;margin-left:8px}
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) small{position:static!important;background:none!important;padding:0!important;font-size:12.5px!important;color:#EAF1F8!important;white-space:nowrap;text-align:left!important}
 }</style>
-<style id="fit1221">html body .tgo .tnew .tk{display:inline-block;white-space:nowrap;vertical-align:bottom}
+<style id="fit1221">html.band body .hero .eqsl{display:none!important}
+html body .secret .eqm{display:block;flex:none;width:300px;height:44px;margin:0 22px 0 auto;overflow:hidden;position:relative;text-decoration:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+html body .secret .eqm .eqt{display:flex;width:max-content;height:100%;align-items:center;animation:eqm1221 44s linear infinite}
+html body .secret .eqm:hover .eqt{animation-play-state:paused}
+html body .secret .eqm .eqi{display:flex;align-items:center;gap:8px;width:150px;flex:none;padding:0 8px;box-sizing:border-box}
+html body .secret .eqm .eqi img{height:36px;width:36px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 5px rgba(0,0,0,.5))}
+html body .secret .eqm .eqi b{display:block;font-size:11.5px;font-weight:700;color:#EAF1F8;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+html body .secret .eqm .eqi b i{display:block;font-style:normal;font-size:10px;font-weight:600;color:#F2B266}
+html body .secret .wrap>.eqm+.sc2{margin-left:0!important}
+@keyframes eqm1221{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html body .tgo .tnew .tk{display:inline-block;white-space:nowrap;vertical-align:bottom}
 html body .tgo .tnew.tkon{text-overflow:clip!important;overflow:hidden!important}
 html body .tgo .tnew.tkon .tk{animation:tk1221 12s ease-in-out infinite alternate}
 @keyframes tk1221{0%,18%{transform:translateX(0)}82%,100%{transform:translateX(var(--d,0))}}
@@ -499,6 +509,9 @@ html body .secret .sct{display:flex;flex-direction:column;gap:3px;min-width:0}ht
 html body .secret .sct small{display:block;font-size:11.5px;line-height:1.2;color:rgba(214,226,245,.42);letter-spacing:.03em;font-weight:400;white-space:nowrap}</style>
 <script>/* 12/21 시안: 고정 틀 안(fit=1)에서는 첫 화면 글 칸을 조금 줄여 메뉴 '홈'이 큰 제목 왼쪽 선에 오게 함. 비밀 유지 문장 밑 영어 한 줄 */
 if(/[?&]fit=1/.test(location.search))document.documentElement.classList.add('fit');
+if(/[?&]band=1/.test(location.search)){document.documentElement.classList.add('band');(function(){var w=document.querySelector('.secret .wrap'),sc=w&&w.querySelector('.sc2');if(!w||!sc||w.querySelector('.eqm'))return;var fs=document.querySelectorAll('.hero .eqsl figure'),h='';
+fs.forEach(function(f){var im=f.querySelector('img'),c=f.querySelector('figcaption');if(!im||!c)return;var nm=c.firstChild?c.firstChild.textContent.trim():'',sb=c.querySelector('i');h+='<span class="eqi"><img src="'+im.getAttribute('src')+'" alt=""><b>'+nm+'<i>'+(sb?sb.textContent:'')+'</i></b></span>'});if(!h)return;
+var m=document.createElement('a');m.className='eqm';m.href='equipment.html';m.setAttribute('aria-label','보유 장비 보기');m.onclick=function(e){e.stopPropagation()};m.innerHTML='<span class="eqt">'+h+h+'</span>';w.insertBefore(m,sc)})()}
 if(/[?&]alt=1/.test(location.search)){document.documentElement.classList.add('alt');(function(){var b=document.querySelector('.af-tg'),r=b&&b.parentNode;if(r)r.querySelectorAll('a[href*="pf.kakao.com"],a[href="experience.html"]').forEach(function(a){a.style.display='none'});
 var g=document.querySelector('.hcopy .reg'),w=document.querySelector('.hcopy .regw');if(g&&w&&!g.parentNode.classList.contains('rgp')){var d=document.createElement('span');d.className='rgp';g.parentNode.insertBefore(d,g);d.appendChild(g);d.appendChild(w);var t=w.querySelectorAll('.rt>span');if(t[1])t[1].textContent='미등록 시 5년 이하 징역'}})()}
 (function(){var p=document.querySelector('.secret .wrap>p');if(!p||p.parentNode.classList.contains('sct'))return;var d=document.createElement('div');d.className='sct';p.parentNode.insertBefore(d,p);d.appendChild(p);var m=document.createElement('small');m.textContent='Confidentiality is not a promise. It is the duty of a government-registered company.';d.appendChild(m)})()</script>
@@ -530,7 +543,7 @@ sp(v1,'width','100%');sp(qr,'height',(QH/z)+'px');if(qi){sp(qi,'width',((QH-14)/
 var a=hpt.querySelector('a.hsh');if(a)sp(a,'height',(QH/z)+'px');
 var used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 /* 영상 칸은 항상 16:9. 가로가 남으면 오른쪽 끝(ADMIN ONLY 끝)에 붙이고, 세로가 남으면 위아래 가운데 */
-var alt=/[?&]alt=1/.test(location.search),EQ=alt?150:0;var av=B-T-used,Wv=Math.min(W-EQ,av*16/9);if(/[?&]v85=1/.test(location.search))Wv*=0.85;sp(hv,'width',(Wv/z)+'px');
+var band=/[?&]band=1/.test(location.search),alt=/[?&]alt=1/.test(location.search)&&!band,EQ=alt?150:0;var av=B-T-used,Wv=Math.min(W-EQ,av*16/9);if(/[?&]v85=1/.test(location.search))Wv*=0.85;sp(hv,'width',(Wv/z)+'px');
 used=(cap.offsetHeight+parseFloat(getComputedStyle(cap).marginTop)+hpt.offsetHeight+parseFloat(getComputedStyle(hpt).marginTop))*z;
 av=B-T-used;if(Wv>av*16/9){Wv=av*16/9;sp(hv,'width',(Wv/z)+'px')}
 var vH=Wv*9/16;sp(v1,'height',(vH/z)+'px');sp(v1,'aspect-ratio','16/9');
