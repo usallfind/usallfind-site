@@ -484,6 +484,12 @@ html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) .hdemo{position:static!important
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) i{position:absolute!important;left:6px;top:50%;transform:translateY(-50%);width:auto!important;font-style:normal;font-size:13px;color:#fff;text-shadow:0 0 6px #000;margin-left:8px}
 html body .hero>.hvid .hpt>a.hsh:nth-of-type(1) small{position:static!important;background:none!important;padding:0!important;font-size:12.5px!important;color:#EAF1F8!important;white-space:nowrap;text-align:left!important}
 }</style>
+<style id="fit1221">html.fit body .hero>.wrap,html.fit body .hero>.hvid{zoom:.8!important}
+html body .secret .sct{display:flex;flex-direction:column;gap:3px;min-width:0}html body .secret .sct p{margin:0}
+html body .secret .sct small{display:block;font-size:11.5px;line-height:1.2;color:rgba(214,226,245,.42);letter-spacing:.03em;font-weight:400;white-space:nowrap}</style>
+<script>/* 12/21 시안: 고정 틀 안(fit=1)에서는 첫 화면 글 칸을 조금 줄여 메뉴 '홈'이 큰 제목 왼쪽 선에 오게 함. 비밀 유지 문장 밑 영어 한 줄 */
+if(/[?&]fit=1/.test(location.search))document.documentElement.classList.add('fit');
+(function(){var p=document.querySelector('.secret .wrap>p');if(!p||p.parentNode.classList.contains('sct'))return;var d=document.createElement('div');d.className='sct';p.parentNode.insertBefore(d,p);d.appendChild(p);var m=document.createElement('small');m.textContent='Confidentiality is not a promise. It is the duty of a government-registered company.';d.appendChild(m)})()</script>
 <script id="pc1221js">/* 12/21 시안: 오른쪽 칸 = 윗선은 정부 등록 배지, 아랫선은 앱 핵심 기능 보기 줄, 왼쪽은 글 칸 끝+28, 오른쪽은 ADMIN ONLY 끝. 영상 칸이 남는 자리를 다 채움(QR 줄은 얇게 고정) */
 (function(){var QH=64,busy=0;function q(s){return document.querySelector(s)}
 function sp(e,k,v){e.style.setProperty(k,v,'important')}
