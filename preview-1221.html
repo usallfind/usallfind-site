@@ -463,10 +463,10 @@ html body .hero .sublinks.fitR{justify-content:space-between;flex-wrap:nowrap;co
 /* 전화 상담 줄·링크 줄 오른쪽 끝 = 47편 칸 오른쪽 끝 */
 function fit(){var v=document.querySelector('.trust .vB'),els=[document.querySelector('.hero .btns'),document.querySelector('.hero .sublinks')];els.forEach(function(e){if(e){e.style.removeProperty('width');e.classList.remove('fitR')}});if(innerWidth<1024||!v)return;var R=v.getBoundingClientRect().right;els.forEach(function(e){if(!e)return;var r=e.getBoundingClientRect(),z=e.offsetWidth?r.width/e.offsetWidth:1;if(R-r.left<100)return;e.style.setProperty('width',((R-r.left)/z)+'px','important');e.style.setProperty('box-sizing','border-box');if(e.classList.contains('sublinks'))e.classList.add('fitR')})}
 var t,t2,t3;function later(){clearTimeout(t);clearTimeout(t2);clearTimeout(t3);t=setTimeout(fit,120);t2=setTimeout(fit,650);t3=setTimeout(fit,1400)}
-addEventListener('resize',later);if(document.readyState==='complete')later();else addEventListener('load',later);setTimeout(fit,900);setTimeout(fit,1800);document.fonts&&document.fonts.ready.then(later)})();</script><script src="a/eqcount.js?v=1220c"></script><style id="pc1221">/* 12/21 시안: 머리글 전화번호 빼고 인스타, 메뉴 줄 위로, 로고·바닥글 왼쪽 선 맞춤, 오른쪽 영상 크게 + QR 얇게(크기별로 같은 모양) */
+addEventListener('resize',later);if(document.readyState==='complete')later();else addEventListener('load',later);setTimeout(fit,900);setTimeout(fit,1800);document.fonts&&document.fonts.ready.then(later)})();</script><script src="a/eqcount.js?v=1220c"></script><style id="pc1221">/* 12/21 시안: 머리글 전화번호 빼고 인스타, 메뉴 줄을 로고 쪽으로, 로고·바닥글 왼쪽 선 맞춤, 오른쪽 영상 크게 + QR 얇게(크기별로 같은 모양) */
 @media(min-width:1024px){
-html body .hd .tel{display:none!important}
-html body .hd .wrap{height:62px!important}
+html body header.hd a.tel{display:none!important}
+html body .hd .wrap .nav{margin-left:56px!important}html body .hd .wrap .yt:not(.ig){margin-left:auto!important}
 html body .hd .yt.ig:hover{border-color:#E1306C}
 html body .hero>.hvid .hv1{aspect-ratio:auto!important;height:auto;overflow:hidden;position:relative}
 html body .hero>.hvid .hv1 video{width:100%!important;height:100%!important;object-fit:cover;display:block}
