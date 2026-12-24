@@ -1,0 +1,4 @@
+/* 빛 안개 바탕 (폰 첫 화면, 2026-12-25) */
+body .hcopy{background:transparent!important}
+body .appbtn,body .af-tg{background:linear-gradient(160deg,rgba(96,156,240,.24),rgba(70,126,214,.12))!important;border-color:rgba(150,200,255,.5)!important}
+#calmbg{position:absolute;left:0;right:0;z-index:-1;pointer-events:none;background:linear-gradient(#0A1A31,rgba(10,26,49,0)) left 0 bottom 460px/100% 100px no-repeat,url(calm-m.webp?v=1) center bottom/100% 560px no-repeat,#0A1A31}

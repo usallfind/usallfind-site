@@ -1,0 +1,25 @@
+/* 빛 안개 바탕 + 볼 곳만 또렷하게 (PC 첫 화면, 2026-12-25) */
+html:not(.stg) body{background:#07101E!important}
+html:not(.stg) body .hero{background:url(calm-pc.webp?v=1) center top/cover no-repeat!important}
+html:not(.stg) body .hero .tgo.tgo.tgo{background:linear-gradient(160deg,rgba(96,156,240,.17),rgba(70,126,214,.08))!important;border-color:rgba(150,200,255,.36)!important;box-shadow:inset 0 1px 0 rgba(200,228,255,.12)!important}
+html:not(.stg) body .hero .hfq,html:not(.stg) body .hero .pcapp,html:not(.stg) body .hero .hsh,html:not(.stg) body .hero .rgp{background:linear-gradient(160deg,rgba(96,156,240,.18),rgba(70,126,214,.09))!important;border-color:rgba(150,200,255,.36)!important}
+html:not(.stg) body .hero .tlk>span:not(.tkw){font-size:17px!important;color:#E3ECF7!important}
+html:not(.stg) body .hero .tlk .tap{font-size:16px!important;color:#C4E0FB!important}
+html:not(.stg) body .hero .tk{font-size:16px!important;color:#E3ECF7!important}
+html:not(.stg) body .hero .tnew i{font-size:13px!important}
+html:not(.stg) body .hero .rgp .rt span{font-size:14px!important}
+html:not(.stg) body .hero .rgp .rt span:last-child{color:#C9D6E6!important}
+html:not(.stg) body .hero .rgp .q13{font-size:15px!important}
+html:not(.stg) body .hero .eqa,html:not(.stg) body .hero .eqb{font-size:18px!important;line-height:1.4!important;color:#E1E7F0!important}
+html:not(.stg) body .hero .pcapp b{font-size:18px!important}
+html:not(.stg) body .hero .pcapp small{font-size:14.5px!important;line-height:1.35!important;color:#D3E0EF!important}
+html:not(.stg) body .hero .hsh small{font-size:16px!important}
+html:not(.stg) body .hero .hsh .hdemo{font-size:12px!important}
+html:not(.stg) body .hero .hft{font-size:13px!important;color:#EAF2FB!important}
+html:not(.stg) body .hero .hfl{font-size:13px!important}
+html:not(.stg) body .hero .hvc{font-size:16.5px!important;color:#E1E7F0!important}
+html:not(.stg) body .hero .hvc b{font-size:14.5px!important}
+html:not(.stg) body .hero .hsh small{white-space:nowrap}
+html:not(.stg) body .hero .hfq{gap:6px!important;padding-left:10px!important;padding-right:10px!important}
+html:not(.stg) body .hero .hfl{padding-right:6px!important}
+html:not(.stg) body .hero .hfp a{gap:4px!important}
