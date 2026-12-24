@@ -22,7 +22,7 @@ for(i=0;i<nav.length;i++){r=nav[i].getBoundingClientRect();if(r.width&&(!yt||r.r
 var R=yt?yt.getBoundingClientRect().left:H.right-16,w=R-L;
 if(w>=130){var g=document.createElement("div");g.id="xmG";
 g.style.cssText="left:"+(L-H.left)+"px;width:"+w+"px;top:0;height:100%;font-size:"+(pc?18:14)+"px";
-g.innerHTML='<picture class="xt"><source srcset="a/xmas-tree3d.png?v=1" media="(prefers-reduced-motion:reduce)"><img src="a/xmas-tree3d.webp?v=1" alt="" style="display:block;flex:none;max-width:none;width:'+(pc?44:w<180?36:40)+'px!important;height:'+(pc?52:w<180?42:47)+'px!important"></picture><span><b>MERRY CHRISTMAS</b><small>안심하고 보내는 성탄절</small></span>';
+g.innerHTML='<picture class="xt"><img src="a/xmas-tree3d.webp?v=1" alt="" style="display:block;flex:none;max-width:none;width:'+(pc?44:w<180?36:40)+'px!important;height:'+(pc?52:w<180?42:47)+'px!important"></picture><span><b>MERRY CHRISTMAS</b><small>안심하고 보내는 성탄절</small></span>';
 if(!pc&&w<180){g.style.gap="6px";g.querySelector("b").style.letterSpacing=".2px"}hd.appendChild(g)}
 /* 머리글 아래 금색 실선, 빛이 천천히 한 번씩 지나감 */
 var b=document.createElement("div");b.id="xmL";b.setAttribute("aria-hidden","true");b.innerHTML="<i></i>";
