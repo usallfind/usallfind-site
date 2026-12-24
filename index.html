@@ -585,4 +585,4 @@ addEventListener('load',later);[200,600,1300,2500].forEach(function(n){setTimeou
 var bE=0,bO=0;function burst(){bE=Date.now()+1800;if(bO)return;bO=1;(function f(){run();if(Date.now()<bE)requestAnimationFrame(f);else bO=0})()}
 addEventListener('resize',function(){burst();later()});document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.af-tg'))setTimeout(later,350)});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(later);if(document.readyState==='complete')later()})()</script>
-<script src="a/xmas.js?v=1224i" defer></script></body></html>
+<script src="a/xmas.js?v=1224j" defer></script></body></html>

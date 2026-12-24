@@ -27,7 +27,11 @@ if(!pc&&w<180){g.style.gap="6px";g.querySelector("b").style.letterSpacing=".2px"
 /* 머리글 아래 금색 실선, 빛이 천천히 한 번씩 지나감 */
 var b=document.createElement("div");b.id="xmL";b.setAttribute("aria-hidden","true");b.innerHTML="<i></i>";
 hd.appendChild(b)}
-place();setTimeout(place,1500);var z0;addEventListener("resize",function(){clearTimeout(z0);z0=setTimeout(place,300)});
+/* 머리글 버튼 자리가 다 잡힌 뒤에 나타나고, 자리가 바뀌면 다시 맞춤 */
+function key(){var a=logo.getBoundingClientRect(),y=yt?yt.getBoundingClientRect():a;return [innerWidth,a.right,y.left,y.width].map(Math.round).join()}
+var last="",same=0,shown="",n0=0;
+function tick(){var k=key();same=k===last?same+1:0;last=k;if(same>=3&&k!==shown){var first=!shown;shown=k;place();var g=document.getElementById("xmG");if(first&&g&&g.animate)g.animate([{opacity:0},{opacity:1}],600)}else if(shown&&k!==shown){var o=document.getElementById("xmG");if(o)o.style.visibility="hidden"}if(++n0<60)setTimeout(tick,150)}
+setTimeout(tick,900);addEventListener("resize",function(){n0=n0>=60?(setTimeout(tick,150),0):0});
 }
 document.readyState==="complete"?go():addEventListener("load",go);
 })();
