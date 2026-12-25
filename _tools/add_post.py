@@ -78,6 +78,8 @@ s = s.replace('</title>', f'</title><meta name="description" content="{E(re.sub(
 _c = d.get('cat', '') + d.get('ttl', '')
 _lead = '차량 점검' if ('위치추적' in _c or '차량' in _c) else ('도청 점검' if '도청' in _c else '몰래카메라 점검')
 s = re.sub(r'<p>[^<]*점검 상담 내용은 비밀로 지켜집니다', f'<p>{_lead} 상담 내용은 비밀로 지켜집니다', s)
+# 12/25 대표 주소(canonical)는 새 글 주소로
+s = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="https://usallfind.net/{k}">', s, count=1)
 open(f'{k}.html', 'w', encoding='utf-8').write(s)
 
 # 목록
@@ -93,8 +95,8 @@ open('news.html', 'w', encoding='utf-8').write(L)
 
 # 사이트맵 · NEW 날짜
 sm = open('sitemap.xml', encoding='utf-8').read()
-if f'/{k}.html' not in sm:
-    sm = sm.replace('</urlset>', f'<url><loc>https://usallfind.net/{k}.html</loc><lastmod>{today}</lastmod></url>\n</urlset>')
+if f'/{k}</loc>' not in sm:
+    sm = sm.replace('</urlset>', f'<url><loc>https://usallfind.net/{k}</loc><lastmod>{today}</lastmod></url>\n</urlset>')
     open('sitemap.xml', 'w', encoding='utf-8').write(sm)
 nj = open('a/new.js', encoding='utf-8').read()
 nj = re.sub(r"LATEST='[0-9-]+'", f"LATEST='{today}'", nj)
