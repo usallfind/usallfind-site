@@ -529,5 +529,17 @@
    "https://usallfind.net/service.html"
   ],
   "ttl": "몰카 탐지·도청 탐지 전문가가 알려 주는 도청장치 구분법 — 유에스올파인드 현장 탐지 노트"
+ },
+ {
+  "id": "news-87",
+  "date": "2026-12-25",
+  "kind": "case",
+  "event_key": "2024-02 인천 중고차 GPS 판매 후 재절도 (2026-04-23 선고 보도)",
+  "urls": [
+   "https://www.hankyung.com/article/2026042329947",
+   "https://v.daum.net/v/20260423134910697",
+   "https://segye.com/newsView/20260423506158"
+  ],
+  "ttl": "중고차에 위치추적기 달아 팔고, 복사해 둔 열쇠로 다시 가져갔다"
  }
 ]
