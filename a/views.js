@@ -20,9 +20,13 @@
       var el=document.querySelector('[data-cnt]'); if(el&&n!=null) put(el,n);
     }).catch(function(){});
   }else{
+    var t0=document.querySelector('[data-total]'), last=0; try{last=Number(localStorage.getItem('v_total'))||0}catch(e){}
+    if(t0&&last>Number(t0.textContent.replace(/[^0-9]/g,'')))t0.textContent=fmt(last);
     fetch('/api/views').then(function(r){return r.json()}).then(function(d){
       document.querySelectorAll('[data-cnt-id]').forEach(function(el){var v=d.views[el.getAttribute('data-cnt-id')]; if(v!=null) put(el,v)});
-      var t=document.querySelector('[data-total]'); if(t){var sum=0;for(var k in d.views){sum+=Number(d.views[k])||0}t.textContent=fmt(sum)}
+      var t=document.querySelector('[data-total]'); if(t){var sum=0;for(var k in d.views){sum+=Number(d.views[k])||0}sum=Math.max(sum,last);t.textContent=fmt(sum);try{localStorage.setItem('v_total',sum)}catch(e){}}
     }).catch(function(){});
   }
 })();
+// 뒤로 가기로 목록에 돌아오면 숫자를 새로 받음
+addEventListener('pageshow',function(e){if(e.persisted&&!document.body.getAttribute('data-news'))location.reload()});
