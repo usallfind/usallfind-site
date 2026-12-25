@@ -22,7 +22,7 @@
   }else{
     fetch('/api/views').then(function(r){return r.json()}).then(function(d){
       document.querySelectorAll('[data-cnt-id]').forEach(function(el){var v=d.views[el.getAttribute('data-cnt-id')]; if(v!=null) put(el,v)});
-      var t=document.querySelector('[data-total]'); if(t){var sum=0;for(var k in d.views){if(k.indexOf('co-')!==0)sum+=Number(d.views[k])||0}t.textContent=fmt(sum)}
+      var t=document.querySelector('[data-total]'); if(t){var sum=0;for(var k in d.views){sum+=Number(d.views[k])||0}t.textContent=fmt(sum)}
     }).catch(function(){});
   }
 })();
