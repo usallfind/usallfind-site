@@ -18,13 +18,12 @@ const soft=(r,col)=>off(r*2,r*2,x=>{const q=x.createRadialGradient(r,r,0,r,r,r);
 let far,near,top,mist,flake;
 const img=(c,x,y,a=1,w,h)=>{g.globalAlpha=a;g.drawImage(c,x,y,w||c.width/D,h||c.height/D);g.globalAlpha=1};
 // 수묵 원: 가장자리가 불규칙하게 번짐
-const inkDisc=(x,y,r,col,a,crescent)=>off(80,80,c=>{for(let k=0;k<5;k++){const pts=[];for(let i=0;i<=40;i++){const t=i/40*6.283,rr=r+(rnd()-.5)*3.5;pts.push([40+Math.cos(t)*rr,40+Math.sin(t)*rr])}soften(c,1.6,`rgba(${col},${a/3})`,()=>{c.beginPath();pts.forEach(p=>c.lineTo(...p));c.fill()})}if(crescent){c.globalCompositeOperation='destination-out';soften(c,2,'#000',()=>{c.beginPath();c.arc(40+r*.55,40-r*.35,r*.92,0,6.29);c.fill()})}});
-let disc;
+
 const init=k=>{kind=k;R=12345;
  cv=document.createElement('canvas');cv.width=W*D;cv.height=H*D;cv.style.cssText=`position:fixed;left:0;top:0;width:100%;height:${H}px;pointer-events:none;z-index:99999;opacity:.46`;cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);g=cv.getContext('2d');
  const snow=k==='snow';far=ridge(150,95,.16,snow,4);near=ridge(185,75,.20,snow,1.6);top=ridge(175,55,.14,snow,2);
  mist=soft(130,'190,215,245');flake=soft(12,'240,248,255');
- disc=inkDisc(0,0,15,'240,232,200',.8,true);
+ 
  for(let i=0;i<160;i++)P.push({x:rnd()*W,y:rnd()*H,z:rnd(),p:rnd()*6.28});};
 const draw=t=>{g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);
  // 헤더 뒤 먼 산 + 아래 산
@@ -36,7 +35,7 @@ const draw=t=>{g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);
  if(kind==='snow'){for(const p of P.slice(0,90)){const s=3+p.z*p.z*9;img(flake,mod(p.x+Math.sin(t*.5+p.p)*14+t*5,W),mod(p.y+t*(14+p.z*30),H),.18+p.z*.3,s,s)}}
  if(kind==='rain'){g.lineCap='round';for(const p of P.slice(0,70)){const y=mod(p.y+t*(300+p.z*260),H+60)-30,x=mod(p.x-t*55,W),L=16+p.z*24;const q=g.createLinearGradient(x,y,x-L*.16,y+L);q.addColorStop(0,'rgba(190,220,245,0)');q.addColorStop(1,`rgba(190,220,245,${.10+p.z*.20})`);g.strokeStyle=q;g.lineWidth=.6+p.z*1.1;g.beginPath();g.moveTo(x,y);g.lineTo(x-L*.16,y+L);g.stroke()}
    img(mist,mod(t*14,W+300)-280,H-260,.12,360,120)}
- if(kind==='night'){img(mist,150,-60,.09,180,180);img(disc,150,-9,.85);img(mist,mod(120+t*16,W+200)-100,14,.12,150,34);
+ if(kind==='night'){img(mist,mod(120+t*16,W+200)-100,14,.12,150,34);
    for(let i=0;i<30;i++){const p=P[i],s=2+p.z*3;img(flake,p.x,p.y,.10+.25*Math.abs(Math.sin(t*(.6+p.z)+p.p)),s,s)}}
 };
 const start=k=>{
