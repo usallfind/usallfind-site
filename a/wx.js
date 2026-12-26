@@ -51,6 +51,7 @@ const start=k=>{
  const f=document.querySelector('.fi2');
  if(f){const p=document.createElement('p');p.style.cssText='margin:8px 0 0;font-size:11px;color:#7C90AC';p.innerHTML='날씨 정보: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener" style="color:inherit">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>';f.after(p)}
 };
+addEventListener('hashchange',()=>{if(/^#wx-/.test(location.hash))location.reload()});
 const m=/^#wx-(\w+)$/.exec(location.hash);
 if(m)start(m[1]);
 else fetch('/wx').then(r=>r.ok?r.json():null).then(j=>{if(j&&j.k)start(j.k)}).catch(()=>{});
