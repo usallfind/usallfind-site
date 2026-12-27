@@ -51,7 +51,7 @@ const start=k=>{
  // 출처 표시(MET Norway 이용 조건)
  const f=document.querySelector('.fi2');
  const pf=!f&&document.querySelector('footer.ftx');
- if(pf){const p=document.createElement('div');p.style.cssText='font-size:10.5px;color:#7C90AC;margin-top:2px';p.innerHTML='날씨 정보: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener" style="color:inherit">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>';pf.appendChild(p)}
+ if(pf){const p=document.createElement('span');p.style.cssText='color:#7C90AC;margin-left:8px';p.innerHTML='날씨 <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener" style="color:inherit">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>';(pf.querySelector('.ft2')||pf).appendChild(p)}
  if(f){const p=document.createElement('p');p.style.cssText='margin:8px 0 0;font-size:11px;color:#7C90AC';p.innerHTML='날씨 정보: <a href="https://api.met.no/weatherapi/locationforecast/2.0/documentation" target="_blank" rel="noopener" style="color:inherit">MET Norway</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener" style="color:inherit">CC BY 4.0</a>';f.after(p)}
 };
 addEventListener('hashchange',()=>{if(/^#wx-/.test(location.hash))location.reload()});
