@@ -427,7 +427,7 @@ html body .thr .hint{margin:0 0 8px!important;text-align:right!important;color:#
 
 <!-- 1. 첫 화면: 영상 + 겹친 문구 -->
 <div class="hero">
-<video preload="metadata" id="v" autoplay muted loop playsinline poster="a/v6-poster.webp?v=1643" src="a/v6.mp4?v=1643"></video>
+<video preload="metadata" id="v" autoplay muted loop playsinline poster="a/v6-poster.webp?v=1643" src="a/v6.mp4?v=1643"></video><script>/* 첫 화면 영상: 하루씩 번갈아(한국 날짜). 2026-12-27은 델타X 시연 */(function(){var d=Math.floor((Date.now()+324e5)/864e5);if(d%2!==0)return;var v=document.getElementById('v');v.poster='a/m-deltax-poster.webp';v.src='a/m-deltax.mp4';v.style.objectPosition='center';document.addEventListener('DOMContentLoaded',function(){var e=document.querySelector('.epb');if(e){e.querySelector('b').textContent='몰카 탐지';e.querySelector('span').textContent='실제 몰카 4대, 델타X 자체 시연 영상'}})})();</script>
 <div class="scanline"></div><div class="brk b1"></div><div class="brk b2"></div><div class="shade"></div>
 <button id="snd">🔊 소리 켜기</button>
 </div>
