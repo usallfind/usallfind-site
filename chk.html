@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>점검</title><style>body{margin:0;background:#888;display:flex;gap:14px;align-items:flex-start}iframe{border:0;background:#fff;flex:none}#o{position:fixed;left:0;top:0;background:#fff;color:#000;font:13px monospace;z-index:9;max-width:900px;white-space:pre-wrap}</style><div id="o"></div><script>
+var q=new URLSearchParams(location.search),u=q.get('u'),ws=(q.get('w')||'360,390,412').split(','),H=+q.get('h')||0,y=+q.get('y')||0;
+ws.forEach(function(w){var f=document.createElement('iframe');f.width=w;f.height=H||900;f.src=u;document.body.appendChild(f);f.onload=function(){setTimeout(function(){var d=f.contentDocument,W=+w,bad=[];d.querySelectorAll('body *').forEach(function(e){var r=e.getBoundingClientRect();if(!r.width||!r.height)return;var c=f.contentWindow.getComputedStyle(e);if(c.position==='fixed')return;
+if((e.scrollWidth>e.clientWidth+1&&c.overflowX!=='auto'&&c.overflowX!=='scroll'&&e.clientWidth>0&&c.display!=='inline'))bad.push(e.tagName+'.'+(e.className.baseVal||e.className)+' '+e.scrollWidth+'>'+e.clientWidth+' '+(e.textContent||'').trim().slice(0,20))});
+if(q.get('m'))document.getElementById('o').textContent+=w+': 문서폭 '+d.documentElement.scrollWidth+' 높이 '+d.documentElement.scrollHeight+'\n'+bad.slice(0,14).join('\n')+'\n';
+if(!H)f.height=d.documentElement.scrollHeight;if(y)f.contentWindow.scrollTo(0,y);if(q.get('js'))f.contentWindow.eval(q.get('js'))},1800)}})
+</script>
