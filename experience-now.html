@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ko"><head><script async src="https://www.googletagmanager.com/gtag/js?id=G-Q02BC18EFB"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-Q02BC18EFB");</script><meta name="color-scheme" content="dark"><meta name="theme-color" content="#0D1E38"><meta charset="utf-8"><link rel="canonical" href="https://usallfind.net/experience"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1분 탐지 체험 · 유에스올파인드</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#E7E5DE;font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",Roboto,sans-serif;display:flex;justify-content:center;padding:20px 0}
+.ph{width:360px;border:7px solid #14376C;border-radius:28px;overflow:hidden;background:#0D1E38}
+.serif{font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyungjo","Batang",serif;font-weight:500}
+.muted{color:#A9BED6}.gold{color:#86C9F4}
+.locs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 14px 12px}
+.loc{border:1px solid #1E3F6E;color:#A9BED6;background:transparent;padding:9px 2px;font-size:13px;cursor:pointer;font-family:inherit}
+.loc.on{background:#2A5A8E;color:#EAF1F8;border-color:#2A5A8E}
+/* ---- 실제 앱 화면 재현 ---- */
+.app{--g:#3ddc84;--y:#FFC21A;--r:#E5484D;--b:#4FA3FF;margin:0 10px;background:#081221;border:4px solid var(--g);border-radius:26px;padding:12px 10px 14px;transition:border-color .3s;color:#EAF1F8}
+.app.scan{border-color:var(--y)}.app.alert{border-color:var(--r)}
+.top{display:flex;align-items:center;gap:10px}
+.logo{width:62px;height:44px;background:#EAF1F8;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.logo b{color:#1D78C9;font-size:11px;letter-spacing:.3px}
+.ttl b{display:block;color:var(--g);font-size:19px;font-weight:800;letter-spacing:.5px;line-height:1.1}
+.ttl span{font-size:11px;color:#A9BED6;letter-spacing:1px}
+.pill{margin-left:auto;border:2px solid #444;border-radius:20px;padding:5px 11px;font-size:13px;font-weight:700;color:#A9BED6}
+.app.scan .pill,.app.alert .pill{border-color:var(--g);color:var(--g)}
+.radar{position:relative;height:200px;margin-top:10px;border:2px solid #1D6E45;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 50%,#062a1a 0,#020d08 70%)}
+.app.scan .radar{border-color:var(--y)}.app.alert .radar{border-color:var(--r)}
+.rg{position:absolute;left:50%;top:50%;border:1px solid #1D9E75;border-radius:50%;transform:translate(-50%,-50%)}
+.ax{position:absolute;background:#0F5A3A}
+.sweep{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;background:conic-gradient(from 0deg,rgba(61,220,132,.55),rgba(61,220,132,0) 70deg,transparent 360deg);display:none;animation:sp 2.4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.num{position:absolute;display:flex;align-items:center;gap:6px;font-weight:800}
+.num i{font-style:normal;font-size:40px;line-height:1}
+.num em{font-style:normal;font-size:15px;color:#EAF1F8}
+.lbl{position:absolute;font-size:10px;color:#3ddc84;font-family:monospace}
+.blip{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--b)}
+.blip.su{width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--y);box-shadow:0 0 0 5px rgba(255,194,26,.25)}
+.blip.al{width:14px;height:14px;margin:-7px 0 0 -7px;background:var(--r);box-shadow:0 0 0 5px rgba(229,72,77,.3);animation:pu 1s infinite}
+@keyframes pu{50%{box-shadow:0 0 0 10px rgba(229,72,77,0)}}
+.time{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:12px;font-weight:700;font-family:monospace;display:none}
+.msg{margin-top:10px;border:2px solid var(--y);border-radius:14px;background:#1d1600;padding:9px 11px;display:none}
+.msg b{color:var(--y);font-size:13px;display:block}.msg span{color:#A9BED6;font-size:11px}
+.app.alert .msg{border-color:var(--r);background:#2a0b0c}.app.alert .msg b{color:#ff8a8d}
+.exam{margin-top:10px;border:1px solid #14376C;border-radius:14px;padding:9px 11px;display:flex;align-items:center;background:#0b0f14}
+.exam b{font-size:14px;display:block}.exam span{font-size:10px;color:#A9BED6}
+.tg{margin-left:auto;width:44px;height:24px;border-radius:12px;background:#ddd;position:relative}.tg:after{content:"";position:absolute;left:4px;top:4px;width:16px;height:16px;border-radius:50%;background:#666}
+.start{display:block;width:100%;margin-top:10px;background:var(--g);color:#06180e;border:0;border-radius:22px;padding:10px;font-weight:800;font-size:17px;cursor:pointer;font-family:inherit}
+.start small{display:block;font-size:11px;font-weight:600}
+.btns{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:7px}
+.btns div{border:2px solid #1D6E45;border-radius:16px;text-align:center;padding:5px 0;color:var(--g);font-size:12px;font-weight:700;line-height:1.2}
+.btns div small{display:block;font-size:9px}
+.btns div.rs{border-color:#7a2a2c;color:#ff7b7e}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:7px}
+.chip{border:2px solid #14376C;border-radius:16px;text-align:center;padding:7px 0;font-size:12px;font-weight:700;color:#A9BED6;cursor:pointer;background:transparent;font-family:inherit}
+.chip.on{border-color:var(--g);color:var(--g);background:#0b2a1b}
+.hint{font-size:11px;color:#A9BED6;margin:8px 2px 0}
+.list{margin-top:6px}
+.it{display:flex;align-items:center;gap:8px;border:2px solid #14376C;border-radius:16px;padding:8px 10px;margin-top:6px;animation:in .3s}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+.it.su{border-color:#8a6a00;background:#1d1600}.it.al{border-color:#9b2a2e;background:#2a0b0c}
+.ic{width:30px;height:30px;border-radius:50%;border:1px solid #5F5E5A;display:flex;align-items:center;justify-content:center;font-size:11px;color:#A9BED6}
+.it.su .ic{border-color:#8a6a00;color:var(--y)}.it.al .ic{border-color:#9b2a2e;color:#ff8a8d}
+.bd{font-size:11px;font-weight:800;padding:4px 7px;border-radius:8px}
+.bd.su{background:var(--y);color:#3a2a00}.bd.al{background:var(--r);color:#EAF1F8}.bd.ok{background:#14385f;color:#9cc8ff}
+.nm{flex:1;min-width:0}.nm b{display:block;font-size:13px}.nm span{font-size:10px;color:#A9BED6}
+.sig{display:flex;align-items:flex-end;gap:2px;height:16px}.sig i{width:4px;background:#444;display:block}
+.none{font-size:13px;color:#EAF1F8;margin:10px 2px 2px}
+.app{position:relative}
+.demo-bar{background:repeating-linear-gradient(135deg,#FFC21A 0 10px,#1d1600 10px 20px);border-radius:10px;padding:2px;margin-bottom:10px}
+.demo-bar div{background:#1d1600;border-radius:8px;text-align:center;padding:5px;font-size:12px;font-weight:800;color:#FFC21A}
+.wm{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:22px;z-index:5}
+.wm span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-28deg);white-space:nowrap;font-size:46px;font-weight:900;color:rgba(255,194,26,.10);letter-spacing:4px}
+.wm span.w2{top:22%}.wm span.w3{top:80%}
+.demotag{font-size:10px;font-weight:800;background:#FFC21A;color:#3a2a00;border-radius:6px;padding:2px 5px;margin-left:4px}
+.end{margin:14px 14px 0;border:1px solid #2A5A8E;padding:14px;text-align:center;display:none}
+.fix{display:flex;border-top:1px solid #1E3F6E;margin-top:16px}.fix div{flex:1;text-align:center;padding:13px;font-size:14px}
+
+/* ===== 2312 새 디자인(실제 앱 사진 기준) ===== */
+.app{background:#000;border:3px solid #3DE08A;border-radius:28px;overflow:hidden;--o:#FF9F2E}
+.app.scan{border-color:#3DE08A}.app.alert{border-color:#3DE08A}
+.app.flash{animation:fl .6s ease-out}@keyframes fl{30%{border-color:#FF9F2E;box-shadow:0 0 0 4px rgba(255,159,46,.45) inset}}
+.logo{background:#fff}.pill{border-color:#4a5560;color:#cdd6df}.app.scan .pill,.app.alert .pill{border-color:#3DE08A;color:#3DE08A}
+.sb2{display:flex;justify-content:space-between;align-items:center;margin-top:9px;background:#0d1210;border-radius:8px;padding:7px 10px;font-size:11.5px;color:#9aa8b8}
+.sb2 i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3DE08A;margin-right:5px}.sb2 i.stb{background:none;border:1.5px solid #9aa8b8}.sb2 .tmc{color:#3DE08A}
+.radar{border-color:#1d7a4c;background:radial-gradient(circle at 50% 50%,#08301d 0,#020d08 72%)}.app.scan .radar,.app.alert .radar{border-color:#1d7a4c}
+.msg{border:2px solid #1d7a4c;background:#06140d}.msg b{color:#3DE08A}.app.alert .msg{border-color:#1d7a4c;background:#06140d}.app.alert .msg b{color:#3DE08A}
+.start{background:linear-gradient(#4de8a0,#27b672);color:#04150c}
+.btns div{border-color:#1d7a4c;background:#07100b;color:#EAF1F8}.btns div.rs{border-color:#8a3436;color:#ff7b7e}
+.chip{border-color:#1d7a4c;color:#EAF1F8;background:#0a120e}.chip.on{background:#2fd887;color:#04150c;border-color:#2fd887}
+.it{background:#050a07;border-color:#1d3a2c}.it.su{border-color:#8a6a00;background:#1a1400}.it.al{border-color:#9b2a2e;background:#1e0809}
+.spyb{position:absolute;right:11px;bottom:22px;display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:#EAF1F8;background:none;border:0;cursor:pointer;font-family:inherit;padding:2px;z-index:3}
+.spyb:before{content:"";width:12px;height:10px;border:2px solid #3DE08A;border-radius:3px;display:inline-block}
+.spyb.glow{position:absolute!important;outline:3px solid #B5DDF8;outline-offset:3px;border-radius:8px;text-shadow:0 0 12px #3DE08A}
+.sp{display:none}.app.spy-on .sp{display:block}.app.spy-on .nrm{display:none}
+.win{position:relative;height:196px;margin-top:9px;border:2px solid #1d7a4c;border-radius:16px;overflow:hidden;background:#04110a}
+.win .ln{position:absolute;left:0;right:0;height:32px;display:flex;align-items:center;padding:0 14px;font-size:14px;color:#bcd0c4;white-space:nowrap;overflow:hidden}
+.win .ln small{margin-left:8px;color:#5f7a6b;font-size:10.5px}.win .ln.c{color:#EAF1F8;font-weight:700}
+.win.hit .ln.c{background:rgba(255,159,46,.22);color:#ffb766;font-size:19px;font-weight:800;height:40px;box-shadow:0 0 0 2px #FF9F2E inset}
+.win:after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,transparent,#3DE08A,transparent);margin-top:-1px;box-shadow:0 0 12px #3DE08A}.win.hit:after{opacity:0}
+.win .fade{position:absolute;left:0;right:0;height:56px;pointer-events:none}.win .f1{top:0;background:linear-gradient(#04110a,transparent)}.win .f2{bottom:0;background:linear-gradient(transparent,#04110a)}
+.cnt{display:flex;justify-content:space-between;align-items:center;margin-top:9px;font-size:14px}.cnt b{color:#3DE08A}.cnt .nz{color:#FF9F2E;font-weight:800}
+.pb{height:5px;background:#0f2a1d;border-radius:3px;margin-top:6px;overflow:hidden}.pb i{display:block;height:100%;width:0;background:#3DE08A}
+.stamp{display:none;position:absolute;inset:0;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:10px;background:#04110a}
+.win.fin .stamp{display:flex}.win.fin .ln,.win.fin:after,.win.fin .fade{display:none}
+.stp{border:4px solid #FF9F2E;color:#FF9F2E;border-radius:14px;padding:6px 18px;font-size:27px;font-weight:900;transform:rotate(-4deg);animation:pop .45s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{0%{transform:scale(2.2) rotate(-4deg);opacity:0}100%{transform:scale(1) rotate(-4deg);opacity:1}}
+.stn{font-size:12.5px;color:#d5dde4;margin-top:12px;line-height:1.45}
+.two{display:none;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}.two.on{display:grid}
+.two div{border:2px solid #1d7a4c;border-radius:14px;text-align:center;padding:9px 4px;background:#07100b}.two small{display:block;font-size:11px;color:#9aa8b8}.two b{font-size:22px;color:#EAF1F8}
+.it.or{border-color:#a8641a;background:#1c1204}.bd.or{background:#FF9F2E;color:#2a1600}
+.skip{display:none;margin:9px auto 0;background:none;border:1px solid #3a4a58;color:#cfd8e0;border-radius:999px;padding:7px 18px;font-size:13px;cursor:pointer;font-family:inherit}.app.spy-on .skip{display:block}
+.promo{margin:0 0 12px;text-align:left}.ph1{color:#EAF1F8;font-size:15px;font-weight:700;line-height:1.5;margin:0 0 10px}
+.stp2{display:grid;gap:8px}.stp2>div{display:flex;gap:10px;align-items:flex-start;background:#0b1c36;border-radius:12px;padding:10px 12px}
+.stp2 i{font-style:normal;flex:none;width:24px;height:24px;border-radius:50%;background:#FF9F2E;color:#2a1600;font-weight:800;display:grid;place-items:center;font-size:13px}
+.stp2 b{display:block;font-size:14px;color:#EAF1F8}.stp2 span{font-size:12.5px;color:#A9BED6;line-height:1.5}
+@media (prefers-reduced-motion:reduce){.stp,.sweep{animation:none}}
+</style><link rel="stylesheet" href="a/type.css"><link rel="stylesheet" href="a/r3d-logo2.css?v=2312"><style>
+.spyb{right:8px!important;bottom:26px!important;padding:6px 12px 6px 10px!important;border:2px solid #FF9F2E!important;border-radius:999px!important;background:#2a1600!important;color:#FFC27A!important;font-size:14px!important;font-weight:800!important;animation:spyp 1.4s ease-in-out infinite}
+.spyb:before{border-color:#FF9F2E!important}
+.spyb:after{content:"▶ 눌러 보세요";position:absolute;right:0;top:-24px;white-space:nowrap;font-size:11px;font-weight:800;color:#2a1600;background:#FF9F2E;border-radius:6px;padding:2px 7px}
+@keyframes spyp{50%{box-shadow:0 0 0 7px rgba(255,159,46,.0),0 0 18px rgba(255,159,46,.8)}0%,100%{box-shadow:0 0 0 0 rgba(255,159,46,.6)}}
+.app.spy-on .spyb{display:none}.spyb.glow:after{display:none}.spyb.glow{animation:none}
+</style><style>.pill{white-space:nowrap;display:flex;align-items:center;gap:4px;padding:5px 11px;line-height:1.1;font-size:13px}.top{align-items:center}.ttl{line-height:1.15}.ttl b{line-height:1.1}.ttl span{display:block;margin-top:3px}.chip{white-space:nowrap;padding:8px 0;font-size:12.5px}.start{padding:9px;line-height:1.15}</style><style>.nrm .list{padding-bottom:170px;margin-top:10px;background:url(a/s3/app-logo-bg.webp) center bottom 8px/auto 150px no-repeat}</style><link rel="stylesheet" href="a/tone1221.css?v=3"><script src="a/tone1221.js?v=2" defer></script><script src="a/pchead1221.js?v=3" defer></script></head><body><a href="index.html" style="position:fixed;left:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 14px;font-size:13px;text-decoration:none">‹ 홈으로</a><div class="ph">
+<div style="padding:11px 14px;border-bottom:1px solid #1E3F6E;color:#A9BED6;font-size:12px;display:flex;justify-content:space-between"><a id="hback" href="index.html" style="color:inherit;text-decoration:none;cursor:pointer">← 탐지 체험</a><span style="border:1px solid #1E3F6E;color:#86C9F4;padding:1px 8px;font-size:11px">시연</span></div>
+<div style="padding:18px 16px 12px;text-align:center">
+<p class="serif" style="color:#EAF1F8;font-size:20px;margin:0 0 6px">실제 점검 앱으로 체험해 보세요</p>
+<p class="muted" style="font-size:12px;margin:0">장소를 고르고 <span style="color:#3ddc84">스캔 시작</span>을 누르세요</p></div>
+<div class="locs"><button class="loc" data-k="0">숙박업소 객실</button><button class="loc" data-k="1">차량</button><button class="loc" data-k="2">회의실</button></div>
+
+<div class="app" id="app">
+<div class="top"><div class="logo"><svg width="16" height="20" viewBox="0 0 120 160"><path d="M60 8 C72 16 88 18 100 10 L114 26 C108 56 112 84 116 98 C112 128 90 146 60 158 C30 146 8 128 4 98 C8 84 12 56 6 26 L20 10 C32 18 48 16 60 8 Z" fill="none" stroke="#1D78C9" stroke-width="12"/><circle cx="60" cy="68" r="10" fill="#86C9F4"/></svg><b>ALLFIND</b></div>
+<div class="ttl"><b>USALLFIND</b><span>RF DETECTOR</span></div><div class="pill" id="pill">○ IDLE</div></div>
+<div class="nrm"><div class="sb2"><span><i></i>GPS</span><span>BAT 100%</span><span><i class="stb"></i>STBY</span><span class="tmc">22:30:00</span></div>
+<div class="radar">
+<div class="rg" style="width:56px;height:56px"></div><div class="rg" style="width:140px;height:140px"></div><div class="rg" style="width:300px;height:230px;border-style:dashed;border-color:#0F6E56"></div>
+<div class="ax" style="left:0;right:0;top:50%;height:1px"></div><div class="ax" style="top:0;bottom:0;left:50%;width:1px"></div>
+<div class="sweep" id="sw"></div><div id="dots"></div>
+<div style="position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#3ddc84"></div>
+<span class="lbl" style="left:calc(50% + 6px);top:92px">NEAR</span><span class="lbl" style="right:8px;top:92px">5m&nbsp;&nbsp;FAR</span>
+<div class="num" style="left:14px;top:10px"><i id="na" style="color:#E5484D">0</i><em>경보</em></div>
+<div class="num" style="left:14px;top:58px"><i id="ns" style="color:#FFC21A">0</i><em>의심</em></div>
+<div class="num" style="right:14px;top:10px"><i id="no" style="color:#4FA3FF">0</i><em>안정</em></div>
+<button class="spyb" id="spyb" type="button">스파이앱 검사</button><div class="time" id="tm">스캔 00:00 · 남은 시간 00:10</div></div>
+<div class="msg" id="msg"><b id="mt">스캔 중 (Scanning · 스캐닝) · 지금까지 경보 0 · 의심 0</b><span id="ms">신호를 분류하고 있습니다</span></div>
+<button class="start" id="go">스캔 시작<small>START SCAN</small></button>
+<div class="btns"><div>장소 저장<small>SAVE</small></div><div>불러오기<small>LOAD</small></div><div>결과저장<small>EXPORT</small></div><div class="rs">초기화<small>RESET</small></div></div>
+<div class="chips"><button class="chip on" data-f="chk">Check <span id="c0">0</span></button><button class="chip" data-f="BT">BT <span id="c1">0</span></button><button class="chip" data-f="WiFi">WiFi <span id="c2">0</span></button><button class="chip" data-f="LAN">LAN <span id="c3">0</span></button></div>
+<p class="hint" id="hint">요주의 (Check · 체크, 살펴볼 것) · 의심 이상만 표시</p>
+<div class="list" id="list"><p class="none">의심 항목 없음 (None · 넌) · 모두 안정입니다</p></div>
+</div><div class="sp" id="sp"><div class="win" id="win"><div class="fade f1"></div><div class="fade f2"></div><div class="stamp"><div class="stp" id="stp">확인 필요 3건</div><div class="stn">스파이앱이라는 뜻이 아닙니다.<br>점검자가 확인할 앱입니다.</div></div></div>
+<div class="cnt"><span id="cn"><b>0</b> / 189개 확인</span><span class="nz" id="nz">확인 필요 0</span></div><div class="pb"><i id="pbi"></i></div>
+<div class="two" id="two"><div><small>확인한 앱</small><b>189</b></div><div><small>이상 없음</small><b id="two2">186</b></div></div>
+<div class="list" id="sl"></div></div>
+<p class="hint" style="margin-top:10px;color:#86C9F4">※ 앱은 신호 세기로 대략의 거리만 알려 줍니다. 정확한 숨은 위치는 탐지 요원이 전문 장비로 찾아냅니다.</p>
+</div>
+
+<div class="end" id="end">
+<p style="color:#EAF1F8;font-size:16px;margin:0 0 4px" id="endt"></p>
+<p id="endalert" style="display:none;color:#FFB4B4;font-size:16px;font-weight:700;margin:0 0 8px">실제라면 바로 점검이 필요한 상황입니다</p>
+<p class="muted" style="font-size:14px;margin:0 0 12px">의심 신호는 전문 장비로 정확한 위치를 찾아야 합니다</p>
+<div class="promo"><p class="ph1">앱으로 먼저 확인하고, 의심되면 회사에서 폰을 직접 연결해 정밀 점검합니다.</p>
+<div class="stp2"><div><i>1</i><span><b>앱 검사 · 손님이 먼저 보는 1차 확인</b>확인이 필요한 앱을 표시해 드립니다. 최종 판단은 점검자가 합니다.</span></div><div><i>2</i><span><b>회사 방문 · 정밀 점검</b>폰을 연결해 전문 점검자가 직접 확인합니다.</span></div></div></div>
+<a id="again" href="experience.html" style="display:block;text-decoration:none;text-align:center;background:#86C9F4;color:#0D1E38;font-weight:800;padding:14px;font-size:17px;border-radius:12px">다른 장소 체험하기</a>
+<a id="kcta" href="https://pf.kakao.com/_MvVxmX/chat" target="_blank" rel="noopener" style="display:block;text-decoration:none;text-align:center;margin-top:10px;border:1px solid #2A5A8E;color:#9AD1FF;font-weight:600;padding:8px;font-size:15px;border-radius:10px">카톡으로 점검 상담</a></div>
+<p class="muted" style="font-size:11px;text-align:center;line-height:1.7;margin:16px 16px 0">시연 화면입니다 · 실제 주변 기기를 검사하지 않습니다<br>실제 점검은 오스코 그린 등 전문 장비로 현장에서 진행합니다</p>
+<div class="fix"><div style="color:#86C9F4;border-right:1px solid #1E3F6E"><svg class="phi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> 전화</div><div style="background:#2A5A8E;color:#EAF1F8">💬 카톡 상담</div></div>
+</div>
+<script>
+const P=[
+ {name:'객실',items:[['ok','스마트TV','WiFi',50,'약 3m (-62)'],['ok','객실 공유기','WiFi',30,'약 2m (-55)'],['su','이어폰','BT',85,'제조사 미확인 · 멀리 10m 이상 (-92)'],['ok','블루투스 스피커','BT',70,'약 4m (-70)'],['al','카메라 의심 와이파이 기기 (이름: IPCAM_3F21)','WiFi',22,'제조사 미확인 · 약 1m (-41)'],['ok','휴대폰','BT',90,'멀리 (-88)']]},
+ {name:'차량',items:[['ok','차량 오디오','BT',30,'약 1m (-50)'],['ok','블랙박스','WiFi',25,'약 1m (-48)'],['su','추적 태그 (에어태그형)','BT',60,'제조사 미확인 · 약 3m (-71)'],['al','추적기 의심 블루투스 신호','BT',40,'제조사 미확인 · 약 2m (-63)'],['ok','휴대폰','BT',80,'약 6m (-79)']]},
+ {name:'회의실',items:[['ok','회의실 공유기','WiFi',40,'약 3m (-58)'],['ok','노트북','WiFi',55,'약 4m (-66)'],['su','스마트워치','BT',65,'제조사 미확인 · 약 5m (-74)'],['ok','프린터','LAN',75,'같은 네트워크'],['su','이름 없는 카메라','LAN',35,'같은 네트워크 · 제조사 확인 필요'],['ok','무선 마이크','BT',85,'약 8m (-81)']]}];
+const $=i=>document.getElementById(i);let k=0,tm=null,found=[],filt='chk';
+function halt(){if(!tm)return false;clearInterval(tm);tm=null;window.__expNoDone=true;finish(true);return true}
+function instant(){reset();found=P[k].items.slice();const c={al:0,su:0,ok:0},ct={BT:0,WiFi:0,LAN:0};found.forEach(f=>{c[f[0]]++;ct[f[2]]++});$('na').textContent=c.al;$('ns').textContent=c.su;$('no').textContent=c.ok;$('c0').textContent=c.al+c.su;$('c1').textContent=ct.BT;$('c2').textContent=ct.WiFi;$('c3').textContent=ct.LAN;draw();finish(false)}
+window.__expHalt=halt;window.__expInstant=instant;
+document.addEventListener('click',e=>{if(!tm)return;const t=e.target.closest&&e.target.closest('button,a,.chip,.btns div,.it,.exam');if(!t||t.id==='go'||t.id==='sfx'||t.classList.contains('loc'))return;halt()},true);
+document.querySelectorAll('.loc').forEach(b=>b.onclick=()=>{if(tm){clearInterval(tm);tm=null;window.__expNoDone=true;}document.querySelectorAll('.loc').forEach(x=>x.classList.remove('on'));b.classList.add('on');k=+b.dataset.k;reset();});
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');filt=b.dataset.f;draw();});
+function reset(){found=[];$('dots').innerHTML='';['na','ns','no','c0','c1','c2','c3'].forEach(i=>$(i).textContent=0);$('app').className='app';$('pill').textContent='○ IDLE';$('msg').style.display='none';$('tm').style.display='none';$('end').style.display='none';$('go').innerHTML='스캔 시작<small>START SCAN</small>';draw();}
+function bars(lvl,x){const c=x==='al'?'#E5484D':x==='su'?'#FFC21A':'#4FA3FF';let h='';for(let i=0;i<4;i++)h+='<i style="height:'+(4+i*4)+'px;background:'+(i<lvl?c:'#444')+'"></i>';return h;}
+function draw(){const L=$('list');let arr=filt==='chk'?found.filter(f=>f[0]!=='ok'):found.filter(f=>f[2]===filt);
+ $('hint').textContent=filt==='chk'?'요주의 (Check · 체크, 살펴볼 것) · 의심 이상만 표시':filt+' 칸 · 모든 기기 표시';
+ if(!arr.length){L.innerHTML=filt==='chk'?'<p class="none">의심 항목 없음 (None · 넌) · 모두 안정입니다</p>':'<p class="none muted" style="font-size:12px">아직 찾은 기기가 없습니다</p>';return;}
+ arr=[...arr].sort((a,b)=>({al:0,su:1,ok:2}[a[0]]-{al:0,su:1,ok:2}[b[0]]));
+ L.innerHTML=arr.map(f=>{const [x,n,t,r,d]=f;const lb=x==='al'?'경보':x==='su'?'의심':'안정';const lv=r<35?4:r<60?3:r<80?2:1;
+  return '<div class="it '+x+'"><div class="ic">'+(t==='BT'?'((•))':t==='LAN'?'LAN':'WiFi')+'</div><span class="bd '+x+'">'+lb+'</span><div class="nm"><b><span style="color:#A9BED6;font-weight:600">(예시)</span> '+n+'</b><span>'+d+'</span></div><div class="sig">'+bars(lv,x)+'</div></div>';}).join('');}
+$('go').onclick=()=>{
+ if(tm){clearInterval(tm);tm=null;finish(true);return;}
+ reset();const it=P[k].items;let i=0,t0=Date.now(),c={al:0,su:0,ok:0},ct={BT:0,WiFi:0,LAN:0};
+ $('app').className='app scan';$('pill').textContent='● LIVE';$('sw').style.display='block';$('msg').style.display='block';$('tm').style.display='block';
+ $('go').innerHTML='스캔 중지<small>STOP SCAN</small>';
+ tm=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('tm').innerHTML='<span style="color:#EAF1F8">스캔 00:'+String(s).padStart(2,'0')+' · 남은 시간 00:'+String(Math.max(0,8-s)).padStart(2,'0')+'</span>';
+  if(i>=it.length){clearInterval(tm);tm=null;finish(false);return;}
+  const f=it[i];found.push(f);const [x,n,t,r]=f;const a=Math.random()*6.28;const d=document.createElement('div');d.className='blip '+(x==='ok'?'':x);
+  d.style.left=(160+Math.cos(a)*r*1.5)+'px';d.style.top=(100+Math.sin(a)*r*.9)+'px';$('dots').appendChild(d);
+  c[x]++;ct[t]++;$('na').textContent=c.al;$('ns').textContent=c.su;$('no').textContent=c.ok;$('c0').textContent=c.al+c.su;$('c1').textContent=ct.BT;$('c2').textContent=ct.WiFi;$('c3').textContent=ct.LAN;
+  $('mt').textContent='[체험] 스캔 중 (Scanning · 스캐닝) · 경보 '+c.al+' · 의심 '+c.su;$('ms').textContent='발견: '+n;
+  if(x==='al')$('app').className='app scan alert';draw();i++;},1100);};
+function finish(stopped){$('sw').style.display='none';$('go').innerHTML='다시 체험하기<small>START AGAIN</small>';
+ const al=found.filter(f=>f[0]==='al').length,su=found.filter(f=>f[0]==='su').length;
+ $('pill').textContent='○ DONE';$('mt').textContent=(stopped?'스캔 중지':'스캔 완료')+' · 경보 '+al+' · 의심 '+su;$('ms').textContent='요주의 항목을 눌러 이유를 확인하세요';
+ $('app').className='app'+(al?' alert':'');$('endt').textContent='[예시 결과] '+P[k].name+' · 경보 '+al+'건 · 의심 '+su+'건';$('endalert').style.display=al?'block':'none';$('end').style.display='block';}
+</script>
+
+
+<script>
+(function(){
+const $=i=>document.getElementById(i);
+const TOTAL=189,SCROLL=5500,PAUSE=1000;
+const POOL=['맑은날 날씨','모아 가계부','걷기메이트','오늘의 메모','별빛 갤러리','꼼꼼 계산기','하루 달력','알람 시계 플러스','음악 상자','사진 정리함','책갈피 독서','길벗 지도','영수증 모음','바른 자세 알림','생활 번역기','나만의 일기','쿠폰 지갑','택배 확인','운동 기록장','공부 타이머','레시피 노트','차계부','할 일 체크','손전등 라이트','QR 읽기','단어 암기장','헬스 다이어리','걸음 수 세기','가족 앨범','시간표'];
+const HITS=[{i:47,n:'시스템 동기화 서비스',p:'com.sample.syncsvc'},{i:102,n:'화면 도우미',p:'com.sample.screenhelp'},{i:151,n:'알림 정리 매니저',p:'com.sample.notimgr'}];
+function nameAt(i){const h=HITS.find(x=>x.i===i);if(h)return[h.n,h.p];return[POOL[(i*7+3)%POOL.length],'com.sample.app'+(100+(i*13)%900)]}
+const T_FIN=SCROLL+PAUSE*HITS.length;
+function state(t){let ex=0,idx,pause=null;for(let k=0;k<HITS.length;k++){const ps=HITS[k].i/TOTAL*SCROLL+k*PAUSE;if(t>=ps&&t<ps+PAUSE){pause=k;idx=HITS[k].i;break}if(t>=ps+PAUSE)ex=(k+1)*PAUSE}if(pause===null)idx=Math.min(TOTAL,Math.floor((t-ex)/SCROLL*TOTAL));return{idx,pause,fin:t>=T_FIN}}
+function render(t){const s=state(t),w=$('win'),app=$('app');app.classList.add('spy-on');w.querySelectorAll('.ln').forEach(e=>e.remove());
+ if(!s.fin){for(let r=-3;r<=3;r++){const i=s.idx+r;if(i<0||i>=TOTAL)continue;const[n,p]=nameAt(i),d=document.createElement('div');d.className='ln'+(r===0?' c':'');d.style.top=(98+r*32-(r===0&&s.pause!==null?4:0))+'px';d.innerHTML=n+'<small>'+p+'</small>';w.insertBefore(d,w.querySelector('.fade'))}}
+ w.classList.toggle('hit',s.pause!==null);w.classList.toggle('fin',s.fin);
+ const found=HITS.filter(h=>s.fin||h.i<=s.idx);$('nz').textContent='확인 필요 '+found.length;$('cn').innerHTML='<b>'+(s.fin?TOTAL:s.idx+1)+'</b> / '+TOTAL+'개 확인';$('pbi').style.width=((s.fin?TOTAL:s.idx+1)/TOTAL*100)+'%';
+ $('pill').textContent=s.fin?'○ DONE':'● LIVE';$('two2').textContent=TOTAL-HITS.length;$('two').classList.toggle('on',s.fin&&t>=T_FIN+700);
+ $('sl').innerHTML=found.map(h=>'<div class="it or"><span class="bd or">확인 필요</span><div class="nm"><b>'+h.n+'</b><span>'+h.p+'</span></div></div>').reverse().join('');return s}
+let raf=null,t0=0,lp=-1,done=false;
+function fin(){if(done)return;done=true;window.__spyDone=true;setTimeout(()=>{if(done)back()},3500)}
+function play(){cancelAnimationFrame(raf);done=false;if(window.__expHalt)window.__expHalt();
+ const red=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ t0=performance.now();lp=-1;(function f(now){const t=now-t0,s=render(t);if(s.pause!==null&&s.pause!==lp){lp=s.pause;const a=$('app');a.classList.remove('flash');void a.offsetWidth;a.classList.add('flash')}if(t<T_FIN+1200)raf=requestAnimationFrame(f);else fin()})(t0)}
+function back(){cancelAnimationFrame(raf);done=false;$('app').classList.remove('spy-on');$('pill').textContent='○ DONE'}
+$('spyb').onclick=play;
+
+window.__spyPlay=play;
+['go'].forEach(id=>$(id).addEventListener('click',()=>{if($('app').classList.contains('spy-on'))back()},true));
+document.querySelectorAll('.loc').forEach(b=>b.addEventListener('click',back));
+setInterval(()=>{const t=$('tm');if(t){const m=t.textContent.match(/(\d\d:\d\d)/);}},1e9);
+})();
+</script>
+<div id="coach"><b id="cst"></b><span id="ctx"></span><button id="cskip">건너뛰기</button></div>
+<div id="det" onclick="this.style.display='none'"><div class="dbox"><p class="dh" id="dh"></p><p id="dd"></p><p class="dn">실제 점검에서는 탐지 요원이 전문 장비로 정확한 위치를 찾아냅니다.</p><button>닫기</button></div></div>
+<style>
+#coach{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:200;width:min(380px,92vw);background:#14376C;border:2px solid #F4983A;border-radius:16px;padding:12px 14px 12px 16px;box-shadow:0 14px 40px rgba(0,0,0,.6);color:#EAF1F8;font-size:15px;line-height:1.5;display:flex;align-items:center;gap:10px}
+#coach b{flex:none;background:#F4983A;color:#0D1E38;border-radius:999px;width:28px;height:28px;display:grid;place-items:center;font-size:14px}
+#coach span{flex:1}
+
+#cskip{flex:none;background:none;border:0;color:#A9BED6;font-size:12px;cursor:pointer}
+.glow{position:relative;z-index:5;animation:glw .9s ease-in-out infinite;outline:4px solid #B5DDF8;outline-offset:4px;border-radius:12px;box-shadow:0 0 0 0 rgba(255,170,40,.9)}
+@keyframes glw{0%{box-shadow:0 0 0 0 rgba(255,170,40,.9)}50%{box-shadow:0 0 0 14px rgba(255,170,40,0),0 0 34px rgba(255,170,40,.9);outline-color:#EAF1F8}100%{box-shadow:0 0 0 0 rgba(255,170,40,0)}}
+#tap{position:fixed;left:50%;top:80%;z-index:150;pointer-events:none;width:46px;height:46px;transition:left .7s cubic-bezier(.3,.8,.3,1),top .7s cubic-bezier(.3,.8,.3,1);filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
+#tap svg{width:46px;height:46px;animation:tp 1.1s ease-in-out infinite;transform-origin:30% 10%}
+#tap i{position:absolute;left:4px;top:-2px;width:22px;height:22px;border-radius:50%;border:3px solid #B5DDF8;opacity:0;animation:rip 1.1s ease-out infinite}
+@keyframes tp{0%,100%{transform:translate(0,0)}45%{transform:translate(-3px,-3px) scale(.9)}}
+@keyframes rip{40%{opacity:0;transform:scale(.4)}50%{opacity:1}100%{opacity:0;transform:scale(1.8)}}
+#sfx{position:fixed;right:12px;top:12px;z-index:99;background:rgba(0,0,0,.6);color:#86C9F4;border:1px solid #1E3F6E;border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer}
+.it{cursor:pointer}
+#det{display:none;position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.6);align-items:center;justify-content:center}
+.dbox{width:min(360px,90vw);background:#141a23;border:1px solid #F4983A;border-radius:16px;padding:20px;color:#A9BED6;font-size:14px;line-height:1.6}
+.dh{color:#EAF1F8;font-size:17px;font-weight:800;margin:0 0 8px}.dn{color:#86C9F4;font-size:13px}
+.dbox a{display:block;text-align:center;margin:12px 0 8px;padding:12px;border-radius:999px;background:#F4983A;color:#EAF1F8;font-weight:800;text-decoration:none}
+.dbox button{width:100%;padding:10px;border-radius:999px;background:none;border:1px solid #444;color:#aaa}
+</style>
+<script>
+(function(){
+ const $=i=>document.getElementById(i);
+ const locs=[...document.querySelectorAll('.loc')];
+ const EX={al:'경보: 영상·위치를 보낼 수 있는 기기로 의심되는 신호가 가까이에서 잡혔습니다.',su:'의심: 주인이 확인되지 않은 기기입니다. 확인이 필요합니다.'};
+ let step=0,on=true;
+ let snd=true,ac=null,dr=null;function A(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();return ac}function beep(f,d,v,ty){if(!snd)return;try{const a=A(),t=a.currentTime,o=a.createOscillator(),g=a.createGain(),lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1600;o.type=ty||'sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v||.03,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(lp);lp.connect(g);g.connect(a.destination);o.start(t);o.stop(t+d+.05)}catch(e){}}function ping(){if(!snd)return;try{const a=A(),t=a.currentTime,o=a.createOscillator(),g=a.createGain(),dl=a.createDelay(),fb=a.createGain(),out=a.createGain();o.type='sine';o.frequency.setValueAtTime(1040,t);o.frequency.exponentialRampToValueAtTime(980,t+1.2);g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.035,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.4);dl.delayTime.value=.32;fb.gain.value=.35;out.gain.value=1;o.connect(g);g.connect(out);g.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(out);out.connect(a.destination);o.start(t);o.stop(t+1.5);setTimeout(()=>{try{out.disconnect()}catch(e){}},3500)}catch(e){}}function droneOn(){if(!snd||dr)return;try{const a=A(),t=a.currentTime,g=a.createGain(),lp=a.createBiquadFilter(),l=a.createOscillator(),lg=a.createGain();lp.type='lowpass';lp.frequency.value=320;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(.05,t+1.5);const os=[55,55.6,82.4].map(f=>{const o=a.createOscillator();o.type='sawtooth';o.frequency.value=f;o.connect(lp);o.start();return o});l.frequency.value=.25;lg.gain.value=120;l.connect(lg);lg.connect(lp.frequency);l.start();lp.connect(g);g.connect(a.destination);dr={g,os,l}}catch(e){}}function droneOff(){if(!dr)return;const a=A(),t=a.currentTime,d=dr;dr=null;d.g.gain.cancelScheduledValues(t);d.g.gain.setValueAtTime(d.g.gain.value,t);d.g.gain.exponentialRampToValueAtTime(.0001,t+1.2);setTimeout(()=>{d.os.forEach(o=>o.stop());d.l.stop()},1400)}function tone(f,t0,d,v){const a=A(),t=a.currentTime+t0,o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.setValueAtTime(v,t+d-.02);g.gain.linearRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+d+.02)}function alarm(){if(!snd)return;try{[0,.62].forEach(b=>[0,.14,.28].forEach(x=>tone(1320,b+x,.09,.05)))}catch(e){}}function heart(){beep(70,.18,.09);setTimeout(()=>beep(62,.22,.07),190)}
+ const sb=document.createElement('button');sb.id='sfx';sb.textContent='🔊 효과음 켜짐';sb.onclick=()=>{snd=!snd;if(!snd)droneOff();sb.textContent=snd?'🔊 효과음 켜짐':'🔇 효과음 꺼짐'};document.body.appendChild(sb);
+ let sweepT=null;setInterval(()=>{const sc=$('app').classList.contains('scan');if(sc&&!sweepT){droneOn();ping();sweepT=setInterval(ping,2200)}if(!sc&&sweepT){clearInterval(sweepT);sweepT=null;droneOff();setTimeout(()=>beep(220,1.6,.04),300)}},200);
+ new MutationObserver(m=>{m.forEach(r=>r.addedNodes.forEach(n=>{if(n.classList&&n.classList.contains('blip')){n.classList.contains('al')?(heart(),setTimeout(alarm,420)):n.classList.contains('su')?heart():beep(150,.35,.04)}}))}).observe($('dots'),{childList:true});
+
+ const S=[
+  {t:"'숙박업소 객실'을 눌러 장소를 고르세요",el:()=>locs[0],wait:'loc0'},
+  {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
+  {t:"빨간 '경보' 항목을 눌러 무엇이 잡혔는지 보세요",el:()=>document.querySelector('.it.al')||document.querySelector('.it'),wait:'det'},
+  {t:"이번엔 '차량'을 눌러 보세요",el:()=>locs[1],wait:'loc1'},
+  {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
+  {t:"'경보' 항목을 눌러 추적기 의심 신호를 확인하세요",el:()=>document.querySelector('.it.al')||document.querySelector('.it'),wait:'det'},
+  {t:"마지막으로 '회의실'을 눌러 보세요",el:()=>locs[2],wait:'loc2'},
+  {t:"'스캔 시작'을 누르세요",el:()=>$('go'),wait:'done'},
+  {t:"'스파이앱' 버튼을 눌러 폰에 숨은 앱을 확인하는 모습을 보세요",el:()=>$('spyb'),wait:'spy'},
+  {t:"결과를 확인하세요. 다시 해 보려면 '다른 장소 체험하기'를 누르세요",el:()=>$('again'),wait:'end'}];
+ function show(){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';if(!on||step>=S.length){$('coach').style.display='none';return}
+  const s=S[step];$('cst').textContent=step+1;$('cskip').textContent=step===S.length-1?'닫기':'건너뛰기';$('ctx').textContent=s.t;const e=s.el();if(e){e.classList.add('glow');e.scrollIntoView({block:'center',behavior:'smooth'});place(e)}}
+ function place(e){let t=$('tap');if(!t){t=document.createElement('div');t.id='tap';t.innerHTML='<i></i><svg viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-.5V4a1.5 1.5 0 013 0v6m0-1a1.5 1.5 0 013 0v2m0-.5a1.5 1.5 0 013 0V15c0 4-3 7-7 7h-1.5c-2.2 0-3.5-1-4.8-2.6L3.6 15.6a1.6 1.6 0 012.5-2L9 16V11" fill="#EAF1F8" stroke="#0D1E38" stroke-width="1.3" stroke-linejoin="round"/></svg>';document.body.appendChild(t);(function loop(){const g=document.querySelector('.glow');if(g&&t.style.display!=='none'){const r=g.getBoundingClientRect();t.style.left=(r.left+r.width/2-8)+'px';t.style.top=(r.top+r.height/2-4)+'px'}requestAnimationFrame(loop)})()}t.style.display='block';beep(180,.18,.03)}
+ function next(w){if(on&&S[step]&&S[step].wait===w){step++;setTimeout(show,300)}}
+ locs.forEach((b,i)=>b.addEventListener('click',()=>{if(!on)return;step=[1,4,7][i];setTimeout(show,300)}));
+ let was=false;setInterval(()=>{const sc=$('app').classList.contains('scan');if(was&&!sc){if(window.__expNoDone){window.__expNoDone=false;show()}else next('done')}if(sc&&!was&&on&&S[step]&&S[step].wait==='done'){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';$('ctx').textContent='스캔 중입니다… 끝날 때까지 잠시 기다리세요'}was=sc;
+   const g=document.querySelector('.glow');if(on&&S[step]&&S[step].wait==='det'&&!g){show()}},300);
+ document.getElementById('list').addEventListener('click',e=>{const it=e.target.closest('.it');if(!it)return;
+   const x=it.classList.contains('al')?'al':it.classList.contains('su')?'su':'ok';
+   $('dh').textContent=it.querySelector('.nm b').textContent.replace('(예시)','').trim();
+   $('dd').textContent=(EX[x]||'안정: 평소 쓰는 기기로 보입니다.')+' 신호 세기 기준 거리: '+it.querySelector('.nm span').textContent;
+   $('det').style.display='flex';next('det');});
+ $('kcta').addEventListener('click',()=>next('end'));$('spyb').addEventListener('click',()=>{if(on&&S[step]&&S[step].wait==='spy'){document.querySelectorAll('.glow').forEach(e=>e.classList.remove('glow'));if($('tap'))$('tap').style.display='none';const w=setInterval(()=>{if(window.__spyDone){clearInterval(w);window.__spyDone=false;next('spy')}},300)}});$('cskip').onclick=()=>{if(window.__expHalt)window.__expHalt();$('det').style.display='none';
+   if(step>=S.length-1){on=false;show();return}
+   if(step<3){locs[1].click()}else if(step<6){locs[2].click()}else{if(!locs[2].classList.contains('on'))locs[2].click();window.__expInstant();step=S.length-1;setTimeout(show,300)}};
+ $('again').addEventListener('click',e=>{e.preventDefault();location.replace('experience.html')});
+ show();
+})();
+</script>
+<script src="a/tel.js"></script><script src="a/back.js?v=1215" defer></script><link rel="stylesheet" href="a/theme3.css?v=1219e"><script>(function(){var c1=["rgb(14, 38, 71)"],c2=["rgb(21, 50, 90)"];document.querySelectorAll('body *').forEach(function(e){var b=getComputedStyle(e).backgroundColor;if(e.offsetWidth<60||e.offsetHeight<30)return;if(c1.indexOf(b)>-1)e.classList.add('lyr1');else if(c2.indexOf(b)>-1&&e.tagName!=='A'&&e.tagName!=='BUTTON')e.classList.add('lyr2')})})()</script><script src="a/swipe3.js?v=2312" defer></script><script src="a/motion3.js?v=2312" defer></script><script>/*ACC1*/document.querySelectorAll("details").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details[open]").forEach(function(o){if(o!==d)o.open=false})})})</script><script>(function(){var d=document.getElementById('det'),t=document.getElementById('dtel');if(!d||!t)return;
+function seen(){try{return sessionStorage.getItem('expTel')==='1'}catch(_){return false}}
+new MutationObserver(function(){if(d.style.display==='none'||!d.style.display)return;if(seen()){t.style.display='none'}else{t.style.display='';try{sessionStorage.setItem('expTel','1')}catch(_){}}}).observe(d,{attributes:true,attributeFilter:['style']});})();</script></body></html>
