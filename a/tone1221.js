@@ -41,12 +41,12 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 addEventListener('load',run);addEventListener('resize',run);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(run);
 })();
 
-/* 12/29 PC 맨 위 줄: '탐지 서비스'에 마우스를 올리면 울산 탐지 3쪽·비용 안내가 펼쳐짐. 메뉴가 ☰로 접힌 좁은 창과 폰은 제외 */
+/* 12/29 PC 맨 위 줄: '탐지 서비스'에 마우스를 올리면 울산 탐지 3쪽이 펼쳐짐(기존 메뉴처럼 한글+영어). 메뉴가 ☰로 접힌 좁은 창과 폰은 제외 */
 (function(){
 if(/\/m-[^\/]*$/.test(location.pathname))return;
 function go(){var h=document.querySelector('header.hd,header.pch'),l=h&&h.querySelector('nav a[href="service.html"]');if(!l)return;
-var d=document.createElement('div');d.id='sdd1229';d.innerHTML='<a href="ulsan-camera.html">울산 몰카 탐지</a><a href="ulsan-gps.html">울산 위치추적기 탐지</a><a href="ulsan-wiretap.html">울산 도청 탐지</a>';
-var s=document.createElement('style');s.textContent='#sdd1229{position:fixed;z-index:60;display:none;min-width:200px;padding:8px;border:1px solid #2A5A8E;border-radius:12px;background:#0F2A50;box-shadow:0 18px 36px -16px rgba(1,6,16,.85)}#sdd1229 a{display:block;padding:11px 14px;border-radius:8px;color:#EAF1F8;font-size:15px;text-decoration:none;white-space:nowrap}#sdd1229 a:hover,#sdd1229 a:focus{background:#1A4078}';
+var d=document.createElement('div');d.id='sdd1229';d.innerHTML='<a href="ulsan-camera.html">울산 몰카 탐지<small>HIDDEN CAMERA</small></a><a href="ulsan-gps.html">울산 위치추적기 탐지<small>GPS TRACKER</small></a><a href="ulsan-wiretap.html">울산 도청 탐지<small>WIRETAP</small></a>';
+var s=document.createElement('style');s.textContent='#sdd1229{position:fixed;z-index:60;display:none;min-width:200px;padding:8px;border:1px solid #2A5A8E;border-radius:12px;background:#0F2A50;box-shadow:0 18px 36px -16px rgba(1,6,16,.85)}#sdd1229 a{display:block;padding:11px 14px;border-radius:8px;color:#EAF1F8;font-size:15px;text-decoration:none;white-space:nowrap}#sdd1229 small{display:block;margin-top:2px;font-size:11px;letter-spacing:1.5px;color:#8FB4D8}#sdd1229 a:hover,#sdd1229 a:focus{background:#1A4078}';
 document.head.appendChild(s);document.body.appendChild(d);var t;
 function on(){clearTimeout(t);var r=l.getBoundingClientRect(),b=h.getBoundingClientRect();if(innerWidth<900||!r.width||r.bottom>b.bottom+2)return;d.style.display='block';d.style.left=Math.round(r.left+r.width/2-d.offsetWidth/2)+'px';d.style.top=Math.round(b.bottom-4)+'px'}
 function off(){clearTimeout(t);t=setTimeout(function(){d.style.display='none'},180)}
