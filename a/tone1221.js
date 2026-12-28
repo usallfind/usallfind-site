@@ -45,7 +45,7 @@ addEventListener('load',run);addEventListener('resize',run);if(document.fonts&&d
 (function(){
 if(/\/m-[^\/]*$/.test(location.pathname))return;
 function go(){var h=document.querySelector('header.hd,header.pch'),l=h&&h.querySelector('nav a[href="service.html"]');if(!l)return;
-var d=document.createElement('div');d.id='sdd1229';d.innerHTML='<a href="ulsan-camera.html">울산 몰카 탐지</a><a href="ulsan-gps.html">울산 위치추적기 탐지</a><a href="ulsan-wiretap.html">울산 도청 탐지</a><a href="cost.html">점검 비용 안내</a>';
+var d=document.createElement('div');d.id='sdd1229';d.innerHTML='<a href="ulsan-camera.html">울산 몰카 탐지</a><a href="ulsan-gps.html">울산 위치추적기 탐지</a><a href="ulsan-wiretap.html">울산 도청 탐지</a>';
 var s=document.createElement('style');s.textContent='#sdd1229{position:fixed;z-index:60;display:none;min-width:200px;padding:8px;border:1px solid #2A5A8E;border-radius:12px;background:#0F2A50;box-shadow:0 18px 36px -16px rgba(1,6,16,.85)}#sdd1229 a{display:block;padding:11px 14px;border-radius:8px;color:#EAF1F8;font-size:15px;text-decoration:none;white-space:nowrap}#sdd1229 a:hover,#sdd1229 a:focus{background:#1A4078}';
 document.head.appendChild(s);document.body.appendChild(d);var t;
 function on(){clearTimeout(t);var r=l.getBoundingClientRect(),b=h.getBoundingClientRect();if(innerWidth<900||!r.width||r.bottom>b.bottom+2)return;d.style.display='block';d.style.left=Math.round(r.left+r.width/2-d.offsetWidth/2)+'px';d.style.top=Math.round(b.bottom-4)+'px'}

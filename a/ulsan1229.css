@@ -93,3 +93,6 @@ html body.upg .uapp{margin-top:16px;padding:20px 26px;gap:20px}.upg .uapp b{font
 .upg .um{grid-template-columns:1fr 1fr;gap:16px}.upg .uw .um p{font-size:16px;padding:18px 22px}
 html body.upg .uc:hover{border-color:#1E3F6E}html body.upg .ul a:hover,html body.upg .uapp:hover{border-color:#4A86BC}
 }
+.upg .uc .upx{margin-top:10px}.upg .uc .upx b{display:block;font-size:15px}html body.upg .umo{display:inline-block;margin-top:14px;padding:4px 0;font-size:14px;color:#A8D4F5;text-decoration:none}
+.upg .uc .upx i{font-style:normal;font-size:11.5px;font-weight:400;color:#86C9F4;border:1px solid #2A5A8E;border-radius:5px;padding:1px 6px;white-space:nowrap}
+@media(min-width:900px){.upg .uc .upx{margin-top:14px}.upg .uc .upx b{font-size:17px}html body.upg .umo{font-size:15px}}
