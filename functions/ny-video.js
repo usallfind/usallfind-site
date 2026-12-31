@@ -1,6 +1,6 @@
-// 설날 팝업 폰 영상: 파일 한 개 25MB 제한 때문에 둘로 나눈 원본(a/ny/h.p0, h.p1)을 그대로 이어 보냄. 화질·소리 변경 없음.
-const PARTS = [['/a/ny/h.p0', 15492844], ['/a/ny/h.p1', 15492844]];
-const SIZE = 30985688;
+// 설날 팝업 폰 영상: 파일 한 개 25MB 제한 때문에 둘로 나눈 원본(a/ny/h.p0, h.p1)을 그대로 이어 보냄. 소리 변경 없음(2027.1.1 끝 화면 로고 교체).
+const PARTS = [['/a/ny/h.p0', 13397689], ['/a/ny/h.p1', 13397688]];
+const SIZE = 26795377;
 
 export async function onRequest({ request, env }) {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });

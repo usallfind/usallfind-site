@@ -6,7 +6,7 @@ var m=/m-index/.test(location.pathname),ratio=m?9/16:16/9;
 var d=document.createElement('div');d.id='nyp';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','새해 인사 영상');
 d.style.cssText='position:fixed;inset:0;z-index:100000;background:rgba(3,10,24,.74);display:flex;align-items:center;justify-content:center';
 d.innerHTML='<div class="nyb" style="position:relative;background:#FDFCF8;border-radius:14px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5)">'
-+'<video muted autoplay loop playsinline preload="auto" style="display:block;width:100%;height:auto;aspect-ratio:'+(m?'9/16':'16/9')+'" poster="a/ny/'+(m?'h':'w')+'.webp" src="'+(m?'/ny-video':'a/ny/w.mp4')+'"></video>'
++'<video muted autoplay loop playsinline preload="auto" style="display:block;width:100%;height:auto;aspect-ratio:'+(m?'9/16':'16/9')+'" poster="a/ny/'+(m?'h':'w')+'.webp" src="'+(m?'/ny-video?v=270101b':'a/ny/w.mp4?v=270101b')+'"></video>'
 +'<button type="button" class="nyx" aria-label="닫기" style="position:absolute;right:10px;top:10px;width:40px;height:40px;border:0;border-radius:50%;background:rgba(13,30,56,.8);color:#fff;font-size:19px;cursor:pointer">✕</button>'
 +'<div style="display:flex;justify-content:space-between;background:#0D1E38"><button type="button" class="nyd" style="border:0;background:none;color:#C9D6EA;font:inherit;font-size:15px;padding:14px 16px;cursor:pointer">오늘 하루 보지 않기</button><button type="button" class="nyc" style="border:0;background:none;color:#fff;font:inherit;font-weight:700;font-size:15px;padding:14px 18px;cursor:pointer">닫기</button></div></div>';
 document.body.appendChild(d);
