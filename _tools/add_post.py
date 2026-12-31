@@ -65,7 +65,7 @@ if d.get('note'): note = d['note']   # 12/18 보도 기사가 아닌 글은 안�
 inner = f'''<article class="art"><div class="cat"><span>{E(d['cat'])}</span><span class="r">{label}</span></div><h1 class="ttl">{E(d['ttl'])}</h1><p class="meta">유에스올파인드 탐지팀 · 조회 <span data-cnt>0</span></p><p class="sum">{d['sum']}</p>
 <div class="fig fig2"><img src="a/{k}.svg" alt="{E(d['cap'])}"><p>{E(d['cap'])}</p></div>
 <p class="h3"><i>01</i>{h1}</p>{P(d['what'])}
-<p class="h3"><i>02</i>{h2}</p><div class="pro"><div class="who"><img src="a/25.webp" alt=""><div><b>유에스올파인드 탐지팀</b><span>불법감청설비탐지업 제2018-61호</span></div></div>{P(d['pro'])}</div>
+<p class="h3"><i>02</i>{h2}</p><div class="pro"><div class="who"><img src="a/s3/logo2.webp" alt=""><div><b>유에스올파인드 탐지팀</b><span>불법감청설비탐지업 제2018-61호</span></div></div>{P(d['pro'])}</div>
 <p class="h3"><i>03</i>이럴 땐 이렇게</p><ul class="ck">{ck}</ul>
 {law}
 <p class="src">참고 · {d['src']}<br>{note}</p><p class="tag">{' '.join('<span style="white-space:nowrap">'+E(t)+'</span>' for t in _merge_tags(d.get('tag','')).split())}</p></article>'''
